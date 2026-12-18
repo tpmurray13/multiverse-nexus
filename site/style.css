@@ -270,6 +270,7 @@ details.more-src summary{cursor:pointer;color:var(--muted);font-size:13px;min-he
 @media (max-height:520px) and (orientation:landscape){.hud{transform:scale(.8);transform-origin:left bottom}.legend{max-height:40%}}
 
 /* intro + panel hygiene */
+#app.intro-on .topbar{z-index:85;background:linear-gradient(#030807,#03080700)}
 #app.intro-on #labels,#app.intro-on .hud,#app.intro-on .legend,#app.intro-on .fab,#app.intro-on .hint{opacity:0;pointer-events:none}
 .hud,.legend,.fab{transition:opacity .6s var(--ease)}
 #app[data-mode=films] #labels,#app[data-mode=recap] #labels,#app[data-mode=doomsday] #labels{display:none}
