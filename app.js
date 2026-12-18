@@ -189,6 +189,7 @@ function hideHint() { $('#hint').classList.add('off'); }
 // ---------- modes
 const panel = $('#panel'), panelIn = $('#panel-in');
 function go(mode) {
+  if (app.classList.contains('intro-on')) { $('#intro').classList.add('gone'); app.classList.remove('intro-on'); }
   if (mode === state.mode) { if (mode === 'loom' || mode === 'web') return; }
   const was3d = state.mode === 'loom' || state.mode === 'web', is3d = mode === 'loom' || mode === 'web';
   state.mode = mode; app.dataset.mode = mode;
@@ -325,7 +326,7 @@ function runSearch(q) {
   const res = INDEX.filter(x => !state.shield || !x.sp).map(x => { const i = x.h.indexOf(q); if (i < 0) return null; const nm = x.n.toLowerCase(); return { x, sc: (nm === q ? 100 : nm.startsWith(q) ? 50 : nm.includes(q) ? 25 : 0) + x.w }; }).filter(Boolean).sort((a, b) => b.sc - a.sc).slice(0, 40);
   box.innerHTML = res.length ? res.map(({ x }) => `<button class="res" data-open="${x.k}:${esc(x.id)}" style="--c:${x.c}"><small>${x.k}</small><span><b>${esc(x.n)}</b><span>${esc(x.s)}</span></span></button>`).join('') : `<p class="empty">Nothing in this multiverse matches “${esc(q)}”.</p>`;
 }
-function openSearch() { $('#search').hidden = false; $('#q').value = ''; runSearch(''); $('#q').focus(); }
+function openSearch() { if (app.classList.contains('intro-on')) { $('#intro').classList.add('gone'); app.classList.remove('intro-on'); } $('#search').hidden = false; $('#q').value = ''; runSearch(''); $('#q').focus(); }
 function closeSearch() { $('#search').hidden = true; }
 $('#btn-search').onclick = openSearch; $('#search-close').onclick = closeSearch; $('#q').addEventListener('input', (e) => runSearch(e.target.value));
 document.addEventListener('keydown', (e) => {
