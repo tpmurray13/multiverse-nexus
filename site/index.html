@@ -17,7 +17,7 @@
 </head>
 <body>
 <a class="skip" href="#detail">Skip to details</a>
-<div id="app" class="intro-on" data-mode="loom" data-shield="on">
+<div id="app" class="intro-on" data-mode="loom" data-shield="off">
   <div id="stage"><canvas id="gl" aria-label="Interactive 3D map of the multiverse. Use the tabs, search and lists for a non-visual route to the same data."></canvas><div id="labels" aria-hidden="true"></div></div>
   <canvas id="fx" aria-hidden="true"></canvas>
 
@@ -32,7 +32,7 @@
     </nav>
     <div class="top-actions">
       <button class="icon-btn" id="btn-search" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></button>
-      <button class="shield" id="btn-shield" aria-pressed="true" title="Spoiler shield"><svg viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10V6l-8-4Z"/></svg><span id="shield-txt">Spoiler shield on</span></button>
+      
     </div>
   </header>
 
@@ -74,11 +74,7 @@
     <div class="search-res" id="search-res"></div>
   </div>
 
-  <div class="modal" id="modal" hidden><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-h">
-    <h2 id="modal-h">Lower the spoiler shield?</h2>
-    <p>This unlocks the full Avengers: Doomsday plot, the deaths, the ending and its links on the map. If you are still in your seat, leave it up.</p>
-    <div class="modal-actions"><button class="btn ghost" id="modal-no">Keep it up</button><button class="btn danger" id="modal-yes">Reveal everything</button></div>
-  </div></div>
+  
 
   <div class="intro" id="intro">
     <div class="intro-in">
@@ -86,7 +82,7 @@
       <h1>Every timeline.<br>Every universe.<br><span>One collision course.</span></h1>
       <p class="lede">Turn the dial to move through time. Drag to bend space. Tap any light to see who it is, where they came from and what they are tied to.</p>
       <div class="intro-actions"><button class="btn primary" id="intro-recap">Catch me up in 60 seconds</button><button class="btn ghost" id="intro-enter">Enter the map</button></div>
-      <p class="intro-note"><svg viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10V6l-8-4Z"/></svg>Spoiler shield is on. Doomsday plot details stay hidden until you lower it.</p>
+      <p class="intro-note">Contains full spoilers for Avengers: Doomsday.</p>
       <p class="intro-stats" id="intro-stats"></p>
     </div>
   </div>

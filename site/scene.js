@@ -247,7 +247,7 @@ export function createScene(canvas, DATA, cb) {
     e._node = node; loomNodes.push(node);
   });
   // universe anchor nodes (for picking + labels)
-  strands.forEach(u => { u._node = { kind: 'universe', id: u.id, ref: u, pos: u._labelPos, color: u._color, size: 0, shape: 0, rel: u._rel, year: -9999, prio: 6 + (CONVERGE.has(u.id) ? 3 : 0) + (u.kind === 'branch' ? -2.5 : 0), label: u.designation && u.designation !== u.name ? `${u.name}` : u.name, sub: u.designation, universe: u.id, isUni: true }; });
+  strands.forEach(u => { u._node = { kind: 'universe', id: u.id, ref: u, pos: u._labelPos, color: u._color, size: 0, shape: 0, rel: u._rel, year: -9999, prio: 6 + (CONVERGE.has(u.id) ? 3 : 0) + (u.kind === 'branch' ? -2.5 : 0), label: u.designation && u.designation !== u.name ? `${u.name}` : u.name, sub: (u.designation && String(u.designation).toLowerCase() !== String(u.name).toLowerCase()) ? u.designation : '', universe: u.id, isUni: true }; });
 
   function makePoints(nodes, fade) {
     const n = nodes.length; const g = new THREE.BufferGeometry();

@@ -25,7 +25,7 @@ DATA.titles.forEach(t => (t.leads_to || []).forEach(x => (leadsFrom.get(x) || le
 const inbound = new Map();
 DATA.characters.forEach(c => (c.links || []).forEach(l => (inbound.get(l.to) || inbound.set(l.to, []).get(l.to)).push({ to: c.id, type: l.type, note: l.note, inbound: true })));
 
-const state = { mode: 'loom', shield: true, cur: 'release', relMin: 2000, relMax: 2027, value: 2027, playing: false, history: [], current: null, storyMin: 1940, storyMax: 2027 };
+const state = { mode: 'loom', shield: false, cur: 'release', relMin: 2000, relMax: 2027, value: 2027, playing: false, history: [], current: null, storyMin: 1940, storyMax: 2027 };
 state.relMin = Math.floor(Math.min(...DATA.titles.map(t => +String(t.release_date || '2008').slice(0, 4))));
 state.value = state.relMax;
 
@@ -181,7 +181,7 @@ document.addEventListener('click', (e) => {
   else if (el.dataset.web) { const id = el.dataset.web; go('web'); if (state.value < state.relMax) setValue(state.relMax); setTimeout(() => open('character', id), 60); }
   else if (el.dataset.go) go(el.dataset.go);
   else if (el.dataset.more !== undefined) { const span = el.nextElementSibling; el.insertAdjacentHTML('afterend', span.innerHTML); span.remove(); el.remove(); }
-  else if (el.dataset.unshield !== undefined) askShield();
+  
 });
 function toast(msg) { const h = $('#hint'); h.textContent = msg; h.classList.remove('off'); clearTimeout(toast.t); toast.t = setTimeout(() => h.classList.add('off'), 4200); }
 function hideHint() { $('#hint').classList.add('off'); }
@@ -304,13 +304,8 @@ function portal() {
   requestAnimationFrame(step);
 }
 
-// ---------- spoiler shield
-function setShield(on) { state.shield = on; app.dataset.shield = on ? 'on' : 'off'; $('#btn-shield').setAttribute('aria-pressed', on); $('#shield-txt').textContent = on ? 'Spoiler shield on' : 'Spoilers visible'; scene?.setSpoilers(!on); renderLegend(); if (state.current) open(state.current.kind, state.current.id, { back: true, noScene: true }); if (!panel.hidden) { const y = panel.scrollTop; panelIn.innerHTML = state.mode === 'films' ? filmsHTML() : state.mode === 'recap' ? recapHTML() : doomsdayHTML(); if (state.mode === 'films') bindFilms(); panel.scrollTop = y; } }
-function askShield() { $('#modal').hidden = false; $('#modal-no').focus(); }
-$('#btn-shield').onclick = () => state.shield ? askShield() : setShield(true);
-$('#modal-no').onclick = () => { $('#modal').hidden = true; };
-$('#modal-yes').onclick = () => { $('#modal').hidden = true; setShield(false); };
-$('#modal').addEventListener('click', (e) => { if (e.target.id === 'modal') $('#modal').hidden = true; });
+// ---------- spoilers are always visible
+scene?.setSpoilers(true);
 
 // ---------- search
 const INDEX = [
@@ -330,7 +325,7 @@ function openSearch() { if (app.classList.contains('intro-on')) { $('#intro').cl
 function closeSearch() { $('#search').hidden = true; }
 $('#btn-search').onclick = openSearch; $('#search-close').onclick = closeSearch; $('#q').addEventListener('input', (e) => runSearch(e.target.value));
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') { if (!$('#modal').hidden) $('#modal').hidden = true; else if (!$('#search').hidden) closeSearch(); else if (!detail.hidden) closeDetail(); }
+  if (e.key === 'Escape') { if (!$('#search').hidden) closeSearch(); else if (!detail.hidden) closeDetail(); }
   if (e.key === '/' && !/input|select/i.test(document.activeElement.tagName)) { e.preventDefault(); openSearch(); }
 });
 
@@ -369,7 +364,7 @@ function bindFilms() {
 const QUICK = DATA.quick || [];
 function recapHTML() {
   const hw = DATA.titles.filter(t => +t.doomsday_relevance >= 3 && t.id !== 'avengers-doomsday').sort((a, b) => a._rel - b._rel).map(t => t.id);
-  return `<p class="p-kicker">Catch-up · no Doomsday spoilers</p><h1 class="p-title">Previously, across the multiverse</h1>
+  return `<p class="p-kicker">Catch-up · everything before Doomsday</p><h1 class="p-title">Previously, across the multiverse</h1>
   <p class="p-lede">${esc(D.premise_spoiler_free || '')}</p>
   ${QUICK.length ? `<h2 class="p-h">The 60-second version</h2><ul class="quick">${QUICK.map(q => `<li><b>${esc(q.h)}</b>${esc(q.t)}</li>`).join('')}</ul>` : ''}
   <h2 class="p-h">What the film builds on</h2>
@@ -412,11 +407,11 @@ function footHTML() {
 }
 
 // ---------- intro + boot
-$('#intro-stats').textContent = `${DATA.universes.filter(u => !u.spoiler).length} universes · ${DATA.titles.length} stories · ${DATA.characters.length} characters · ${scene ? scene.stats.links : 0} links`;
+$('#intro-stats').textContent = `${DATA.universes.length} universes · ${DATA.titles.length} stories · ${DATA.characters.length} characters · ${scene ? scene.stats.links : 0} links`;
 const closeIntro = () => { $('#intro').classList.add('gone'); app.classList.remove('intro-on'); setTimeout(() => $('#hint').classList.add('off'), 9000); };
 $('#intro-enter').onclick = () => { closeIntro(); portal(); scene?.homeView(); };
 $('#intro-recap').onclick = () => { closeIntro(); go('recap'); };
 renderLegend(); updateHud();
 if (window.innerWidth <= 900) $('#legend-toggle').setAttribute('aria-expanded', 'true');
 requestAnimationFrame(() => setTimeout(() => $('#boot').classList.add('gone'), 350));
-window.__nexus = { go, open, setValue, setShield, state, scene };
+window.__nexus = { go, open, setValue, state, scene };
