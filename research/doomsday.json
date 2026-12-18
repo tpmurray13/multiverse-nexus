@@ -1,0 +1,2591 @@
+{
+  "facts": {
+    "title": "Avengers: Doomsday",
+    "release_date": "2026-12-18",
+    "release_note": "World premiere Dec 14, 2026 at Intuit Dome, Los Angeles; many international markets Dec 16; US previews Dec 17.",
+    "directors": [
+      "Anthony Russo",
+      "Joe Russo"
+    ],
+    "writers": [
+      "Stephen McFeely",
+      "Michael Waldron"
+    ],
+    "producers": [
+      "Kevin Feige",
+      "Louis D'Esposito",
+      "Jonathan Schwartz",
+      "Lauren Shuler Donner",
+      "Anthony Russo",
+      "Joe Russo"
+    ],
+    "composer": "Alan Silvestri",
+    "cinematographer": "Newton Thomas Sigel",
+    "editors": [
+      "Jeffrey Ford",
+      "Matthew Schmidt"
+    ],
+    "runtime_min": 150,
+    "runtime_note": "151 min in Infinity Vision screenings, which carry an exclusive post-credits scene.",
+    "rating": "PG-13",
+    "budget_usd": 400000000,
+    "studio": "Marvel Studios / AGBO; distributed by Walt Disney Studios Motion Pictures",
+    "phase": 6,
+    "saga": "Multiverse",
+    "mcu_film_number": 39,
+    "filming": "Apr 28 - Sep 19, 2025 at Pinewood Studios (working title 'Apple Pie 1'), plus Shinfield Studios, Windsor Great Park and Bahrain; reshoots early-mid 2026.",
+    "sequel": {
+      "title": "Avengers: Secret Wars",
+      "release_date": "2027-12-17"
+    }
+  },
+  "reception": {
+    "rt_critics": 42,
+    "rt_critics_note": "42% on Rotten Tomatoes as of December 18, from more than 230 reviews. The live review count is changing.",
+    "rt_audience": 84,
+    "rt_audience_note": "84% Popcornmeter from more than 1,000 verified ratings on Rotten Tomatoes. Opening-night snapshot, not a final score.",
+    "metacritic": 38,
+    "metacritic_note": "Metacritic: 38 out of 100 from 54 critics on December 18.",
+    "cinemascore": null,
+    "cinemascore_note": "Not yet published (polled on opening night, Dec 18).",
+    "consensus_paraphrase": "Critics largely see a crowded, murky, fan-service-driven spectacle that undercuts Endgame's closure, though Downey's menacing Doom and the bleak, bold cliffhanger earn real praise.",
+    "critic_takes": [
+      {
+        "outlet": "The Hollywood Reporter (David Rooney)",
+        "verdict": "A loud, dim slog that throws away everything that made Endgame land.",
+        "url": "https://www.hollywoodreporter.com/movies/movie-reviews/avengers-doomsday-review-robert-downey-jr-chris-evans-1236777702/"
+      },
+      {
+        "outlet": "The Guardian (Peter Bradshaw, 2/5)",
+        "verdict": "Weightless, MacGuffin-driven blockbuster with no real jeopardy.",
+        "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom"
+      },
+      {
+        "outlet": "IndieWire (David Ehrlich, F+)",
+        "verdict": "Packed with stars yet lifeless; the franchise's low point.",
+        "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/"
+      },
+      {
+        "outlet": "The Independent (Clarisse Loughrey, 1/5)",
+        "verdict": "Algorithm-bait set in grey rubble; calls it Marvel's worst.",
+        "url": "https://www.independent.co.uk/arts-entertainment/films/reviews/avengers-doomsday-review-b3103296.html"
+      },
+      {
+        "outlet": "The New York Times (Maya Phillips)",
+        "verdict": "Too many heroes and threads; you never doubt it will all reset.",
+        "url": "https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html"
+      },
+      {
+        "outlet": "IGN (Tom Jorgensen, 6/10)",
+        "verdict": "Marvel's darkest film with a strong villain, but it sags under its roster.",
+        "url": "https://www.ign.com/articles/avengers-doomsday-review"
+      },
+      {
+        "outlet": "Empire (John Nugent, 4/5)",
+        "verdict": "Messy and convoluted, yet Marvel's boldest, most epic swing since Endgame.",
+        "url": "https://www.empireonline.com/movies/reviews/avengers-doomsday/"
+      },
+      {
+        "outlet": "USA Today (Brian Truitt, 3/4)",
+        "verdict": "An overstuffed but enjoyably nerdy mess powered by Downey's villainy and a killer cliffhanger.",
+        "url": "https://packerswire.usatoday.com/story/entertainment/movies/reviews/2026/12/15/avengers-doomsday-movie-review/93225310007/"
+      },
+      {
+        "outlet": "Arizona Republic (Bill Goodykoontz, 1.5/5)",
+        "verdict": "Huge cast, no soul, no stakes.",
+        "url": "https://volswire.usatoday.com/story/entertainment/television-movies/2026/12/16/avengers-doomsday-review/93230572007/"
+      },
+      {
+        "outlet": "The Telegraph (Robbie Collin, 1/5)",
+        "verdict": "A career low and Marvel's nadir.",
+        "url": "https://www.independent.co.uk/bulletin/culture/marvel-avengers-doomsday-reviews-rotten-tomatoes-b3103577.html"
+      },
+      {
+        "outlet": "Rolling Stone",
+        "verdict": "Pure supersized fan service rather than an actual movie.",
+        "url": "https://www.independent.co.uk/arts-entertainment/films/news/avengers-doomsday-critics-bad-reviews-joe-russo-b3104811.html"
+      },
+      {
+        "outlet": "San Francisco Chronicle (Zaki Hasan)",
+        "verdict": "Often gripping and moving, with enough old Marvel magic to lure fans back.",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+      }
+    ]
+  },
+  "box_office": {
+    "previews_usd": 72000000,
+    "previews_note": "Deadline’s Thursday estimate exceeds $72M, possibly reaching $75M. It is an early estimate, not a final studio tally.",
+    "opening_day_usd": null,
+    "opening_day_note": "No full US Friday result yet. Wednesday brought $101.3M across 28 international markets, excluding previews. Scott Mendelson’s partial Thursday update put overseas receipts around $128M, not a complete two-day total.",
+    "opening_weekend_domestic_usd": 310000000,
+    "opening_weekend_domestic_label": "projection",
+    "opening_weekend_domestic_note": "The $310M figure is an earlier conservative Disney estimate. Box Office Theory’s Thursday forecast was $350M to $390M. Neither figure is an actual weekend result.",
+    "opening_weekend_global_usd": 950000000,
+    "opening_weekend_global_label": "projection",
+    "opening_weekend_global_note": "Deadline pegged a $950-980M global start (Dec 18); earlier low-end $876M. Endgame's record is $1.22B.",
+    "notes": "No US IMAX at launch because Dune: Part Three holds those screens. Deadline reported about $185M in North American advance sales as of Tuesday. Advance sales are not additional box office."
+  },
+  "premise_spoiler_free": "With the multiverse collapsing and only a handful of Earths left, Reed Richards turns to his brilliant, masked old friend Victor von Doom for a plan to save them. Avengers, New Avengers, the Fantastic Four and the original X-Men must cross worlds and set aside old grudges, while a long-retired Steve Rogers steps back into the fight.",
+  "setup_recap": [
+    {
+      "title_id": "avengers-endgame",
+      "what_you_need_to_know": "Steve stays in the past with Peggy after returning the Stones. Tony dies defeating Thanos. The 2026 Encore adds Doom taking Banner and a TVA alarm about colliding worlds."
+    },
+    {
+      "title_id": "loki-s1",
+      "what_you_need_to_know": "The TVA prunes anyone who strays from the Sacred Timeline; killing He Who Remains made the timeline branch into a multiverse."
+    },
+    {
+      "title_id": "loki-s2",
+      "what_you_need_to_know": "Loki took the throne at the End of Time and became the living World Tree (Yggdrasil) holding every branch together - the 'World Heart' Doom later rips out."
+    },
+    {
+      "title_id": "doctor-strange-in-the-multiverse-of-madness",
+      "what_you_need_to_know": "Introduced incursions, where two universes collide and one or both die; Wanda seemingly perished under Mount Wundagore."
+    },
+    {
+      "title_id": "the-marvels",
+      "what_you_need_to_know": "Monica wakes in a parallel reality with Beast and Binary. The scene does not display a definitive universe number."
+    },
+    {
+      "title_id": "deadpool-and-wolverine",
+      "what_you_need_to_know": "Wade returns to Earth-10005 with a Wolverine from another world. Gambit, last seen with the resistance in the Void, also finds a way out."
+    },
+    {
+      "title_id": "black-panther-wakanda-forever",
+      "what_you_need_to_know": "Shuri took the Black Panther mantle and struck an uneasy truce with Namor's Talokan - the alliance the heroes need for a cannon."
+    },
+    {
+      "title_id": "captain-america-brave-new-world",
+      "what_you_need_to_know": "Sam Wilson fully embraced being Captain America and set out to rebuild the Avengers."
+    },
+    {
+      "title_id": "thunderbolts",
+      "what_you_need_to_know": "Bucky, Yelena, Walker, Alexei, Ghost and Bob (Sentry/Void) were branded the 'New Avengers'; the post-credits scene showed the Fantastic Four's ship arriving in their universe."
+    },
+    {
+      "title_id": "the-fantastic-four-first-steps",
+      "what_you_need_to_know": "Earth-828's FF beat Galactus and welcomed baby Franklin; the mid-credits scene showed Doom visiting Franklin."
+    },
+    {
+      "title_id": "spider-man-brand-new-day",
+      "what_you_need_to_know": "Tom Holland's Peter is tracked to outer space; the extended re-release adds Strange telling Wong that Doom is causing incursions and collecting powerful heroes."
+    },
+    {
+      "title_id": "vision-quest",
+      "what_you_need_to_know": "The finale's mid-credits scene has a hooded Doom resurrecting Wanda from the Wundagore rubble to take her power."
+    }
+  ],
+  "plot_beats": [
+    {
+      "n": 1,
+      "act": 1,
+      "beat": "A distress call from a possible last survivor plays over two colliding Earths. A small craft escapes the debris.",
+      "universes": [
+        "earth-1438"
+      ],
+      "characters": [
+        "tony-stark-1438"
+      ]
+    },
+    {
+      "n": 2,
+      "act": 1,
+      "beat": "The X-Men's Earth and Spider-Man's Earth are at war during an incursion; Cyclops sends Wolverine and Deadpool on a one-way bomb run despite Gambit's objections.",
+      "universes": [
+        "earth-10005",
+        "earth-1127"
+      ],
+      "characters": [
+        "scott-summers",
+        "remy-lebeau",
+        "logan-dw",
+        "wade-wilson"
+      ]
+    },
+    {
+      "n": 3,
+      "act": 1,
+      "beat": "Peter uses a glider to disarm the bomb and calls for Doc to activate their defense. Magneto re-arms the device and drops it on the city.",
+      "universes": [
+        "earth-1127",
+        "earth-10005"
+      ],
+      "characters": [
+        "peter-parker-raimi",
+        "logan-dw",
+        "wade-wilson",
+        "erik-lehnsherr",
+        "charles-xavier"
+      ]
+    },
+    {
+      "n": 4,
+      "act": 1,
+      "beat": "At a baseball game Reed spots two worlds on course to hit Earth-828 in 36 hours. Despite Sue’s misgivings, he asks Victor to help fire three cannons to push the worlds apart.",
+      "universes": [
+        "earth-828"
+      ],
+      "characters": [
+        "reed-richards",
+        "sue-storm",
+        "victor-von-doom",
+        "ben-grimm",
+        "johnny-storm",
+        "baseball-bob"
+      ]
+    },
+    {
+      "n": 5,
+      "act": 1,
+      "beat": "Reed's scan finds off-world residents: Steve Rogers and Peggy, raising their son James in hiding. A flashback reveals Loki pulled them from the post-Endgame 1940s to Earth-828 to dodge the TVA.",
+      "universes": [
+        "earth-828",
+        "branch-steve",
+        "tva"
+      ],
+      "characters": [
+        "steve-rogers",
+        "peggy-carter",
+        "james-rogers",
+        "loki",
+        "victor-von-doom"
+      ]
+    },
+    {
+      "n": 6,
+      "act": 1,
+      "beat": "Thor promises Love he will return. Sam gathers his Avengers while the New Avengers try to reach missing heroes. Aboard the incoming ship, Steve summons Mjolnir and Thor embraces him.",
+      "universes": [
+        "earth-616"
+      ],
+      "characters": [
+        "sam-wilson",
+        "thor",
+        "scott-lang",
+        "bucky-barnes",
+        "yelena-belova",
+        "alexei-shostakov",
+        "steve-rogers",
+        "bob-reynolds",
+        "love",
+        "joaquin-torres",
+        "john-walker",
+        "ava-starr",
+        "shang-chi"
+      ]
+    },
+    {
+      "n": 7,
+      "act": 2,
+      "beat": "Mixed teams split up: Johnny, Scott and Alexei go to the Earth-828 cannon; Shuri, Sue, Ben and Bucky win over a prickly Namor in Talokan; Reed, Doom, Sam, Yelena and Shang-Chi head to the X-Men's world.",
+      "universes": [
+        "earth-828",
+        "earth-616",
+        "earth-10005"
+      ],
+      "characters": [
+        "johnny-storm",
+        "scott-lang",
+        "alexei-shostakov",
+        "shuri",
+        "mbaku",
+        "namor",
+        "sue-storm",
+        "ben-grimm",
+        "bucky-barnes",
+        "john-walker",
+        "ava-starr",
+        "reed-richards",
+        "victor-von-doom",
+        "sam-wilson",
+        "yelena-belova",
+        "shang-chi",
+        "namora",
+        "attuma"
+      ]
+    },
+    {
+      "n": 8,
+      "act": 2,
+      "beat": "Mystique poses as a child, then copies Yelena. Sam fights Cyclops and Shang-Chi takes on Gambit until Xavier reads their intentions and offers Cerebro to power the cannon.",
+      "universes": [
+        "earth-10005"
+      ],
+      "characters": [
+        "charles-xavier",
+        "remy-lebeau",
+        "shang-chi",
+        "sam-wilson",
+        "scott-summers",
+        "yelena-belova",
+        "raven-darkholme",
+        "erik-lehnsherr",
+        "hank-mccoy",
+        "little-girl-10005",
+        "reed-richards",
+        "victor-von-doom"
+      ]
+    },
+    {
+      "n": 9,
+      "act": 2,
+      "beat": "Steve and Thor use Loki's TVA ID to reach the World Tree, where only three branches still live and Loki hangs dead with his chest torn open; the TVA lies in ruins.",
+      "universes": [
+        "tva"
+      ],
+      "characters": [
+        "steve-rogers",
+        "thor",
+        "loki"
+      ]
+    },
+    {
+      "n": 10,
+      "act": 2,
+      "beat": "A wounded Mobius directs Steve to a memory that Doom left for him. Steve’s arrival caused the blast that killed Victor’s family. Thor sees through the false Mobius and kills the witch posing as him.",
+      "universes": [
+        "tva",
+        "earth-828"
+      ],
+      "characters": [
+        "steve-rogers",
+        "thor",
+        "mobius",
+        "latverian-witches",
+        "valeria-von-doom",
+        "malachi-von-doom",
+        "gary",
+        "victor-von-doom"
+      ]
+    },
+    {
+      "n": 11,
+      "act": 2,
+      "beat": "Steve knocks Doom through a window with Mjolnir. Doom orders his witches to redirect the cannons on Earth-616 and Earth-828 at the mutants’ world, then reactivates the Sentinels.",
+      "universes": [
+        "earth-10005"
+      ],
+      "characters": [
+        "steve-rogers",
+        "victor-von-doom",
+        "reed-richards",
+        "thor",
+        "latverian-witches",
+        "sentinels-10005",
+        "charles-xavier"
+      ]
+    },
+    {
+      "n": 12,
+      "act": 2,
+      "beat": "Walker suggests flooding the cannon. Namor releases the sea and Sue traps the water around the gun, turning Shuri’s steam idea into an explosion. Namor rescues Sue.",
+      "universes": [
+        "earth-616"
+      ],
+      "characters": [
+        "shuri",
+        "namor",
+        "sue-storm",
+        "john-walker",
+        "ava-starr"
+      ]
+    },
+    {
+      "n": 13,
+      "act": 2,
+      "beat": "On Earth-828, Scott shrinks inside the rigged cannon and pulls its plug as it fires, dying while reciting a sponge-cake recipe to Cassie.",
+      "universes": [
+        "earth-828",
+        "earth-616"
+      ],
+      "characters": [
+        "scott-lang",
+        "cassie-lang",
+        "kate-bishop",
+        "kamala-khan",
+        "johnny-storm",
+        "herbie",
+        "alexei-shostakov"
+      ]
+    },
+    {
+      "n": 14,
+      "act": 2,
+      "beat": "With two guns destroyed, Doom turns the third on Earth-10005. Reed and Beast fail to overload it. Doom snaps Beast’s neck, Thor loses his fight against the beam, and Doom takes Reed.",
+      "universes": [
+        "earth-10005"
+      ],
+      "characters": [
+        "victor-von-doom",
+        "hank-mccoy",
+        "reed-richards",
+        "thor",
+        "erik-lehnsherr",
+        "shang-chi",
+        "remy-lebeau"
+      ]
+    },
+    {
+      "n": 15,
+      "act": 2,
+      "beat": "Nightcrawler cannot find Mystique. Steve and Thor escape by Bifrost. Cyclops stays behind to clear a path through the Sentinels, and Nightcrawler dies aboard the fleeing jet.",
+      "universes": [
+        "earth-10005"
+      ],
+      "characters": [
+        "scott-summers",
+        "kurt-wagner",
+        "raven-darkholme",
+        "sam-wilson",
+        "steve-rogers",
+        "thor",
+        "remy-lebeau",
+        "erik-lehnsherr",
+        "sentinels-10005"
+      ]
+    },
+    {
+      "n": 16,
+      "act": 2,
+      "beat": "Back on Earth-828, Steve finds his house empty: Doom has taken Peggy and James. The survivors regroup and learn Doom needs exactly two colliding worlds and the World Heart to cast his spell.",
+      "universes": [
+        "earth-828"
+      ],
+      "characters": [
+        "steve-rogers",
+        "peggy-carter",
+        "james-rogers",
+        "sue-storm",
+        "alexei-shostakov",
+        "erik-lehnsherr",
+        "yelena-belova"
+      ]
+    },
+    {
+      "n": 17,
+      "act": 3,
+      "beat": "Thor prays to Odin and receives the Odinforce; the heroes storm Latveria, where Doom's black smoke swallows Torres, Sam, Shuri and others.",
+      "universes": [
+        "earth-828"
+      ],
+      "characters": [
+        "thor",
+        "odin",
+        "joaquin-torres",
+        "sam-wilson",
+        "shuri",
+        "johnny-storm",
+        "ben-grimm"
+      ]
+    },
+    {
+      "n": 18,
+      "act": 3,
+      "beat": "Sue finds Wanda and a vault of prisoners, including Reed, Franklin, Peggy, James and heroes from multiple Earths. She nearly suffocates Doom with a force field before his coven traps her too.",
+      "universes": [
+        "earth-828"
+      ],
+      "characters": [
+        "sue-storm",
+        "victor-von-doom",
+        "wanda-maximoff",
+        "bruce-banner",
+        "stephen-strange",
+        "wong",
+        "carol-danvers",
+        "monica-rambeau",
+        "peter-parker",
+        "wade-wilson",
+        "logan-dw",
+        "reed-richards",
+        "franklin-richards",
+        "peggy-carter",
+        "james-rogers",
+        "latverian-witches",
+        "ben-grimm",
+        "johnny-storm"
+      ]
+    },
+    {
+      "n": 19,
+      "act": 3,
+      "beat": "Sentry takes over from Shang-Chi, Magneto and Namor. A witch disguised as Bob’s mother wounds Yelena and gets past Gambit. Through Xavier’s mental link she cuts off Sentry’s power.",
+      "universes": [
+        "earth-616",
+        "earth-828"
+      ],
+      "characters": [
+        "shang-chi",
+        "erik-lehnsherr",
+        "namor",
+        "charles-xavier",
+        "bob-reynolds",
+        "yelena-belova",
+        "remy-lebeau",
+        "latverian-witches",
+        "bobs-mother"
+      ]
+    },
+    {
+      "n": 20,
+      "act": 3,
+      "beat": "A witch impersonates Peggy to shake Steve’s resolve. Thor tears away Doom’s mask and hesitates at Stark’s face. Doom blasts through his chest, and Thor dies thinking of Love.",
+      "universes": [
+        "earth-828"
+      ],
+      "characters": [
+        "thor",
+        "victor-von-doom",
+        "love",
+        "steve-rogers",
+        "latverian-witches"
+      ]
+    },
+    {
+      "n": 21,
+      "act": 3,
+      "beat": "At his family's memorial, Doom shows Steve he can no longer lift Mjolnir, then reveals the ritual needs a pure soul: he sacrifices James into the World Heart.",
+      "universes": [
+        "earth-828"
+      ],
+      "characters": [
+        "victor-von-doom",
+        "steve-rogers",
+        "james-rogers",
+        "peggy-carter"
+      ]
+    },
+    {
+      "n": 22,
+      "act": 3,
+      "beat": "Earth-616 and Earth-828 collide; Doom fuses the remnants of the multiverse into Battleworld and rewrites the captives' memories.",
+      "universes": [
+        "earth-616",
+        "earth-828",
+        "battleworld"
+      ],
+      "characters": [
+        "victor-von-doom"
+      ]
+    },
+    {
+      "n": 23,
+      "act": 3,
+      "beat": "On Battleworld, Reed leads worship before a white-clad Doom and the transformed Fantastic Four. A battered Steve approaches an arena with a blade in hand.",
+      "universes": [
+        "battleworld"
+      ],
+      "characters": [
+        "victor-von-doom",
+        "reed-richards",
+        "sue-storm",
+        "ben-grimm",
+        "johnny-storm",
+        "steve-rogers",
+        "throne-room-courtier-ryan",
+        "throne-room-courtier-daniel"
+      ]
+    },
+    {
+      "n": 24,
+      "act": 3,
+      "beat": "The escape pod from the opening crashes on Battleworld bearing 'Stark Solutions'; inside, a variant Tony Stark opens his eyes as 'Back in Black' kicks in.",
+      "universes": [
+        "battleworld",
+        "earth-1438"
+      ],
+      "characters": [
+        "tony-stark-1438"
+      ]
+    }
+  ],
+  "ending": "Doom uses the World Heart and James’s sacrifice to turn the last collision into Battleworld. Reed leads worship at Doom’s throne, and Steve heads toward an arena. A Stark Solutions ship crashes on the new planet. Inside, a living Tony Stark opens his eyes.",
+  "post_credits": [
+    "The main story ends with the escape pod, before the credits. A dedication during the credits honors Patrick Stewart.",
+    "A title card promises God Emperor Doom’s return in Avengers: Secret Wars.",
+    "Infinity Vision only: a red dinosaur carries a red Hulk at the head of a mounted army. The location and the riders’ earlier identities are not specified."
+  ],
+  "sets_up_secret_wars": [
+    "Battleworld ruled by God Emperor Doom, divided into domains such as Avalon's Witchbreed, the Savage Land and the fighting pits of Helios.",
+    "Tony Stark variant (Stark Solutions pod) as the outsider who may be free of Doom's control - and shares his face.",
+    "Steve Rogers as an arena gladiator who has lost his son and his worthiness.",
+    "Doom plans to give the prisoners new memories. The film shows the changed Fantastic Four and Steve, but not every captive’s new identity.",
+    "The TVA's memory archive of 'stories' as a possible way to restore memories or reboot the multiverse.",
+    "Doom and the arriving Stark share a face, but the relationship remains unexplained.",
+    "A mounted Hulk army occupies an unnamed region of Battleworld. The Savage Land and Greenland are possible matches.",
+    "The fates of those caught in the last incursion are unresolved. Mystique was already missing after the earlier destruction of the X-Men’s world."
+  ],
+  "universes_in_film": [
+    {
+      "id": "earth-1438",
+      "designation": "Earth-1438 (distress call)",
+      "role": "The distress call is associated with the opening collision. The escape craft is later identified as a Stark Solutions ship.",
+      "fate": "destroyed"
+    },
+    {
+      "id": "earth-1127",
+      "designation": "Earth-1127 (provisional)",
+      "role": "The TVA monitor in Endgame Encore pairs this number with Earth-10005. It is the likely match for the bearded Spider-Man’s world, not proof of his identity.",
+      "fate": "The world shown at war is destroyed by Magneto’s bomb."
+    },
+    {
+      "id": "earth-96283",
+      "designation": "Earth-96283 (Raimi reference only)",
+      "role": "Maguire’s familiar face invites comparison with the Raimi trilogy. The film does not establish that its universe is the one at war.",
+      "fate": "not established"
+    },
+    {
+      "id": "earth-10005",
+      "designation": "Earth-10005 (Fox X-Men)",
+      "role": "Survives its first incursion, hosts a cannon and the alliance, then becomes Doom's target.",
+      "fate": "destroyed by its own cannon, aimed by Doom"
+    },
+    {
+      "id": "earth-828",
+      "designation": "Earth-828 (Fantastic Four)",
+      "role": "Home of the FF, Doom/Latveria and the hidden Rogers family; one cannon sabotaged here.",
+      "fate": "merged into Battleworld"
+    },
+    {
+      "id": "earth-616",
+      "designation": "Earth-616 (main MCU)",
+      "role": "Home of both Avengers teams, Wakanda and Talokan; one cannon destroyed here.",
+      "fate": "merged into Battleworld"
+    },
+    {
+      "id": "tva",
+      "designation": "TVA / End of Time (World Tree)",
+      "role": "Where Loki held the multiverse together; Doom stole the World Heart there.",
+      "fate": "Headquarters in ruins; Loki dead, Mobius presumed lost"
+    },
+    {
+      "id": "branch-steve",
+      "designation": "Steve's 1940s branch",
+      "role": "Where Steve stayed with Peggy until Loki moved them to Earth-828.",
+      "fate": "The family leaves; no separate fate is shown."
+    },
+    {
+      "id": "battleworld",
+      "designation": "Battleworld",
+      "role": "Doom's new single world built from the multiverse's remains.",
+      "fate": "created; ruled by God Emperor Doom"
+    },
+    {
+      "id": "other",
+      "designation": "Countless other universes",
+      "role": "Consumed by incursions after the World Heart was taken.",
+      "fate": "destroyed"
+    }
+  ],
+  "teams_in_film": [
+    {
+      "team_id": "avengers",
+      "mission": "Sam's rebuilt team; joins the cannon plan and the Latveria assault.",
+      "members": [
+        "sam-wilson",
+        "joaquin-torres",
+        "thor",
+        "scott-lang",
+        "shang-chi",
+        "steve-rogers"
+      ]
+    },
+    {
+      "team_id": "new-avengers",
+      "mission": "Government-branded ex-Thunderbolts; split across the cannon missions and guard Bob.",
+      "members": [
+        "bucky-barnes",
+        "yelena-belova",
+        "alexei-shostakov",
+        "john-walker",
+        "ava-starr",
+        "bob-reynolds"
+      ]
+    },
+    {
+      "team_id": "fantastic-four",
+      "mission": "Spot the incursion and design the cannons; end up as Doom's court.",
+      "members": [
+        "reed-richards",
+        "sue-storm",
+        "ben-grimm",
+        "johnny-storm",
+        "franklin-richards",
+        "herbie"
+      ]
+    },
+    {
+      "team_id": "x-men",
+      "mission": "Survivors of one incursion who reluctantly power the third cannon.",
+      "members": [
+        "charles-xavier",
+        "erik-lehnsherr",
+        "scott-summers",
+        "hank-mccoy",
+        "kurt-wagner",
+        "raven-darkholme",
+        "remy-lebeau",
+        "logan-dw",
+        "wade-wilson"
+      ]
+    },
+    {
+      "team_id": "wakanda",
+      "mission": "Shuri brokers access to Talokan for the Earth-616 cannon.",
+      "members": [
+        "shuri",
+        "mbaku"
+      ]
+    },
+    {
+      "team_id": "talokan",
+      "mission": "Power and then drown the Earth-616 cannon; hold the worlds apart.",
+      "members": [
+        "namor",
+        "namora",
+        "attuma"
+      ]
+    },
+    {
+      "team_id": "young-avengers",
+      "mission": "Keep order on Earth-616 as the sky falls.",
+      "members": [
+        "cassie-lang",
+        "kate-bishop",
+        "kamala-khan"
+      ]
+    },
+    {
+      "team_id": "tva",
+      "mission": "Already overrun; appears only in ruins and disguise.",
+      "members": [
+        "loki",
+        "mobius"
+      ]
+    },
+    {
+      "team_id": "latveria",
+      "mission": "Doom and his gold-masked coven engineer the end of the multiverse.",
+      "members": [
+        "victor-von-doom",
+        "latverian-witches",
+        "haazareth-emerald",
+        "haazareth-amethyst",
+        "haazareth-heliodor"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "victor-von-doom",
+      "name": "Doctor Doom",
+      "real_name": "Victor von Doom",
+      "actor": "Robert Downey Jr.",
+      "home_universe": "earth-828",
+      "team": "latveria",
+      "role_in_doomsday": "Latverian sorcerer-scientist and Reed's old MIT friend who poses as an ally, secretly tore the World Heart from Loki to collapse the multiverse, and rebuilds reality as Battleworld.",
+      "fate": "alive",
+      "fate_note": "Victorious; rules Battleworld as God Emperor.",
+      "screen_time": "lead",
+      "new_links": [
+        {
+          "to": "steve-rogers",
+          "type": "enemy",
+          "note": "blames him for his family's deaths"
+        },
+        {
+          "to": "reed-richards",
+          "type": "ally",
+          "note": "old friend he betrays, then brainwashes"
+        },
+        {
+          "to": "thor",
+          "type": "killed",
+          "note": "blasts him through the chest"
+        },
+        {
+          "to": "loki",
+          "type": "killed",
+          "note": "rips out the World Heart"
+        },
+        {
+          "to": "james-rogers",
+          "type": "killed",
+          "note": "sacrifices him to forge Battleworld"
+        },
+        {
+          "to": "valeria-von-doom",
+          "type": "family",
+          "note": "late wife"
+        },
+        {
+          "to": "malachi-von-doom",
+          "type": "family",
+          "note": "late son"
+        },
+        {
+          "to": "hank-mccoy",
+          "type": "killed",
+          "note": "snaps his neck"
+        },
+        {
+          "to": "wanda-maximoff",
+          "type": "enemy",
+          "note": "revived and imprisoned her to take her power"
+        }
+      ]
+    },
+    {
+      "id": "steve-rogers",
+      "name": "Steve Rogers",
+      "real_name": "Steve Rogers",
+      "actor": "Chris Evans",
+      "home_universe": "earth-616",
+      "team": "avengers",
+      "role_in_doomsday": "Living in hiding on Earth-828 with Peggy and their son after Loki relocated them; rejoins the fight, learns his arrival killed Doom's family, and loses his son to Doom's ritual.",
+      "fate": "displaced",
+      "fate_note": "Cannot lift Mjolnir at the memorial. On Battleworld he approaches an arena with a blade; what he remembers is unclear.",
+      "screen_time": "lead",
+      "new_links": [
+        {
+          "to": "peggy-carter",
+          "type": "romance",
+          "note": "married, living on Earth-828"
+        },
+        {
+          "to": "james-rogers",
+          "type": "family",
+          "note": "his 12-year-old son"
+        },
+        {
+          "to": "thor",
+          "type": "ally",
+          "note": "road trip to the World Tree"
+        },
+        {
+          "to": "victor-von-doom",
+          "type": "enemy",
+          "note": "Doom's chosen target for punishment"
+        },
+        {
+          "to": "bucky-barnes",
+          "type": "ally",
+          "note": "named his son James after him"
+        },
+        {
+          "to": "loki",
+          "type": "ally",
+          "note": "Loki hid him and Peggy from the TVA"
+        }
+      ]
+    },
+    {
+      "id": "thor",
+      "name": "Thor",
+      "real_name": "Thor Odinson",
+      "actor": "Chris Hemsworth",
+      "home_universe": "earth-616",
+      "team": "avengers",
+      "role_in_doomsday": "Haunted by dreams of Loki, he travels with Steve to the World Tree, finds his brother dead, and later receives the Odinforce for a final duel with Doom.",
+      "fate": "dead",
+      "fate_note": "Hesitates after unmasking Doom and seeing Stark's face; Doom blasts a hole through him and he dissolves toward Valhalla.",
+      "screen_time": "major",
+      "new_links": [
+        {
+          "to": "love",
+          "type": "family",
+          "note": "promised his daughter he'd come home"
+        },
+        {
+          "to": "odin",
+          "type": "family",
+          "note": "Odin grants him the Odinforce"
+        },
+        {
+          "to": "loki",
+          "type": "family",
+          "note": "finds his brother dead in the tree"
+        },
+        {
+          "to": "victor-von-doom",
+          "type": "killed",
+          "note": "killed by Doom"
+        },
+        {
+          "to": "steve-rogers",
+          "type": "ally",
+          "note": "lends him Mjolnir"
+        }
+      ]
+    },
+    {
+      "id": "reed-richards",
+      "name": "Mister Fantastic",
+      "real_name": "Reed Richards",
+      "actor": "Pedro Pascal",
+      "home_universe": "earth-828",
+      "team": "fantastic-four",
+      "role_in_doomsday": "Spots the coming incursion and designs the three-cannon plan with Doom, trusting his old friend until it is too late.",
+      "fate": "displaced",
+      "fate_note": "Captured; on Battleworld he preaches the glory of God Emperor Doom with no memory of the old world.",
+      "screen_time": "major",
+      "new_links": [
+        {
+          "to": "victor-von-doom",
+          "type": "ally",
+          "note": "MIT friend turned master"
+        },
+        {
+          "to": "sue-storm",
+          "type": "family",
+          "note": "wife"
+        },
+        {
+          "to": "franklin-richards",
+          "type": "family",
+          "note": "son"
+        },
+        {
+          "to": "hank-mccoy",
+          "type": "ally",
+          "note": "tries to overload the X-Men cannon together"
+        }
+      ]
+    },
+    {
+      "id": "sue-storm",
+      "name": "Invisible Woman",
+      "real_name": "Susan Storm",
+      "actor": "Vanessa Kirby",
+      "home_universe": "earth-828",
+      "team": "fantastic-four",
+      "role_in_doomsday": "Distrusts Victor from the start, helps Namor drown the Earth-616 cannon, then infiltrates Doom's fortress and nearly suffocates him before a witch freezes her.",
+      "fate": "displaced",
+      "fate_note": "Appears with white hair beside Doom on Battleworld. The film does not give her a new name or confirm a marriage.",
+      "screen_time": "major",
+      "new_links": [
+        {
+          "to": "namor",
+          "type": "ally",
+          "note": "destroy the 616 cannon together"
+        },
+        {
+          "to": "victor-von-doom",
+          "type": "enemy",
+          "note": "tries to kill him"
+        },
+        {
+          "to": "franklin-richards",
+          "type": "family",
+          "note": "son"
+        },
+        {
+          "to": "reed-richards",
+          "type": "family",
+          "note": "husband"
+        }
+      ]
+    },
+    {
+      "id": "ben-grimm",
+      "name": "The Thing",
+      "real_name": "Ben Grimm",
+      "actor": "Ebon Moss-Bachrach",
+      "home_universe": "earth-828",
+      "team": "fantastic-four",
+      "role_in_doomsday": "Brokers peace between M'Baku and Namor in Talokan and joins the Latveria assault.",
+      "fate": "displaced",
+      "fate_note": "Captured; reappears on Battleworld with black, molten-cracked rock skin.",
+      "screen_time": "supporting",
+      "new_links": [
+        {
+          "to": "namor",
+          "type": "ally",
+          "note": "Namor takes a liking to him"
+        },
+        {
+          "to": "mbaku",
+          "type": "ally",
+          "note": "bonds with Wakanda's king"
+        }
+      ]
+    },
+    {
+      "id": "johnny-storm",
+      "name": "Human Torch",
+      "real_name": "Johnny Storm",
+      "actor": "Joseph Quinn",
+      "home_universe": "earth-828",
+      "team": "fantastic-four",
+      "role_in_doomsday": "Ferries Scott and Alexei to the Earth-828 cannon and later lights up Doom inside the black smoke.",
+      "fate": "displaced",
+      "fate_note": "Captured; serves Doom on Battleworld.",
+      "screen_time": "supporting",
+      "new_links": [
+        {
+          "to": "scott-lang",
+          "type": "ally",
+          "note": "guides his cannon mission"
+        }
+      ]
+    },
+    {
+      "id": "franklin-richards",
+      "name": "Franklin Richards",
+      "real_name": "Franklin Richards",
+      "actor": "Freddie Morrison",
+      "home_universe": "earth-828",
+      "team": "fantastic-four",
+      "role_in_doomsday": "Reed and Sue’s young son has received uninvited visits from Victor, who plans to teach him on the new world.",
+      "fate": "displaced",
+      "fate_note": "Held in Doom's stasis vault for Battleworld.",
+      "screen_time": "cameo",
+      "new_links": [
+        {
+          "to": "victor-von-doom",
+          "type": "mentor",
+          "note": "Doom wants to teach him"
+        }
+      ]
+    },
+    {
+      "id": "herbie",
+      "name": "H.E.R.B.I.E.",
+      "real_name": "H.E.R.B.I.E.",
+      "actor": "Matthew Wood (voice)",
+      "home_universe": "earth-828",
+      "team": "fantastic-four",
+      "role_in_doomsday": "The FF's robot works out that Doom booby-trapped the Earth-828 cannon.",
+      "fate": "unknown",
+      "fate_note": "Not seen after the cannon mission.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "peggy-carter",
+      "name": "Peggy Carter",
+      "real_name": "Margaret Carter",
+      "actor": "Hayley Atwell",
+      "home_universe": "branch-steve",
+      "team": "other",
+      "role_in_doomsday": "Loki moves Peggy and Steve from their 1940s branch to Earth-828. Doom abducts her and James, and a witch uses her likeness to torment Steve.",
+      "fate": "displaced",
+      "fate_note": "Held in stasis beside Steve during the ritual. Her new life is not shown.",
+      "screen_time": "supporting",
+      "new_links": [
+        {
+          "to": "steve-rogers",
+          "type": "romance",
+          "note": "wife"
+        },
+        {
+          "to": "james-rogers",
+          "type": "family",
+          "note": "son"
+        }
+      ]
+    },
+    {
+      "id": "james-rogers",
+      "name": "James Rogers",
+      "real_name": "James Rogers",
+      "actor": "Wesley Holloway; Pacino Khan also listed in cast databases",
+      "home_universe": "earth-828",
+      "team": "other",
+      "role_in_doomsday": "Steve and Peggy's son, born on Earth-828 and named after Bucky; turns 12 on the day of the incursion.",
+      "fate": "dead",
+      "fate_note": "Sacrificed by Doom as the pure soul needed to ignite the World Heart (some outlets say his soul may persist inside it).",
+      "screen_time": "supporting",
+      "new_links": [
+        {
+          "to": "victor-von-doom",
+          "type": "killed",
+          "note": "sacrificed by Doom"
+        },
+        {
+          "to": "bucky-barnes",
+          "type": "family",
+          "note": "namesake"
+        }
+      ]
+    },
+    {
+      "id": "loki",
+      "name": "Loki",
+      "real_name": "Loki Laufeyson",
+      "actor": "Tom Hiddleston",
+      "home_universe": "branch-2012",
+      "team": "tva",
+      "role_in_doomsday": "In flashback, he rescues Steve and Peggy from the TVA and hides them on Earth-828; in the present he appears in Thor's dreams and is found dead in the World Tree.",
+      "fate": "dead",
+      "fate_note": "Doom ripped the World Heart from his chest at the End of Time, unravelling the multiverse.",
+      "screen_time": "supporting",
+      "new_links": [
+        {
+          "to": "victor-von-doom",
+          "type": "killed",
+          "note": "murdered by Doom"
+        },
+        {
+          "to": "steve-rogers",
+          "type": "ally",
+          "note": "saved him and Peggy"
+        },
+        {
+          "to": "thor",
+          "type": "family",
+          "note": "calls to him in dreams"
+        }
+      ]
+    },
+    {
+      "id": "mobius",
+      "name": "Mobius",
+      "real_name": "Mobius M. Mobius",
+      "actor": "Owen Wilson",
+      "home_universe": "tva",
+      "team": "tva",
+      "role_in_doomsday": "An apparently wounded Mobius guides Steve and Thor through the ruined TVA memory archive, but that Mobius is a Latverian witch in disguise.",
+      "fate": "dead",
+      "fate_note": "Presumed killed off-screen when Doom destroyed the TVA.",
+      "screen_time": "cameo",
+      "new_links": [
+        {
+          "to": "loki",
+          "type": "ally",
+          "note": "Loki's friend"
+        }
+      ]
+    },
+    {
+      "id": "sam-wilson",
+      "name": "Captain America",
+      "real_name": "Sam Wilson",
+      "actor": "Anthony Mackie",
+      "home_universe": "earth-616",
+      "team": "avengers",
+      "role_in_doomsday": "Leads the rebuilt Avengers, clashes with Cyclops on Earth-10005, rallies the survivors, and is snatched by Doom's smoke in Latveria.",
+      "fate": "displaced",
+      "fate_note": "The black smoke takes Sam. He appears in the vault, but his role on Battleworld is not shown.",
+      "screen_time": "major",
+      "new_links": [
+        {
+          "to": "joaquin-torres",
+          "type": "ally",
+          "note": "partner"
+        },
+        {
+          "to": "bucky-barnes",
+          "type": "ally",
+          "note": "rival team leader"
+        },
+        {
+          "to": "steve-rogers",
+          "type": "successor",
+          "note": "meets the young Steve again"
+        },
+        {
+          "to": "scott-summers",
+          "type": "enemy",
+          "note": "brief fight"
+        }
+      ]
+    },
+    {
+      "id": "joaquin-torres",
+      "name": "Falcon",
+      "real_name": "Joaquin Torres",
+      "actor": "Danny Ramirez",
+      "home_universe": "earth-616",
+      "team": "avengers",
+      "role_in_doomsday": "Scouts Doom's smoke cloud over Latveria and is the first to vanish.",
+      "fate": "displaced",
+      "fate_note": "Captured into stasis.",
+      "screen_time": "supporting",
+      "new_links": [
+        {
+          "to": "sam-wilson",
+          "type": "ally",
+          "note": "wingman"
+        }
+      ]
+    },
+    {
+      "id": "scott-lang",
+      "name": "Ant-Man",
+      "real_name": "Scott Lang",
+      "actor": "Paul Rudd",
+      "home_universe": "earth-616",
+      "team": "avengers",
+      "role_in_doomsday": "Shrinks into the sabotaged Earth-828 cannon and pulls the plug as it fires, reciting his aunt's sponge-cake recipe to Cassie on the phone.",
+      "fate": "dead",
+      "fate_note": "Incinerated inside the exploding cannon.",
+      "screen_time": "major",
+      "new_links": [
+        {
+          "to": "cassie-lang",
+          "type": "family",
+          "note": "last call with his daughter"
+        },
+        {
+          "to": "alexei-shostakov",
+          "type": "ally",
+          "note": "cannon teammate"
+        }
+      ]
+    },
+    {
+      "id": "cassie-lang",
+      "name": "Cassie Lang",
+      "real_name": "Cassie Lang",
+      "actor": "Kathryn Newton",
+      "home_universe": "earth-616",
+      "team": "young-avengers",
+      "role_in_doomsday": "Helps Kate and Kamala keep order on Earth-616 and takes her father's final call.",
+      "fate": "unknown",
+      "fate_note": "Last seen before Earth-616 collides with Earth-828.",
+      "screen_time": "supporting",
+      "new_links": [
+        {
+          "to": "scott-lang",
+          "type": "family",
+          "note": "loses her father"
+        }
+      ]
+    },
+    {
+      "id": "kate-bishop",
+      "name": "Hawkeye",
+      "real_name": "Kate Bishop",
+      "actor": "Hailee Steinfeld",
+      "home_universe": "earth-616",
+      "team": "young-avengers",
+      "role_in_doomsday": "Handles looters on Earth-616 alongside Cassie and Kamala.",
+      "fate": "unknown",
+      "fate_note": "Fate in the final incursion unknown.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "kamala-khan",
+      "name": "Ms. Marvel",
+      "real_name": "Kamala Khan",
+      "actor": "Iman Vellani",
+      "home_universe": "earth-616",
+      "team": "young-avengers",
+      "role_in_doomsday": "Part of the Earth-616 street-level crew with Cassie and Kate.",
+      "fate": "unknown",
+      "fate_note": "Fate in the final incursion unknown.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "bucky-barnes",
+      "name": "Winter Soldier",
+      "real_name": "Bucky Barnes",
+      "actor": "Sebastian Stan",
+      "home_universe": "earth-616",
+      "team": "new-avengers",
+      "role_in_doomsday": "De facto New Avengers leader; reunites with Steve, pushes for mixed teams, and joins the Talokan cannon mission.",
+      "fate": "displaced",
+      "fate_note": "Captured into Doom's stasis vault.",
+      "screen_time": "major",
+      "new_links": [
+        {
+          "to": "steve-rogers",
+          "type": "ally",
+          "note": "learns Steve's son is his namesake"
+        },
+        {
+          "to": "yelena-belova",
+          "type": "team",
+          "note": "teammate"
+        }
+      ]
+    },
+    {
+      "id": "yelena-belova",
+      "name": "Black Widow",
+      "real_name": "Yelena Belova",
+      "actor": "Florence Pugh",
+      "home_universe": "earth-616",
+      "team": "new-avengers",
+      "role_in_doomsday": "Goes to Earth-10005 (fighting a Yelena-shaped Mystique), then guards Xavier and Bob at Bob's mother's house.",
+      "fate": "unknown",
+      "fate_note": "Stabbed by a witch; fate after the final collision unclear.",
+      "screen_time": "major",
+      "new_links": [
+        {
+          "to": "bob-reynolds",
+          "type": "ally",
+          "note": "protects him"
+        },
+        {
+          "to": "raven-darkholme",
+          "type": "enemy",
+          "note": "fights her mirror image"
+        },
+        {
+          "to": "remy-lebeau",
+          "type": "ally",
+          "note": "defends Xavier together"
+        }
+      ]
+    },
+    {
+      "id": "alexei-shostakov",
+      "name": "Red Guardian",
+      "real_name": "Alexei Shostakov",
+      "actor": "David Harbour",
+      "home_universe": "earth-616",
+      "team": "new-avengers",
+      "role_in_doomsday": "Comic relief in a 'New Avengerz' suit; joins Scott at the Earth-828 cannon and babysits Franklin.",
+      "fate": "displaced",
+      "fate_note": "Listed among the heroes held for Battleworld (IGN).",
+      "screen_time": "supporting",
+      "new_links": [
+        {
+          "to": "scott-lang",
+          "type": "ally",
+          "note": "grieves him"
+        }
+      ]
+    },
+    {
+      "id": "john-walker",
+      "name": "U.S. Agent",
+      "real_name": "John Walker",
+      "actor": "Wyatt Russell",
+      "home_universe": "earth-616",
+      "team": "new-avengers",
+      "role_in_doomsday": "On the Talokan team; his blunt 'drown it' idea inspires the plan that destroys the Earth-616 cannon.",
+      "fate": "displaced",
+      "fate_note": "Listed among Doom's captives (IGN).",
+      "screen_time": "supporting",
+      "new_links": []
+    },
+    {
+      "id": "ava-starr",
+      "name": "Ghost",
+      "real_name": "Ava Starr",
+      "actor": "Hannah John-Kamen",
+      "home_universe": "earth-616",
+      "team": "new-avengers",
+      "role_in_doomsday": "Considered for phasing into the Earth-616 cannon before the water plan wins out.",
+      "fate": "displaced",
+      "fate_note": "Listed among Doom's captives (IGN).",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "bob-reynolds",
+      "name": "Sentry",
+      "real_name": "Bob Reynolds",
+      "actor": "Lewis Pullman",
+      "home_universe": "earth-616",
+      "team": "new-avengers",
+      "role_in_doomsday": "Afraid of his dark side, he sits out until Xavier coaches him from inside his mind; as Sentry he single-handedly holds two Earths apart.",
+      "fate": "unknown",
+      "fate_note": "Dark markings spread from Xavier to Bob, extinguishing Sentry’s glow. The Void does not emerge; Bob’s survival is uncertain.",
+      "screen_time": "supporting",
+      "new_links": [
+        {
+          "to": "charles-xavier",
+          "type": "mentor",
+          "note": "psychic therapy session"
+        },
+        {
+          "to": "yelena-belova",
+          "type": "ally",
+          "note": "protector"
+        }
+      ]
+    },
+    {
+      "id": "shang-chi",
+      "name": "Shang-Chi",
+      "real_name": "Xu Shang-Chi",
+      "actor": "Simu Liu",
+      "home_universe": "earth-616",
+      "team": "avengers",
+      "role_in_doomsday": "Brawls with Gambit on Earth-10005, then uses Magneto-charged Ten Rings to try to hold the last two Earths apart.",
+      "fate": "unknown",
+      "fate_note": "Caught in the final collision.",
+      "screen_time": "supporting",
+      "new_links": [
+        {
+          "to": "remy-lebeau",
+          "type": "enemy",
+          "note": "headline fight, then ally"
+        },
+        {
+          "to": "erik-lehnsherr",
+          "type": "ally",
+          "note": "Magneto powers the Ten Rings"
+        }
+      ]
+    },
+    {
+      "id": "shuri",
+      "name": "Black Panther",
+      "real_name": "Shuri",
+      "actor": "Letitia Wright",
+      "home_universe": "earth-616",
+      "team": "wakanda",
+      "role_in_doomsday": "Leads Wakanda's contribution, opens Talokan to the visitors, devises the steam-blast trick, and charges Doom in Latveria.",
+      "fate": "displaced",
+      "fate_note": "Captured into stasis.",
+      "screen_time": "supporting",
+      "new_links": [
+        {
+          "to": "namor",
+          "type": "ally",
+          "note": "uneasy truce"
+        },
+        {
+          "to": "mbaku",
+          "type": "ally",
+          "note": "her king"
+        }
+      ]
+    },
+    {
+      "id": "mbaku",
+      "name": "M'Baku",
+      "real_name": "M'Baku",
+      "actor": "Winston Duke",
+      "home_universe": "earth-616",
+      "team": "wakanda",
+      "role_in_doomsday": "Now king of Wakanda; trades insults with Namor in Talokan.",
+      "fate": "unknown",
+      "fate_note": "Fate in the final incursion unknown.",
+      "screen_time": "supporting",
+      "new_links": [
+        {
+          "to": "namor",
+          "type": "enemy",
+          "note": "bickering kings"
+        },
+        {
+          "to": "ben-grimm",
+          "type": "ally",
+          "note": "new friend"
+        }
+      ]
+    },
+    {
+      "id": "namor",
+      "name": "Namor",
+      "real_name": "K'uk'ulkan",
+      "actor": "Tenoch Huerta Mejía",
+      "home_universe": "earth-616",
+      "team": "talokan",
+      "role_in_doomsday": "Agrees to power the Earth-616 cannon, floods it so Sue can trap the water, rescues Sue, and raises an ocean column to hold the worlds apart.",
+      "fate": "unknown",
+      "fate_note": "Caught in the final collision.",
+      "screen_time": "supporting",
+      "new_links": [
+        {
+          "to": "sue-storm",
+          "type": "ally",
+          "note": "saves her from the flood"
+        },
+        {
+          "to": "ben-grimm",
+          "type": "ally",
+          "note": "likes him"
+        }
+      ]
+    },
+    {
+      "id": "namora",
+      "name": "Namora",
+      "real_name": "Namora",
+      "actor": "Mabel Cadena",
+      "home_universe": "earth-616",
+      "team": "talokan",
+      "role_in_doomsday": "Namor's cousin, present in Talokan.",
+      "fate": "unknown",
+      "fate_note": "Not addressed.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "attuma",
+      "name": "Attuma",
+      "real_name": "Attuma",
+      "actor": "Alex Livinalli",
+      "home_universe": "earth-616",
+      "team": "talokan",
+      "role_in_doomsday": "Talokanil warrior at Namor's side.",
+      "fate": "unknown",
+      "fate_note": "Not addressed.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "charles-xavier",
+      "name": "Professor X",
+      "real_name": "Charles Xavier",
+      "actor": "Patrick Stewart",
+      "home_universe": "earth-10005",
+      "team": "x-men",
+      "role_in_doomsday": "Haunted by the bomb his side used, he stops the brawl at his school, powers a cannon with Cerebro, and later steadies Sentry from inside Bob's mind.",
+      "fate": "unknown",
+      "fate_note": "A witch attacks Xavier through his psychic connection to Sentry. The link fails, but the film does not show Xavier die.",
+      "screen_time": "major",
+      "new_links": [
+        {
+          "to": "erik-lehnsherr",
+          "type": "ally",
+          "note": "comforts his guilt-ridden friend"
+        },
+        {
+          "to": "bob-reynolds",
+          "type": "mentor",
+          "note": "therapy that unleashes Sentry"
+        },
+        {
+          "to": "victor-von-doom",
+          "type": "enemy",
+          "note": "reads and attacks his mind"
+        }
+      ]
+    },
+    {
+      "id": "erik-lehnsherr",
+      "name": "Magneto",
+      "real_name": "Erik Lehnsherr",
+      "actor": "Ian McKellen",
+      "home_universe": "earth-10005",
+      "team": "x-men",
+      "role_in_doomsday": "Opens the film by hijacking the antimatter bomb and destroying Spider-Man's Earth, carries the guilt, duels Doom, and later charges the Ten Rings.",
+      "fate": "unknown",
+      "fate_note": "Caught in the final collision.",
+      "screen_time": "major",
+      "new_links": [
+        {
+          "to": "peter-parker-raimi",
+          "type": "killed",
+          "note": "detonates the bomb that destroys his world"
+        },
+        {
+          "to": "charles-xavier",
+          "type": "ally",
+          "note": "old friend"
+        },
+        {
+          "to": "shang-chi",
+          "type": "ally",
+          "note": "powers the Ten Rings"
+        }
+      ]
+    },
+    {
+      "id": "scott-summers",
+      "name": "Cyclops",
+      "real_name": "Scott Summers",
+      "actor": "James Marsden",
+      "home_universe": "earth-10005",
+      "team": "x-men",
+      "role_in_doomsday": "X-Men field leader who orders the bomb run, distrusts the visitors, and gets his 'To me, my X-Men' moment.",
+      "fate": "dead",
+      "fate_note": "Stays behind, pulls off his visor, and blasts the Sentinels as his Earth implodes.",
+      "screen_time": "supporting",
+      "new_links": [
+        {
+          "to": "remy-lebeau",
+          "type": "team",
+          "note": "orders him to escape"
+        },
+        {
+          "to": "logan-dw",
+          "type": "team",
+          "note": "sent him on the bomb mission"
+        }
+      ]
+    },
+    {
+      "id": "hank-mccoy",
+      "name": "Beast",
+      "real_name": "Hank McCoy",
+      "actor": "Kelsey Grammer",
+      "home_universe": "earth-10005",
+      "team": "x-men",
+      "role_in_doomsday": "Tries with Reed to overload the Earth-10005 cannon using Cerebro's fusion cells.",
+      "fate": "dead",
+      "fate_note": "Doom catches him mid-lunge and snaps his neck with magic.",
+      "screen_time": "supporting",
+      "new_links": [
+        {
+          "to": "victor-von-doom",
+          "type": "killed",
+          "note": "killed by Doom"
+        },
+        {
+          "to": "reed-richards",
+          "type": "ally",
+          "note": "science partner"
+        }
+      ]
+    },
+    {
+      "id": "kurt-wagner",
+      "name": "Nightcrawler",
+      "real_name": "Kurt Wagner",
+      "actor": "Alan Cumming",
+      "home_universe": "earth-10005",
+      "team": "x-men",
+      "role_in_doomsday": "Searches the collapsing school for Mystique and Steve while the Sentinels attack.",
+      "fate": "dead",
+      "fate_note": "Mortally wounded; dies aboard the X-Jet as Sam closes his eyes.",
+      "screen_time": "supporting",
+      "new_links": [
+        {
+          "to": "raven-darkholme",
+          "type": "family",
+          "note": "searches for her in vain"
+        }
+      ]
+    },
+    {
+      "id": "raven-darkholme",
+      "name": "Mystique",
+      "real_name": "Raven Darkhölme",
+      "actor": "Rebecca Romijn",
+      "home_universe": "earth-10005",
+      "team": "x-men",
+      "role_in_doomsday": "Ambushes the visitors disguised as a child, then fights Yelena wearing Yelena's face.",
+      "fate": "unknown",
+      "fate_note": "Missing when Earth-10005 is destroyed; body never found (Wikipedia lists her among the dead).",
+      "screen_time": "supporting",
+      "new_links": [
+        {
+          "to": "yelena-belova",
+          "type": "enemy",
+          "note": "mirror fight"
+        }
+      ]
+    },
+    {
+      "id": "remy-lebeau",
+      "name": "Gambit",
+      "real_name": "Remy LeBeau",
+      "actor": "Channing Tatum",
+      "home_universe": "void",
+      "team": "x-men",
+      "role_in_doomsday": "After escaping the Void, Remy joins the X-Men on Earth-10005. He objects to the bombing, pilots the escape jet and fights a witch at Bob’s house.",
+      "fate": "unknown",
+      "fate_note": "He charges the witch’s mask, but she reappears behind Xavier. Remy’s fate after the collision is unknown.",
+      "screen_time": "supporting",
+      "new_links": [
+        {
+          "to": "shang-chi",
+          "type": "enemy",
+          "note": "fight-turned-friendship"
+        },
+        {
+          "to": "yelena-belova",
+          "type": "ally",
+          "note": "guards Xavier"
+        }
+      ]
+    },
+    {
+      "id": "logan-dw",
+      "name": "Wolverine",
+      "real_name": "Logan",
+      "actor": "Hugh Jackman",
+      "home_universe": "worst-wolverine",
+      "team": "x-men",
+      "role_in_doomsday": "Now fighting for Earth-10005, Logan and Wade carry an antimatter bomb to Spider-Man’s world. Logan fights Peter in the rain.",
+      "fate": "displaced",
+      "fate_note": "Seemingly dies with that world but is found in Doom's stasis vault.",
+      "screen_time": "cameo",
+      "new_links": [
+        {
+          "to": "wade-wilson",
+          "type": "ally",
+          "note": "suicide-mission partner"
+        },
+        {
+          "to": "peter-parker-raimi",
+          "type": "enemy",
+          "note": "fights, then offers a hand"
+        }
+      ]
+    },
+    {
+      "id": "wade-wilson",
+      "name": "Deadpool",
+      "real_name": "Wade Wilson",
+      "actor": "Ryan Reynolds",
+      "home_universe": "earth-10005",
+      "team": "x-men",
+      "role_in_doomsday": "Fanboys over Spider-Man while arming the antimatter bomb.",
+      "fate": "displaced",
+      "fate_note": "Captured by Doom rather than killed.",
+      "screen_time": "cameo",
+      "new_links": [
+        {
+          "to": "logan-dw",
+          "type": "ally",
+          "note": "partner"
+        },
+        {
+          "to": "peter-parker-raimi",
+          "type": "enemy",
+          "note": "fights him"
+        }
+      ]
+    },
+    {
+      "id": "peter-parker-raimi",
+      "name": "Spider-Man",
+      "real_name": "Peter Parker",
+      "actor": "Tobey Maguire",
+      "home_universe": "earth-1127",
+      "team": "other",
+      "role_in_doomsday": "This bearded Peter believes a deflection field can save both planets. He disarms the bomb and calls for Doc, but Magneto intervenes.",
+      "fate": "dead",
+      "fate_note": "Presumed dead as his world explodes. Neither his body nor a rescue is shown; his link to the Raimi timeline is unresolved.",
+      "screen_time": "cameo",
+      "new_links": [
+        {
+          "to": "erik-lehnsherr",
+          "type": "enemy",
+          "note": "destroys his world"
+        },
+        {
+          "to": "logan-dw",
+          "type": "enemy",
+          "note": "fights"
+        },
+        {
+          "to": "wade-wilson",
+          "type": "enemy",
+          "note": "fights"
+        }
+      ]
+    },
+    {
+      "id": "tony-stark-1438",
+      "name": "Tony Stark (variant)",
+      "real_name": "Anthony Stark",
+      "actor": "Robert Downey Jr.",
+      "home_universe": "earth-1438",
+      "team": "other",
+      "role_in_doomsday": "A distress call reports a possible sole survivor of Earth-1438. The escaping ship later crashes on Battleworld with a living Tony Stark inside.",
+      "fate": "alive",
+      "fate_note": "Wakes on Battleworld, apparently free of Doom's control.",
+      "screen_time": "cameo",
+      "new_links": [
+        {
+          "to": "tony-stark",
+          "type": "variant",
+          "note": "alternate-universe Iron Man"
+        }
+      ]
+    },
+    {
+      "id": "wanda-maximoff",
+      "name": "Scarlet Witch",
+      "real_name": "Wanda Maximoff",
+      "actor": "Elizabeth Olsen",
+      "home_universe": "earth-616",
+      "team": "other",
+      "role_in_doomsday": "After the Wundagore encounter teased in VisionQuest, Wanda is the first prisoner Sue discovers. Doom describes how difficult it was to take her power.",
+      "fate": "displaced",
+      "fate_note": "Suspended in stasis; Doom says she gave him the most trouble.",
+      "screen_time": "cameo",
+      "new_links": [
+        {
+          "to": "victor-von-doom",
+          "type": "enemy",
+          "note": "her power was taken"
+        }
+      ]
+    },
+    {
+      "id": "bruce-banner",
+      "name": "Hulk",
+      "real_name": "Bruce Banner",
+      "actor": "Mark Ruffalo",
+      "home_universe": "earth-616",
+      "team": "avengers",
+      "role_in_doomsday": "Vanished from a military bunker; found frozen in Doom's collection.",
+      "fate": "displaced",
+      "fate_note": "Captive for Battleworld.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "stephen-strange",
+      "name": "Doctor Strange",
+      "real_name": "Stephen Strange",
+      "actor": "Benedict Cumberbatch",
+      "home_universe": "earth-616",
+      "team": "masters-of-mystic-arts",
+      "role_in_doomsday": "Found in Doom's collection.",
+      "fate": "displaced",
+      "fate_note": "Captive for Battleworld.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "wong",
+      "name": "Wong",
+      "real_name": "Wong",
+      "actor": "Benedict Wong",
+      "home_universe": "earth-616",
+      "team": "masters-of-mystic-arts",
+      "role_in_doomsday": "Found in Doom's collection.",
+      "fate": "displaced",
+      "fate_note": "Captive for Battleworld.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "carol-danvers",
+      "name": "Captain Marvel",
+      "real_name": "Carol Danvers",
+      "actor": "Brie Larson",
+      "home_universe": "earth-616",
+      "team": "avengers",
+      "role_in_doomsday": "Found in Doom's collection.",
+      "fate": "displaced",
+      "fate_note": "Captive for Battleworld.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "monica-rambeau",
+      "name": "Photon",
+      "real_name": "Monica Rambeau",
+      "actor": "Teyonah Parris",
+      "home_universe": "earth-616",
+      "team": "other",
+      "role_in_doomsday": "Last seen with Beast in a parallel universe, Monica is now in Doom’s collection. The capture happens off screen.",
+      "fate": "displaced",
+      "fate_note": "Captive for Battleworld.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "peter-parker",
+      "name": "Spider-Man",
+      "real_name": "Peter Parker",
+      "actor": "Tom Holland",
+      "home_universe": "earth-616",
+      "team": "other",
+      "role_in_doomsday": "Peter misses a meeting with the New Avengers. A masked Spider-Man in the Brand New Day suit appears in the vault.",
+      "fate": "displaced",
+      "fate_note": "Held in stasis. Cast coverage identifies him as Holland’s Peter, but the mask stays on.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "love",
+      "name": "Love",
+      "real_name": "Love",
+      "actor": "India Rose Hemsworth",
+      "home_universe": "earth-616",
+      "team": "asgard",
+      "role_in_doomsday": "Thor leaves his daughter to protect the Asgardians. A witch uses his promise to return against him.",
+      "fate": "unknown",
+      "fate_note": "Left on Earth-616 with Valkyrie.",
+      "screen_time": "cameo",
+      "new_links": [
+        {
+          "to": "thor",
+          "type": "family",
+          "note": "adoptive father"
+        }
+      ]
+    },
+    {
+      "id": "odin",
+      "name": "Odin",
+      "real_name": "Odin Borson",
+      "actor": "Anthony Hopkins (voice)",
+      "home_universe": "earth-616",
+      "team": "asgard",
+      "role_in_doomsday": "Answers Thor's prayer, calls him worthy, and grants the Odinforce.",
+      "fate": "dead",
+      "fate_note": "Voice from beyond.",
+      "screen_time": "cameo",
+      "new_links": [
+        {
+          "to": "thor",
+          "type": "family",
+          "note": "grants Odinforce"
+        }
+      ]
+    },
+    {
+      "id": "valeria-von-doom",
+      "name": "Valeria von Doom",
+      "real_name": "Valeria von Doom",
+      "actor": "Sandra Hüller",
+      "home_universe": "earth-828",
+      "team": "latveria",
+      "role_in_doomsday": "Doom's wife, seen only in wordless flashback.",
+      "fate": "dead",
+      "fate_note": "Killed in the lab blast set off by Steve and Peggy's arrival.",
+      "screen_time": "cameo",
+      "new_links": [
+        {
+          "to": "victor-von-doom",
+          "type": "family",
+          "note": "wife"
+        }
+      ]
+    },
+    {
+      "id": "malachi-von-doom",
+      "name": "Malachi von Doom",
+      "real_name": "Malachi von Doom",
+      "actor": "Jax James",
+      "home_universe": "earth-828",
+      "team": "latveria",
+      "role_in_doomsday": "Doom's young son, killed in the same lab accident; his never-celebrated 12th birthday mirrors James's.",
+      "fate": "dead",
+      "fate_note": "Killed in flashback.",
+      "screen_time": "cameo",
+      "new_links": [
+        {
+          "to": "victor-von-doom",
+          "type": "family",
+          "note": "son"
+        }
+      ]
+    },
+    {
+      "id": "latverian-witches",
+      "name": "Latverian Witches",
+      "real_name": "The Haazareth",
+      "actor": "Josie Pocock, Katya Hazel Boirand, Kendal Olivia Barrett",
+      "home_universe": "earth-828",
+      "team": "latveria",
+      "role_in_doomsday": "Gold-masked occult servants Doom pulled from the land of the dead; they impersonate Mobius, Peggy and Bob's mother, freeze Sue, and corrupt Xavier and Sentry.",
+      "fate": "unknown",
+      "fate_note": "Thor defeats one witch at the TVA. The masks conceal their faces, and the film does not settle the fate of the entire coven.",
+      "screen_time": "supporting",
+      "new_links": [
+        {
+          "to": "victor-von-doom",
+          "type": "ally",
+          "note": "his coven"
+        }
+      ]
+    },
+    {
+      "id": "gary",
+      "name": "Congressman Gary",
+      "real_name": "Gary",
+      "actor": "Wendell Pierce",
+      "home_universe": "earth-616",
+      "team": "other",
+      "role_in_doomsday": "The congressman from Thunderbolts* appears on a background screen at the TVA.",
+      "fate": "unknown",
+      "fate_note": "Not addressed.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "haazareth-emerald",
+      "name": "Haazareth Emerald",
+      "real_name": "Haazareth Emerald",
+      "actor": "Josie Pocock",
+      "home_universe": "earth-828",
+      "team": "latveria",
+      "role_in_doomsday": "The green-clad member of Doom’s masked coven, which uses disguises to ambush the heroes.",
+      "fate": "unknown",
+      "fate_note": "The film does not clearly match each witch’s name to her final appearance.",
+      "screen_time": "cameo",
+      "new_links": [
+        {
+          "to": "victor-von-doom",
+          "type": "ally",
+          "note": "Serves Doom’s coven"
+        }
+      ]
+    },
+    {
+      "id": "haazareth-amethyst",
+      "name": "Haazareth Amethyst",
+      "real_name": "Haazareth Amethyst",
+      "actor": "Katya Hazel Boirand",
+      "home_universe": "earth-828",
+      "team": "latveria",
+      "role_in_doomsday": "One of the three witches who enforce Doom’s orders as the heroes race to stop the cannons.",
+      "fate": "unknown",
+      "fate_note": "The film does not clearly match each witch’s name to her final appearance.",
+      "screen_time": "cameo",
+      "new_links": [
+        {
+          "to": "victor-von-doom",
+          "type": "ally",
+          "note": "Serves Doom’s coven"
+        }
+      ]
+    },
+    {
+      "id": "haazareth-heliodor",
+      "name": "Haazareth Heliodor",
+      "real_name": "Haazareth Heliodor",
+      "actor": "Kendal Olivia Barrett",
+      "home_universe": "earth-828",
+      "team": "latveria",
+      "role_in_doomsday": "A masked servant of Doom. Her coven uses stolen faces and magic to undermine the final defense.",
+      "fate": "unknown",
+      "fate_note": "The film does not clearly match each witch’s name to her final appearance.",
+      "screen_time": "cameo",
+      "new_links": [
+        {
+          "to": "victor-von-doom",
+          "type": "ally",
+          "note": "Serves Doom’s coven"
+        }
+      ]
+    },
+    {
+      "id": "bobs-mother",
+      "name": "Bob’s mother",
+      "real_name": "Bob’s mother",
+      "actor": "Nicola Wright",
+      "home_universe": "earth-616",
+      "team": "other",
+      "role_in_doomsday": "Yelena finds a woman who looks like Bob’s mother on the kitchen floor. The apparent victim is a witch in disguise.",
+      "fate": "unknown",
+      "fate_note": "The real woman’s whereabouts are not established.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "little-girl-10005",
+      "name": "Little girl",
+      "real_name": "Little girl",
+      "actor": "Matilda Firth",
+      "home_universe": "earth-10005",
+      "team": "other",
+      "role_in_doomsday": "Yelena approaches a child hiding at Xavier’s school. The child’s face is Mystique’s disguise.",
+      "fate": "unknown",
+      "fate_note": "The disguise ends as Mystique attacks; no separate child is established.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "sentinels-10005",
+      "name": "Sentinels",
+      "real_name": "Sentinels",
+      "actor": "Visual effects",
+      "home_universe": "earth-10005",
+      "team": "other",
+      "role_in_doomsday": "Mutant-hunting machines once pressed into service to defend Earth-10005. Doom reactivates them against the X-Men.",
+      "fate": "dead",
+      "fate_note": "Cyclops destroys the machines surrounding the jet as the planet breaks apart.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "congressional-aide",
+      "name": "Congressional aide",
+      "real_name": "Congressional aide",
+      "actor": "Joseph Culp",
+      "home_universe": "earth-616",
+      "team": "other",
+      "role_in_doomsday": "A minor congressional role credited alongside Congressman Gary.",
+      "fate": "unknown",
+      "fate_note": "No individual outcome shown.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "baseball-bob",
+      "name": "Baseball Bob",
+      "real_name": "Baseball Bob",
+      "actor": "John Schwab",
+      "home_universe": "earth-828",
+      "team": "other",
+      "role_in_doomsday": "A minor role in the baseball sequence where Reed notices the approaching worlds.",
+      "fate": "unknown",
+      "fate_note": "No individual outcome shown.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "throne-room-courtier-ryan",
+      "name": "Throne room courtier",
+      "real_name": "Throne room courtier",
+      "actor": "Ryan Omoto",
+      "home_universe": "battleworld",
+      "team": "other",
+      "role_in_doomsday": "One of the courtiers in the throne room of Doom’s new order.",
+      "fate": "alive",
+      "fate_note": "Seen at court; no earlier identity is given.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "throne-room-courtier-daniel",
+      "name": "Throne room courtier",
+      "real_name": "Throne room courtier",
+      "actor": "Daniel Omoto",
+      "home_universe": "battleworld",
+      "team": "other",
+      "role_in_doomsday": "One of the courtiers in the throne room of Doom’s new order.",
+      "fate": "alive",
+      "fate_note": "Seen at court; no earlier identity is given.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "female-on-screen-reader",
+      "name": "Female on-screen reader",
+      "real_name": "Female on-screen reader",
+      "actor": "Natasha Arancini",
+      "home_universe": "other",
+      "team": "other",
+      "role_in_doomsday": "Listed in the performance credits as an on-screen reader. No named character or specific reality is identified.",
+      "fate": "unknown",
+      "fate_note": "No story outcome assigned.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "male-on-screen-reader",
+      "name": "Male on-screen reader",
+      "real_name": "Male on-screen reader",
+      "actor": "Leon Ockenden",
+      "home_universe": "other",
+      "team": "other",
+      "role_in_doomsday": "Listed in the performance credits as an on-screen reader. No named character or specific reality is identified.",
+      "fate": "unknown",
+      "fate_note": "No story outcome assigned.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "red-hulk-battleworld",
+      "name": "Red Hulk rider",
+      "real_name": "Identity unknown",
+      "actor": "Performer not confirmed",
+      "home_universe": "battleworld",
+      "team": "other",
+      "role_in_doomsday": "In the Infinity Vision credits scene, a red Hulk rides at the head of a mounted force. Nothing identifies him as Thaddeus Ross.",
+      "fate": "alive",
+      "fate_note": "Seen riding across Battleworld.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "red-dinosaur-battleworld",
+      "name": "Red dinosaur",
+      "real_name": "Unidentified dinosaur",
+      "actor": "Visual effects",
+      "home_universe": "battleworld",
+      "team": "other",
+      "role_in_doomsday": "A close-up of a reptilian eye reveals a mount carrying a red Hulk. The film does not call it Devil Dinosaur.",
+      "fate": "alive",
+      "fate_note": "Seen leading the herd.",
+      "screen_time": "cameo",
+      "new_links": []
+    },
+    {
+      "id": "hulk-riders-battleworld",
+      "name": "Mounted Hulks",
+      "real_name": "Mounted Hulks",
+      "actor": "Visual effects",
+      "home_universe": "battleworld",
+      "team": "other",
+      "role_in_doomsday": "More armed Hulks follow the lead rider on dinosaurs in the exclusive credits scene.",
+      "fate": "alive",
+      "fate_note": "Active on Battleworld.",
+      "screen_time": "cameo",
+      "new_links": []
+    }
+  ],
+  "deaths": [
+    {
+      "character_id": "peter-parker-raimi",
+      "how": "Presumed killed when his world explodes. No body or escape is shown, and his identity as the original Raimi Peter is uncertain."
+    },
+    {
+      "character_id": "loki",
+      "how": "Off-screen; Doom tore the World Heart from his chest."
+    },
+    {
+      "character_id": "mobius",
+      "how": "Presumed lost in the TVA attack. The apparent survivor is an impostor; the real Mobius is not shown dying."
+    },
+    {
+      "character_id": "valeria-von-doom",
+      "how": "Lab explosion triggered by Steve and Peggy's arrival (flashback)."
+    },
+    {
+      "character_id": "malachi-von-doom",
+      "how": "Same lab explosion (flashback)."
+    },
+    {
+      "character_id": "latverian-witches",
+      "how": "One member only: Thor kills the witch posing as Mobius at the TVA. The film does not identify which of the three died."
+    },
+    {
+      "character_id": "scott-lang",
+      "how": "Incinerated pulling the plug inside the Earth-828 cannon."
+    },
+    {
+      "character_id": "hank-mccoy",
+      "how": "Neck magically snapped by Doom."
+    },
+    {
+      "character_id": "scott-summers",
+      "how": "Stays behind blasting Sentinels as Earth-10005 implodes."
+    },
+    {
+      "character_id": "kurt-wagner",
+      "how": "Mortal wound from the Sentinel battle; dies on the X-Jet."
+    },
+    {
+      "character_id": "thor",
+      "how": "Doom blasts through his chest after Thor hesitates at Stark's face."
+    },
+    {
+      "character_id": "james-rogers",
+      "how": "Doom transforms James into light to power the World Heart. Whether his soul survives is unresolved."
+    }
+  ],
+  "revelations": [
+    "Doom started the collapse himself by ripping the World Heart out of Loki at the World Tree, which set the universes colliding.",
+    "After Endgame, Loki moved Steve and Peggy to Earth-828 to hide them from the TVA; they raised a son, James, there for 12 years.",
+    "Their arrival sent an energy wave through Doom's lab that killed his wife Valeria and son, so Doom blames Steve's 'selfish' choice for everything.",
+    "Doom has Stark’s face and claims to have buried thousands of Starks. The film does not explain the resemblance or confirm that they are variants.",
+    "Doom joined Reed's three-cannon plan only to eliminate one world: his spell needs exactly two colliding Earths, the World Heart and a pure-souled sacrifice.",
+    "Doom spent years collecting gods and heroes from across the multiverse to steal their power, including the revived Scarlet Witch.",
+    "The TVA kept memory backups of nearly everyone in case the multiverse ever needed a restart.",
+    "Steve is no longer worthy of Mjolnir.",
+    "A shattered Kang mask in the castle hints at a previous confrontation, not proof that the entire Council died."
+  ],
+  "timeline_links": [
+    {
+      "from_universe": "earth-1438",
+      "to_universe": "other",
+      "type": "incursion",
+      "note": "Cold-open collision; one pod escapes."
+    },
+    {
+      "from_universe": "earth-10005",
+      "to_universe": "earth-1127",
+      "type": "incursion",
+      "note": "The two worlds go to war."
+    },
+    {
+      "from_universe": "earth-10005",
+      "to_universe": "earth-1127",
+      "type": "destroyed",
+      "note": "Magneto's antimatter bomb destroys Spider-Man's Earth."
+    },
+    {
+      "from_universe": "earth-616",
+      "to_universe": "branch-steve",
+      "type": "branch",
+      "note": "Steve stays in the 1940s after returning the Stones."
+    },
+    {
+      "from_universe": "branch-steve",
+      "to_universe": "earth-828",
+      "type": "travel",
+      "note": "Loki relocates Steve and Peggy to hide them from the TVA."
+    },
+    {
+      "from_universe": "earth-828",
+      "to_universe": "earth-616",
+      "type": "travel",
+      "note": "FF ship brings Steve and Doom's plan to the Avengers."
+    },
+    {
+      "from_universe": "earth-616",
+      "to_universe": "earth-10005",
+      "type": "travel",
+      "note": "Mixed team goes to Xavier's school."
+    },
+    {
+      "from_universe": "earth-616",
+      "to_universe": "tva",
+      "type": "travel",
+      "note": "Steve and Thor reach the World Tree via Loki's TVA ID."
+    },
+    {
+      "from_universe": "earth-828",
+      "to_universe": "earth-10005",
+      "type": "destroyed",
+      "note": "Doom turns the X-Men's own cannon on their planet."
+    },
+    {
+      "from_universe": "earth-10005",
+      "to_universe": "earth-828",
+      "type": "travel",
+      "note": "Survivors escape on the X-Jet and regroup at Steve's house."
+    },
+    {
+      "from_universe": "earth-1127",
+      "to_universe": "earth-828",
+      "type": "travel",
+      "note": "Doom secretly collects Deadpool and Wolverine."
+    },
+    {
+      "from_universe": "earth-616",
+      "to_universe": "earth-828",
+      "type": "incursion",
+      "note": "The final two Earths collide."
+    },
+    {
+      "from_universe": "earth-616",
+      "to_universe": "battleworld",
+      "type": "merge",
+      "note": "Fused into Battleworld."
+    },
+    {
+      "from_universe": "earth-828",
+      "to_universe": "battleworld",
+      "type": "merge",
+      "note": "Fused into Battleworld."
+    },
+    {
+      "from_universe": "earth-1438",
+      "to_universe": "battleworld",
+      "type": "travel",
+      "note": "Tony Stark variant's pod crash-lands."
+    }
+  ],
+  "trivia": [
+    "Began life as Avengers: The Kang Dynasty before Marvel dropped Kang and Jonathan Majors; the title changed in July 2024.",
+    "Shot under the working title 'Apple Pie 1'.",
+    "Patrick Stewart's final screen performance; the film is dedicated to him.",
+    "Downey plays both Doom and a variant Tony Stark; 'Back in Black' - the song that opened Iron Man - returns.",
+    "First Avengers film rated Rotten and the lowest-rated MCU film on RT and Metacritic at release.",
+    "All-time record preview night ($72M+) despite having no US IMAX screens because of Dune: Part Three.",
+    "Infinity Vision is Disney’s certification for premium large-format auditoriums. Certified screenings carry an extra scene.",
+    "Sienna Spiro covers Skeeter Davis's 'The End of the World' as the lead single.",
+    "X-Men films producer Lauren Shuler Donner gets a producer credit.",
+    "Cyclops finally gets 'To me, my X-Men!' and a comics-style suit.",
+    "Alexei's suit reads 'New Avengerz' to dodge Sam's claim on the name.",
+    "Sandra Hüller plays Doom's late wife Valeria without a line of dialogue.",
+    "The final trailer drew 563 million views in 24 hours, Disney's most-viewed ever.",
+    "Ben Grimm keeps mangling Namor's name, at one point calling him Captain Nemo."
+  ],
+  "uncertain": [
+    "The existing peter-parker-raimi ID identifies Maguire’s performance. Earth-1127 is the likely monitor match, but the film never proves this is the exact Peter or Earth from the trilogy. Earth-96283 is retained for comparison only.",
+    "Earth-1438 follows the distress call as transcribed by Film Colossus. Some accounts tie the ship to a different world; no separate origin is confirmed by the pilot.",
+    "Gambit and Logan fight for Earth-10005. Their origin tags reflect the Void and Logan’s lost reality, not their current team. The film does not explain how either joined this lineup.",
+    "The film does not settle whether Doom and Stark are variants.",
+    "The deaths list includes presumed losses for the falling Spider-Man and the real Mobius, not witnessed deaths. James’s body disappears in the ritual; whether his soul remains is uncertain.",
+    "Xavier’s connection fails, but his death is not shown. Wikipedia lists Mystique among the casualties; Nightcrawler only confirms he could not find her.",
+    "IGN lists Ghost among the prisoners and also among the unresolved fates. The vault listing is used here; the later lives of most prisoners are not shown.",
+    "The arena chant has been transcribed as Nomad, but the film gives Steve no unambiguous new identity.",
+    "The three witches have credited names, not revealed identities behind their masks. The child and Bob’s mother are roles used as disguises, not additional confirmed victims.",
+    "Moviefone also lists Pacino Khan as James Rogers. Wikipedia and the main cast coverage identify Wesley Holloway; the division of the role is not specified.",
+    "The credits scene does not identify the lead rider as Thunderbolt Ross, the mount as Devil Dinosaur or the location as the Savage Land.",
+    "The opening-weekend figures are projections. Review counts and preliminary grosses may change after December 18."
+  ],
+  "sources": [
+    {
+      "title": "Marvel Studios: directors and Kevin Feige on the incursion threat",
+      "url": "https://www.marvel.com/articles/movies/avengers-doomsday-incursions-multiverse-explained"
+    },
+    {
+      "title": "ScreenRant: the TVA fight and other major reveals",
+      "url": "https://screenrant.com/avengers-doomsday-movie-spoilers/"
+    },
+    {
+      "title": "Nerdist: the final scene and credits timing",
+      "url": "https://nerdist.com/article/tony-stark-return-avengers-doomsday-explained/"
+    },
+    {
+      "title": "Avengers: Doomsday - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+    },
+    {
+      "title": "Film Colossus - Full Plot Summary and Ending",
+      "url": "https://filmcolossus.com/avengers-doomsday-plot-summary/"
+    },
+    {
+      "title": "IGN - Ending Explained",
+      "url": "https://www.ign.com/articles/avengers-doomsday-ending-explained-post-credits-scene-secret-wars"
+    },
+    {
+      "title": "IGN - Who Died in Avengers: Doomsday",
+      "url": "https://www.ign.com/articles/avengers-doomsday-who-died-every-death"
+    },
+    {
+      "title": "GamesRadar+ - Ending Explained",
+      "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/"
+    },
+    {
+      "title": "Variety - Ending/credits scene explained",
+      "url": "https://variety.com/lists/avengers-doomsday-ending-tony-stark-red-hulk-credits-scene-explained"
+    },
+    {
+      "title": "Mashable - Infinity Vision post-credits scene",
+      "url": "https://mashable.com/entertainment/avengers-doomsday-end-credits-scene-infinity-vision?utm_contnet=entertainment"
+    },
+    {
+      "title": "SuperHeroHype - Who dies and who lives",
+      "url": "https://www.superherohype.com/news/717547-avengers-doomsday-ending-who-dies-lives-secret-wars"
+    },
+    {
+      "title": "Deadline - All-time preview record $72M+",
+      "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
+    },
+    {
+      "title": "Deadline - Russos interview / $950-980M global projection",
+      "url": "https://deadline.com/2026/12/avengers-doomsday-russo-brothers-interview-1237253814/"
+    },
+    {
+      "title": "Screen Daily - $101.3M international opening day",
+      "url": "https://www.screendaily.com/news/avengers-doomsday-posts-101-3m-international-opening-day-box-office-led-by-china-uk-record/5223512.article"
+    },
+    {
+      "title": "Collider - $101.3M overseas, China $39.1M",
+      "url": "https://collider.com/avengers-doomsday-global-box-office-100-million/"
+    },
+    {
+      "title": "TechTimes - Variety vs Disney opening forecasts",
+      "url": "https://www.techtimes.com/articles/332667/20261216/avengers-doomsday-box-office-forecasts-variety-sees-400-million-disney-reportedly-310-million.htm"
+    },
+    {
+      "title": "Box Office Theory - Thursday update",
+      "url": "https://boxofficetheory.com/dunesday-scenarios-avengers-doomsday-dune-part-three-marvel-mcu-box-office-weekend-forecast-records-early-reactions-final-models/"
+    },
+    {
+      "title": "Complex - Lowest RT score in MCU",
+      "url": "https://www.complex.com/pop-culture/a/markelibert/avengers-doomsday-rotten-tomatoes-metacritic-scores"
+    },
+    {
+      "title": "Popcornmeter report (secondary)",
+      "url": "https://biplob.iam.bd/avengers-doomsday-reviews-rotten-tomatoes/"
+    },
+    {
+      "title": "The Hollywood Reporter review",
+      "url": "https://www.hollywoodreporter.com/movies/movie-reviews/avengers-doomsday-review-robert-downey-jr-chris-evans-1236777702/"
+    },
+    {
+      "title": "THR critics roundup",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-reviews-roundup-critics-1236777316/"
+    },
+    {
+      "title": "The Guardian review",
+      "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom"
+    },
+    {
+      "title": "IndieWire review",
+      "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/"
+    },
+    {
+      "title": "The Independent review",
+      "url": "https://www.independent.co.uk/arts-entertainment/films/reviews/avengers-doomsday-review-b3103296.html"
+    },
+    {
+      "title": "The Independent - critics roundup",
+      "url": "https://www.independent.co.uk/arts-entertainment/films/news/avengers-doomsday-critics-bad-reviews-joe-russo-b3104811.html"
+    },
+    {
+      "title": "The New York Times review",
+      "url": "https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html"
+    },
+    {
+      "title": "IGN review",
+      "url": "https://www.ign.com/articles/avengers-doomsday-review"
+    },
+    {
+      "title": "Empire review",
+      "url": "https://www.empireonline.com/movies/reviews/avengers-doomsday/"
+    },
+    {
+      "title": "USA Today review",
+      "url": "https://packerswire.usatoday.com/story/entertainment/movies/reviews/2026/12/15/avengers-doomsday-movie-review/93225310007/"
+    },
+    {
+      "title": "Mashable - VisionQuest mid-credits explained",
+      "url": "https://mashable.com/entertainment/visionquest-mid-credit-scene-explained"
+    },
+    {
+      "title": "Kotaku - Brand New Day re-release Doomsday tie-in",
+      "url": "https://kotaku.com/spider-man-brand-new-day-post-credits-scene-re-release-doctor-strange-2001002649"
+    },
+    {
+      "title": "Den of Geek - Brand New Day post-credits explained",
+      "url": "https://www.denofgeek.com/movies/spider-man-brand-new-day-post-credits-scene-explained/"
+    },
+    {
+      "title": "Rotten Tomatoes: Tomatometer and verified Popcornmeter",
+      "url": "https://www.rottentomatoes.com/m/avengers_doomsday"
+    },
+    {
+      "title": "Metacritic: critic score",
+      "url": "https://www.metacritic.com/movie/avengers-doomsday/"
+    },
+    {
+      "title": "Marvel Studios: official cast, directors and release date",
+      "url": "https://www.marvel.com/movies/avengers-doomsday"
+    },
+    {
+      "title": "Variety: surprise appearances",
+      "url": "https://variety.com/lists/avengers-doomsday-cameos-wolverine-tobey-maguire/"
+    },
+    {
+      "title": "Moviefone: full cast and performance credits",
+      "url": "https://www.moviefone.com/movie/avengers-doomsday/aulDnGXPFkuVgP2q8dOyT6/credits/"
+    },
+    {
+      "title": "SuperHeroHype: the Haazareth names",
+      "url": "https://www.superherohype.com/movies/718111-doctor-doom-three-witches-identities-avengers-doomsday"
+    },
+    {
+      "title": "Scott Mendelson: partial second-day international figures",
+      "url": "https://scottmendelson.substack.com/p/avengers-doomsday-box-office-china-korea-125m-overseas"
+    },
+    {
+      "title": "GamesRadar+: cameo guide",
+      "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-cameos/"
+    },
+    {
+      "title": "Culture Mix: featured cast and supporting performers",
+      "url": "https://culturemixonline.com/review-avengers-doomsday-starring-robert-downey-jr-chris-evans-chris-hemsworth-pedro-pascal-paul-rudd-anthony-mackie-florence-pugh-vanessa-kirby-ian-mckellen-and-patrick-stewart/"
+    },
+    {
+      "title": "The Direct: Matilda Firth’s agency credit",
+      "url": "https://thedirect.com/article/avengers-doomsday-cast-disney-disenchanted-actress-matilda-firth-girl-character"
+    },
+    {
+      "title": "Detonated: TVA monitor and variant theory",
+      "url": "https://detonated.com/avengers-doomsday-tobey-maguire/"
+    },
+    {
+      "title": "GeekTyrant: Feige on Gambit",
+      "url": "https://geektyrant.com/news/kevin-feige-finally-confirms-which-gambit-were-getting-in-avengers-doomsday"
+    },
+    {
+      "title": "SlashFilm via Yahoo: the Encore monitor",
+      "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-endgame-encores-tva-multiverse-212437772.html"
+    },
+    {
+      "title": "Endgame Encore: additional scenes explained",
+      "url": "https://www.bgr.com/2267652/avengers-endgame-encore-ending-post-credits-scenes-descriptions/"
+    },
+    {
+      "title": "GamesRadar+: differences from the Raimi trilogy",
+      "url": "https://www.gamesradar.com/entertainment/marvel-movies/the-hero-at-the-beginning-of-avengers-doomsday-might-not-be-the-one-from-their-iconic-film-series-thanks-to-this-set-detail/"
+    },
+    {
+      "title": "WhatCulture: references and off-screen characters",
+      "url": "https://whatculture.com/film/avengers-doomsday-easter-eggs-references-secrets-spiderman-stark"
+    },
+    {
+      "title": "CineSum: additional cast credits",
+      "url": "https://cinesum.com/films/avengers-doomsday-2026/cast"
+    }
+  ]
+}

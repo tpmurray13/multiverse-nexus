@@ -1,0 +1,607 @@
+{
+ "items": [
+  {
+   "id": "avengers",
+   "name": "Avengers",
+   "universe": "earth-616",
+   "description": "Sam builds a team around the shield he inherited from Steve Rogers. The fight over the Avengers name puts him at odds with Bucky’s crew.",
+   "status_pre_doomsday": "Being rebuilt by Sam Wilson with Joaquin Torres after Brave New World; legal fight with Val over the name",
+   "leader": "sam-wilson",
+   "members": [
+    "sam-wilson",
+    "joaquin-torres"
+   ],
+   "first_title": "the-avengers"
+  },
+  {
+   "id": "new-avengers",
+   "name": "New Avengers",
+   "universe": "earth-616",
+   "description": "Valentina introduces the survivors of her failed cover-up as national heroes. The team keeps Bob close, even as he fears that using his powers could unleash the Void.",
+   "status_pre_doomsday": "Active; formerly the Thunderbolts",
+   "leader": "yelena-belova",
+   "members": [
+    "bucky-barnes",
+    "yelena-belova",
+    "john-walker",
+    "ava-starr",
+    "alexei-shostakov",
+    "bob-reynolds"
+   ],
+   "first_title": "thunderbolts"
+  },
+  {
+   "id": "fantastic-four",
+   "name": "Fantastic Four",
+   "universe": "earth-828",
+   "description": "A spaceflight changes four explorers into their world’s first line of defense. When Galactus demands Franklin, saving Earth becomes a family matter.",
+   "status_pre_doomsday": "Active on Earth-828",
+   "leader": "reed-richards",
+   "members": [
+    "reed-richards",
+    "sue-storm",
+    "johnny-storm",
+    "ben-grimm"
+   ],
+   "first_title": "the-fantastic-four-first-steps"
+  },
+  {
+   "id": "x-men",
+   "name": "X-Men",
+   "universe": "earth-10005",
+   "description": "Xavier’s school offers young mutants sanctuary, while Cyclops leads the field team. Logan and Rogue join their circle when Magneto targets a summit on Liberty Island.",
+   "status_pre_doomsday": "Original Fox lineup; history later revised",
+   "leader": "charles-xavier",
+   "members": [
+    "charles-xavier",
+    "scott-summers",
+    "jean-grey-10005",
+    "ororo-munroe",
+    "logan",
+    "marie-dancanto"
+   ],
+   "first_title": "x-men"
+  },
+  {
+   "id": "guardians",
+   "name": "Guardians of the Galaxy",
+   "universe": "earth-616",
+   "description": "Quill hands command to Rocket and goes home to Earth. The new crew brings together old friends, former enemies and a child rescued from the High Evolutionary.",
+   "status_pre_doomsday": "Active under Rocket",
+   "leader": "rocket",
+   "members": [
+    "rocket",
+    "groot",
+    "kraglin",
+    "cosmo",
+    "adam-warlock",
+    "phyla"
+   ],
+   "first_title": "guardians-of-the-galaxy"
+  },
+  {
+   "id": "wakanda",
+   "name": "Wakanda",
+   "universe": "earth-616",
+   "description": "Wakanda separates the crown from the role of Black Panther. Shuri’s decision to spare Namor gives two nations a chance to protect their vibranium together.",
+   "status_pre_doomsday": "M’Baku is king; Shuri is Black Panther",
+   "leader": "mbaku",
+   "members": [
+    "mbaku",
+    "shuri",
+    "okoye",
+    "nakia"
+   ],
+   "first_title": "captain-america-civil-war"
+  },
+  {
+   "id": "talokan",
+   "name": "Talokan",
+   "universe": "earth-616",
+   "description": "Namor guards an underwater nation whose survival depends on secrecy. The search for vibranium brings his warriors into conflict with the surface.",
+   "status_pre_doomsday": "Uneasy peace with Wakanda",
+   "leader": "namor",
+   "members": [
+    "namor",
+    "namora",
+    "attuma"
+   ],
+   "first_title": "black-panther-wakanda-forever"
+  },
+  {
+   "id": "tva",
+   "name": "Time Variance Authority",
+   "universe": "tva",
+   "description": "Once responsible for cutting away alternate histories, the TVA now watches for dangerous variants. Paradox’s attempt to erase Wade’s world tests that change.",
+   "status_pre_doomsday": "Reformed; tracking a collapsing multiverse (Encore cut)",
+   "leader": "hunter-b-15",
+   "members": [
+    "hunter-b-15",
+    "mobius",
+    "ouroboros",
+    "casey",
+    "miss-minutes"
+   ],
+   "first_title": "loki-s1"
+  },
+  {
+   "id": "illuminati",
+   "name": "Illuminati",
+   "universe": "earth-838",
+   "description": "Earth-838’s council executed its own Doctor Strange after his actions destroyed another reality. Wanda kills all but Mordo when the council detains a visiting Strange.",
+   "status_pre_doomsday": "Council destroyed; Mordo survives",
+   "leader": null,
+   "members": [
+    "karl-mordo-838",
+    "charles-xavier-838",
+    "reed-richards-838",
+    "maria-rambeau-838",
+    "peggy-carter-838",
+    "blackagar-boltagon-838"
+   ],
+   "first_title": "doctor-strange-in-the-multiverse-of-madness"
+  },
+  {
+   "id": "eternals",
+   "name": "Eternals",
+   "universe": "earth-616",
+   "description": "Sersi leads the effort to prevent a Celestial’s birth from destroying Earth. Arishem takes three Eternals for judgment while the others search for them.",
+   "status_pre_doomsday": "Split between captivity and rescue",
+   "leader": "sersi",
+   "members": [
+    "sersi",
+    "kingo",
+    "phastos",
+    "thena",
+    "makkari",
+    "druig"
+   ],
+   "first_title": "eternals"
+  },
+  {
+   "id": "revengers",
+   "name": "Revengers",
+   "universe": "earth-616",
+   "description": "Thor gathers an escape party on Sakaar and takes the fight to Hela. When the kingdom falls, saving Asgard means getting its people off the planet.",
+   "status_pre_doomsday": "Disbanded after Asgard’s evacuation",
+   "leader": "thor",
+   "members": [
+    "thor",
+    "loki-616",
+    "bruce-banner",
+    "valkyrie",
+    "korg"
+   ],
+   "first_title": "thor-ragnarok"
+  },
+  {
+   "id": "young-avengers",
+   "name": "Young Avengers",
+   "universe": "earth-616",
+   "description": "Kamala seeks out Kate Bishop after fighting alongside Carol and Monica. That conversation is a recruitment pitch, not a formal team launch.",
+   "status_pre_doomsday": "Recruitment only; name provisional",
+   "leader": "kamala-khan",
+   "members": [
+    "kamala-khan",
+    "kate-bishop"
+   ],
+   "first_title": "the-marvels"
+  },
+  {
+   "id": "shield",
+   "name": "S.H.I.E.L.D.",
+   "universe": "earth-616",
+   "description": "Fury’s intelligence service brings the Avengers together. The discovery that Hydra has spent decades inside the agency forces its secrets into the open.",
+   "status_pre_doomsday": "Original agency dismantled; historical roster",
+   "leader": "nick-fury",
+   "members": [
+    "nick-fury",
+    "maria-hill",
+    "phil-coulson",
+    "natasha-romanoff",
+    "clint-barton",
+    "steve-rogers"
+   ],
+   "first_title": "iron-man"
+  },
+  {
+   "id": "hydra",
+   "name": "Hydra",
+   "universe": "earth-616",
+   "description": "Red Skull turns the Tesseract into a weapon. Zola’s infiltration strategy lets the organization outlive its wartime defeat.",
+   "status_pre_doomsday": "Leadership defeated; historical roster",
+   "leader": "johann-schmidt",
+   "members": [
+    "johann-schmidt",
+    "arnim-zola",
+    "alexander-pierce",
+    "brock-rumlow",
+    "wolfgang-von-strucker"
+   ],
+   "first_title": "captain-america-the-first-avenger"
+  },
+  {
+   "id": "black-order",
+   "name": "Black Order",
+   "universe": "earth-616",
+   "description": "Thanos sends his four loyal generals to retrieve the Time and Mind Stones. Their earlier counterparts follow him through time to the Avengers compound.",
+   "status_pre_doomsday": "Defeated in both invasions",
+   "leader": "thanos",
+   "members": [
+    "thanos",
+    "ebony-maw",
+    "cull-obsidian",
+    "corvus-glaive",
+    "proxima-midnight"
+   ],
+   "first_title": "avengers-infinity-war"
+  },
+  {
+   "id": "brotherhood",
+   "name": "Brotherhood of Mutants",
+   "universe": "earth-10005",
+   "description": "Magneto believes humanity will never accept mutants voluntarily. His first strike targets the politicians gathered near Liberty Island.",
+   "status_pre_doomsday": "Original Fox faction; later splintered",
+   "leader": "erik-lehnsherr",
+   "members": [
+    "erik-lehnsherr",
+    "raven-darkholme",
+    "victor-creed"
+   ],
+   "first_title": "x-men"
+  },
+  {
+   "id": "masters-of-mystic-arts",
+   "name": "Masters of the Mystic Arts",
+   "universe": "earth-616",
+   "description": "Wong leads a network of sorcerers guarding Earth against dimensional threats. America Chavez begins training with them after Wanda’s assault.",
+   "status_pre_doomsday": "Rebuilding at Kamar-Taj",
+   "leader": "wong",
+   "members": [
+    "wong",
+    "stephen-strange",
+    "america-chavez"
+   ],
+   "first_title": "doctor-strange"
+  },
+  {
+   "id": "asgard",
+   "name": "Asgard",
+   "universe": "earth-616",
+   "description": "The survivors of Ragnarok build a new home in Norway. Valkyrie governs while Thor travels with his adopted daughter.",
+   "status_pre_doomsday": "Resettled in New Asgard",
+   "leader": "valkyrie",
+   "members": [
+    "valkyrie",
+    "korg",
+    "sif",
+    "thor",
+    "love"
+   ],
+   "first_title": "thor"
+  },
+  {
+   "id": "ten-rings",
+   "name": "Ten Rings",
+   "universe": "earth-616",
+   "description": "Wenwu’s daughter takes over the organization she was supposed to dismantle. Her brother Shang-Chi inherits the weapons that gave it its name.",
+   "status_pre_doomsday": "Reorganized under Xialing",
+   "leader": "xu-xialing",
+   "members": [
+    "xu-xialing"
+   ],
+   "first_title": "iron-man"
+  },
+  {
+   "id": "defenders",
+   "name": "Defenders",
+   "universe": "earth-616",
+   "description": "Four New York vigilantes follow separate investigations to the Hand. Their paths converge beneath Midland Circle, where an excavation threatens the city.",
+   "status_pre_doomsday": "Occasional allies; original lineup",
+   "leader": null,
+   "members": [
+    "matt-murdock",
+    "jessica-jones",
+    "luke-cage"
+   ],
+   "first_title": "the-defenders"
+  },
+  {
+   "id": "kang-council",
+   "name": "Council of Kangs",
+   "universe": "other",
+   "description": "Variants of Kang gather after their exiled counterpart falls in the Quantum Realm. Their shared concern is that outsiders are learning to cross realities.",
+   "status_pre_doomsday": "Last seen convening",
+   "leader": "immortus",
+   "members": [
+    "immortus",
+    "rama-tut",
+    "centurion"
+   ],
+   "first_title": "ant-man-and-the-wasp-quantumania"
+  },
+  {
+   "id": "midnight-sons",
+   "name": "Midnight Sons",
+   "universe": "earth-616",
+   "description": "A supernatural alliance from Marvel comics. The MCU has introduced individual occult heroes, but no on-screen team has assembled under this name.",
+   "status_pre_doomsday": "No confirmed MCU lineup",
+   "leader": null,
+   "members": [],
+   "first_title": null
+  },
+  {
+   "id": "red-room",
+   "name": "Red Room",
+   "universe": "earth-616",
+   "description": "The Soviet program that stole girls and turned them into assassins.",
+   "status_pre_doomsday": "Dreykov's Widow program, destroyed in Black Widow; its graduates scattered",
+   "leader": null,
+   "members": [
+    "natasha-romanoff",
+    "ruth-bat-seraph",
+    "yelena-belova",
+    "alexei-shostakov",
+    "antonia-dreykov",
+    "melina-vostokoff"
+   ],
+   "first_title": "black-widow"
+  },
+  {
+   "id": "the-marvels",
+   "name": "The Marvels",
+   "universe": "earth-616",
+   "description": "Carol, Kamala and Monica, whose powers became entangled.",
+   "status_pre_doomsday": "Split after Monica was stranded in another universe",
+   "leader": "carol-danvers",
+   "members": [
+    "carol-danvers",
+    "kamala-khan",
+    "monica-rambeau",
+    "nick-fury"
+   ],
+   "first_title": "the-marvels"
+  },
+  {
+   "id": "ravagers",
+   "name": "Ravagers",
+   "universe": "earth-616",
+   "description": "Space pirate clans; Yondu raised Peter Quill among them.",
+   "status_pre_doomsday": "Scattered clans; Kraglin and Quill moved on",
+   "leader": "yondu-udonta",
+   "members": [
+    "peter-quill",
+    "kraglin",
+    "yondu-udonta"
+   ],
+   "first_title": "guardians-of-the-galaxy"
+  },
+  {
+   "id": "x-force",
+   "name": "X-Force",
+   "universe": "earth-10005",
+   "description": "Wade's hastily assembled squad from Deadpool 2.",
+   "status_pre_doomsday": "One-mission team; most died in their first jump",
+   "leader": "wade-wilson",
+   "members": [
+    "wade-wilson",
+    "cable",
+    "domino",
+    "peter-wisdom"
+   ],
+   "first_title": "deadpool-2"
+  },
+  {
+   "id": "future-foundation",
+   "name": "Future Foundation",
+   "universe": "earth-828",
+   "description": "The Fantastic Four's science-and-outreach foundation.",
+   "status_pre_doomsday": "Active on Earth-828",
+   "leader": "reed-richards",
+   "members": [
+    "reed-richards",
+    "sue-storm",
+    "johnny-storm",
+    "ben-grimm"
+   ],
+   "first_title": "the-fantastic-four-first-steps"
+  },
+  {
+   "id": "deadpool-corps",
+   "name": "Deadpool Corps",
+   "universe": "void",
+   "description": "Wade variants who fought in the Void.",
+   "status_pre_doomsday": "Mostly wiped out in the Void",
+   "leader": "nicepool",
+   "members": [
+    "nicepool",
+    "dogpool",
+    "ladypool"
+   ],
+   "first_title": "deadpool-and-wolverine"
+  },
+  {
+   "id": "guardians-of-the-multiverse",
+   "name": "Guardians of the Multiverse",
+   "universe": "what-if",
+   "description": "The Watcher's handpicked team of variants.",
+   "status_pre_doomsday": "Disbanded after What If...?",
+   "leader": "peggy-carter-what-if",
+   "members": [
+    "peggy-carter-what-if",
+    "strange-supreme",
+    "kahhori",
+    "ororo-munroe-what-if",
+    "byrdie",
+    "tchalla-star-lord"
+   ],
+   "first_title": "what-if-s1"
+  },
+  {
+   "id": "latveria",
+   "name": "Latveria",
+   "universe": "earth-828",
+   "description": "Doom's nation.",
+   "status_pre_doomsday": "Doom's realm; no on-screen roster yet",
+   "leader": "victor-von-doom",
+   "members": [
+    "victor-von-doom"
+   ],
+   "first_title": "the-fantastic-four-first-steps"
+  }
+ ],
+ "sources": [
+  {
+   "title": "X-Men (film) | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/X-Men_(film)"
+  },
+  {
+   "title": "X2 (film) | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/X2_(film)"
+  },
+  {
+   "title": "X-Men: The Last Stand | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand"
+  },
+  {
+   "title": "X-Men: Days of Future Past | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/X-Men:_Days_of_Future_Past"
+  },
+  {
+   "title": "Deadpool & Wolverine | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Deadpool_&_Wolverine"
+  },
+  {
+   "title": "The Marvels | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Marvels"
+  },
+  {
+   "title": "Doctor Strange in the Multiverse of Madness | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
+  },
+  {
+   "title": "Avengers: Doomsday | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  },
+  {
+   "title": "List of Marvel Cinematic Universe teams and organizations | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_teams_and_organizations"
+  },
+  {
+   "title": "Thunderbolts* | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thunderbolts*"
+  },
+  {
+   "title": "The Fantastic Four: First Steps | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps"
+  },
+  {
+   "title": "Guardians of the Galaxy Vol. 3 | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
+  },
+  {
+   "title": "The Defenders (miniseries) | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Defenders_(miniseries)"
+  },
+  {
+   "title": "Avengers (Marvel Cinematic Universe) | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Avengers_(Marvel_Cinematic_Universe)"
+  },
+  {
+   "title": "Black Panther: Wakanda Forever | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Black_Panther:_Wakanda_Forever"
+  },
+  {
+   "title": "Eternals (film) | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Eternals_(film)"
+  },
+  {
+   "title": "Thor: Ragnarok | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thor:_Ragnarok"
+  },
+  {
+   "title": "Loki season 2 | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Loki_season_2"
+  },
+  {
+   "title": "Shang-Chi and the Legend of the Ten Rings | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings"
+  },
+  {
+   "title": "Ant-Man and the Wasp: Quantumania | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp:_Quantumania"
+  },
+  {
+   "title": "Captain America: Brave New World | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
+  },
+  {
+   "title": "Doctor Strange (2016 film) | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
+  },
+  {
+   "title": "Midnight Sons — Edgepedia",
+   "url": "https://www.edgepedia.org/midnight-sons"
+  },
+  {
+   "title": "Valkyrie | Characters | Marvel",
+   "url": "https://www.marvel.com/characters/valkyrie"
+  },
+  {
+   "title": "Hydra Uprising | Marvel Cinematic Universe Wiki | Fandom",
+   "url": "https://marvelcinematicuniverse.fandom.com/wiki/Hydra_Uprising"
+  },
+  {
+   "title": "Avengers: Doomsday (2026) | Cast, Release Date, Characters | Marvel",
+   "url": "https://www.marvel.com/movies/avengers-doomsday"
+  },
+  {
+   "title": "Iron Man (2008 film) | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)"
+  },
+  {
+   "title": "Captain America: The First Avenger | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
+  },
+  {
+   "title": "Captain America: The Winter Soldier | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
+  },
+  {
+   "title": "Captain America: Civil War | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
+  },
+  {
+   "title": "Thor (film) | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thor_(film)"
+  },
+  {
+   "title": "Black Panther (film) | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)"
+  },
+  {
+   "title": "Avengers: Age of Ultron | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Avengers:_Age_of_Ultron"
+  },
+  {
+   "title": "The Avengers (2012 film) | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)"
+  },
+  {
+   "title": "Thor: Love and Thunder | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder"
+  },
+  {
+   "title": "Avengers: Infinity War | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Avengers:_Infinity_War"
+  },
+  {
+   "title": "Daredevil: Born Again season 2 | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_2"
+  },
+  {
+   "title": "Avengers: Endgame | Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+  }
+ ]
+}

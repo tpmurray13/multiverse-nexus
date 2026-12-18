@@ -1,0 +1,4987 @@
+{
+ "items": [
+  {
+   "id": "reed-richards",
+   "name": "Mister Fantastic",
+   "real_name": "Reed Richards",
+   "actor": "Pedro Pascal",
+   "home_universe": "earth-828",
+   "species": "Human (cosmic-ray mutated)",
+   "teams": [
+    "fantastic-four",
+    "future-foundation"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Home in the Baxter Building on Earth-828 with Sue and Franklin after defeating Galactus.",
+   "first_title": "the-fantastic-four-first-steps",
+   "titles": [
+    "the-fantastic-four-first-steps"
+   ],
+   "powers": [
+    "Elastic body",
+    "Super-genius inventor",
+    "Teleportation and FTL tech"
+   ],
+   "bio": "The retro-future 1960s' smartest man leads the team that got its powers on a cosmic-ray space flight. Facing Galactus, he refused to trade his newborn son for Earth and built planet-wide teleport bridges to banish the world-eater instead. He still fears what Franklin will become.",
+   "importance": 5,
+   "links": [
+    {
+     "to": "sue-storm",
+     "type": "romance",
+     "note": "wife"
+    },
+    {
+     "to": "franklin-richards",
+     "type": "family",
+     "note": "son"
+    },
+    {
+     "to": "ben-grimm",
+     "type": "ally",
+     "note": "best friend"
+    },
+    {
+     "to": "johnny-storm",
+     "type": "family",
+     "note": "brother-in-law"
+    },
+    {
+     "to": "galactus",
+     "type": "enemy",
+     "note": "banished him"
+    },
+    {
+     "to": "herbie",
+     "type": "creator",
+     "note": "built the robot"
+    },
+    {
+     "to": "reed-richards-838",
+     "type": "variant",
+     "note": "Illuminati Reed"
+    },
+    {
+     "to": "victor-von-doom",
+     "type": "enemy",
+     "note": "looming threat"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "sue-storm",
+   "name": "Invisible Woman",
+   "real_name": "Susan Storm",
+   "actor": "Vanessa Kirby",
+   "home_universe": "earth-828",
+   "species": "Human (cosmic-ray mutated)",
+   "teams": [
+    "fantastic-four",
+    "future-foundation"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Revived by Franklin; last seen four years later finding Doom beside her son.",
+   "first_title": "the-fantastic-four-first-steps",
+   "titles": [
+    "the-fantastic-four-first-steps"
+   ],
+   "powers": [
+    "Invisibility",
+    "Force fields",
+    "Diplomacy"
+   ],
+   "bio": "Founder of the Future Foundation, whose diplomacy brought near-global disarmament to Earth-828. She gave birth to Franklin mid-escape from Galactus, then forced the giant into a portal with her force fields and died from the strain until her son brought her back. Four years later she returned to the nursery to find a cloaked stranger holding a metal mask next to Franklin.",
+   "importance": 5,
+   "links": [
+    {
+     "to": "reed-richards",
+     "type": "romance",
+     "note": "husband"
+    },
+    {
+     "to": "franklin-richards",
+     "type": "family",
+     "note": "son"
+    },
+    {
+     "to": "johnny-storm",
+     "type": "family",
+     "note": "younger brother"
+    },
+    {
+     "to": "ben-grimm",
+     "type": "ally",
+     "note": "teammate"
+    },
+    {
+     "to": "galactus",
+     "type": "enemy",
+     "note": "forced him into the portal"
+    },
+    {
+     "to": "harvey-elder",
+     "type": "ally",
+     "note": "negotiated evacuation"
+    },
+    {
+     "to": "victor-von-doom",
+     "type": "enemy",
+     "note": "intruder with Franklin"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "johnny-storm",
+   "name": "Human Torch",
+   "real_name": "Jonathan Storm",
+   "actor": "Joseph Quinn",
+   "home_universe": "earth-828",
+   "species": "Human (cosmic-ray mutated)",
+   "teams": [
+    "fantastic-four"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "alive",
+   "status_note": "With the team on Earth-828 after Galactus's defeat.",
+   "first_title": "the-fantastic-four-first-steps",
+   "titles": [
+    "the-fantastic-four-first-steps"
+   ],
+   "powers": [
+    "Pyrokinesis",
+    "Flight",
+    "Nova-level heat"
+   ],
+   "bio": "Sue's showboating kid brother proved surprisingly brainy, decoding the Silver Surfer's alien language from deep-space transmissions. Learning her real name and tragic origin, he appealed to her conscience, which helped turn her against Galactus. Not the Chris Evans Torch seen in the Void (johnny-storm-fox).",
+   "importance": 4,
+   "links": [
+    {
+     "to": "sue-storm",
+     "type": "family",
+     "note": "sister"
+    },
+    {
+     "to": "silver-surfer-shalla-bal",
+     "type": "ally",
+     "note": "reached her conscience"
+    },
+    {
+     "to": "reed-richards",
+     "type": "family",
+     "note": "brother-in-law"
+    },
+    {
+     "to": "ben-grimm",
+     "type": "ally",
+     "note": "teammate"
+    },
+    {
+     "to": "johnny-storm-fox",
+     "type": "variant",
+     "note": "Fox/Void Torch"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "ben-grimm",
+   "name": "The Thing",
+   "real_name": "Benjamin Grimm",
+   "actor": "Ebon Moss-Bachrach",
+   "home_universe": "earth-828",
+   "species": "Human (cosmic-ray mutated)",
+   "teams": [
+    "fantastic-four"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "alive",
+   "status_note": "With the team on Earth-828; dating teacher Rachel Rozman.",
+   "first_title": "the-fantastic-four-first-steps",
+   "titles": [
+    "the-fantastic-four-first-steps"
+   ],
+   "powers": [
+    "Superhuman strength",
+    "Rock-hard durability"
+   ],
+   "bio": "Reed's oldest friend and fellow astronaut, now encased in orange rock. A gentle, community-minded bruiser, he is the team's heart and Franklin's devoted uncle figure.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "reed-richards",
+     "type": "ally",
+     "note": "best friend"
+    },
+    {
+     "to": "sue-storm",
+     "type": "ally",
+     "note": "teammate"
+    },
+    {
+     "to": "johnny-storm",
+     "type": "ally",
+     "note": "sparring buddy"
+    },
+    {
+     "to": "franklin-richards",
+     "type": "family",
+     "note": "uncle figure"
+    },
+    {
+     "to": "rachel-rozman",
+     "type": "romance",
+     "note": "girlfriend"
+    },
+    {
+     "to": "herbie",
+     "type": "ally",
+     "note": "kitchen partner"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "franklin-richards",
+   "name": "Franklin Richards",
+   "real_name": "Franklin Richards",
+   "actor": "Ada Scott (infant)",
+   "home_universe": "earth-828",
+   "species": "Human (cosmically powered)",
+   "teams": [
+    "fantastic-four"
+   ],
+   "category": "ally",
+   "status_pre_doomsday": "alive",
+   "status_note": "About four years old on Earth-828; seen being approached by Doctor Doom in the mid-credits scene.",
+   "first_title": "the-fantastic-four-first-steps",
+   "titles": [
+    "the-fantastic-four-first-steps"
+   ],
+   "powers": [
+    "Vast latent cosmic power",
+    "Revived Sue from death"
+   ],
+   "bio": "Born in deep space during the escape from Galactus, who wanted the baby as a vessel to end his hunger. Already able to bring his mother back to life, he may be the most powerful being on Earth-828, which makes Doom's interest in him ominous.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "reed-richards",
+     "type": "family",
+     "note": "father"
+    },
+    {
+     "to": "sue-storm",
+     "type": "family",
+     "note": "mother; revived her"
+    },
+    {
+     "to": "galactus",
+     "type": "enemy",
+     "note": "wanted his power"
+    },
+    {
+     "to": "victor-von-doom",
+     "type": "enemy",
+     "note": "approached him"
+    },
+    {
+     "to": "ben-grimm",
+     "type": "family",
+     "note": "uncle figure"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "herbie",
+   "name": "H.E.R.B.I.E.",
+   "real_name": "Humanoid Experimental Robot B-type Integrated Electronics",
+   "actor": "Matthew Wood (voice)",
+   "home_universe": "earth-828",
+   "species": "Robot",
+   "teams": [
+    "fantastic-four"
+   ],
+   "category": "ally",
+   "status_pre_doomsday": "alive",
+   "status_note": "Serving the family in the Baxter Building.",
+   "first_title": "the-fantastic-four-first-steps",
+   "titles": [
+    "the-fantastic-four-first-steps"
+   ],
+   "powers": [
+    "Swappable data tapes",
+    "Lab assistant",
+    "Babysitting"
+   ],
+   "bio": "Reed's floating robot helper, whose skills change with the tape slotted into his head. Put-upon but invaluable around the lab and the nursery.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "reed-richards",
+     "type": "creator",
+     "note": "built him"
+    },
+    {
+     "to": "franklin-richards",
+     "type": "ally",
+     "note": "caretaker"
+    },
+    {
+     "to": "ben-grimm",
+     "type": "ally",
+     "note": "cooking partner"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "galactus",
+   "name": "Galactus",
+   "real_name": "Galactus",
+   "actor": "Ralph Ineson",
+   "home_universe": "earth-828",
+   "species": "Cosmic entity",
+   "teams": [],
+   "category": "cosmic",
+   "status_pre_doomsday": "displaced",
+   "status_note": "Teleported far away from Earth-828's solar system through Reed's bridge, with Shalla-Bal.",
+   "first_title": "the-fantastic-four-first-steps",
+   "titles": [
+    "the-fantastic-four-first-steps"
+   ],
+   "powers": [
+    "Planet consumption",
+    "Power Cosmic",
+    "Immense size and strength"
+   ],
+   "bio": "An ancient, endlessly hungry devourer of worlds who marked Earth-828 for consumption. He offered to spare the planet in exchange for Franklin, hoping the child could inherit his hunger. Lured to Times Square, he was shoved through a teleport portal to a distant region of space.",
+   "importance": 5,
+   "links": [
+    {
+     "to": "silver-surfer-shalla-bal",
+     "type": "ally",
+     "note": "his herald"
+    },
+    {
+     "to": "franklin-richards",
+     "type": "enemy",
+     "note": "sought his power"
+    },
+    {
+     "to": "reed-richards",
+     "type": "enemy",
+     "note": "outwitted him"
+    },
+    {
+     "to": "sue-storm",
+     "type": "enemy",
+     "note": "pushed him out"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "silver-surfer-shalla-bal",
+   "name": "Silver Surfer",
+   "real_name": "Shalla-Bal",
+   "actor": "Julia Garner",
+   "home_universe": "earth-828",
+   "species": "Zenn-Lavian (Power Cosmic)",
+   "teams": [],
+   "category": "antihero",
+   "status_pre_doomsday": "displaced",
+   "status_note": "Went through the portal with Galactus; fate unknown.",
+   "first_title": "the-fantastic-four-first-steps",
+   "titles": [
+    "the-fantastic-four-first-steps"
+   ],
+   "powers": [
+    "Power Cosmic",
+    "Faster-than-light flight",
+    "Energy blasts",
+    "Intangibility"
+   ],
+   "bio": "A Zenn-La scientist who became Galactus's herald to save her own world, scouting planets for him to eat. Johnny confronted her with her victims' final broadcasts; she then saved him and pushed Galactus into the portal herself, vanishing with him.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "galactus",
+     "type": "ally",
+     "note": "former master"
+    },
+    {
+     "to": "johnny-storm",
+     "type": "ally",
+     "note": "awakened her conscience"
+    },
+    {
+     "to": "reed-richards",
+     "type": "enemy",
+     "note": "early foe"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "harvey-elder",
+   "name": "Mole Man",
+   "real_name": "Harvey Elder",
+   "actor": "Paul Walter Hauser",
+   "home_universe": "earth-828",
+   "species": "Human",
+   "teams": [],
+   "category": "ally",
+   "status_pre_doomsday": "alive",
+   "status_note": "Ruler of Subterranea; sheltered New York's evacuees during Galactus's attack.",
+   "first_title": "the-fantastic-four-first-steps",
+   "titles": [
+    "the-fantastic-four-first-steps"
+   ],
+   "powers": [
+    "Commands the Moloids",
+    "Subterranean engineering"
+   ],
+   "bio": "Former FF foe turned uneasy ally who leads the underground Moloid society of Subterranea. Sue talked him into opening his tunnels to evacuate Manhattan.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "sue-storm",
+     "type": "ally",
+     "note": "negotiating partner"
+    },
+    {
+     "to": "reed-richards",
+     "type": "enemy",
+     "note": "former foe"
+    },
+    {
+     "to": "ben-grimm",
+     "type": "enemy",
+     "note": "old sparring"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "victor-von-doom",
+   "name": "Doctor Doom",
+   "real_name": "Victor von Doom",
+   "actor": "Robert Downey Jr. (uncredited, face unseen)",
+   "home_universe": "earth-828",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "Pre-Doomsday he is seen only in the First Steps mid-credits: a green-cloaked man holding a metal mask, sitting with four-year-old Franklin on Earth-828.",
+   "first_title": "the-fantastic-four-first-steps",
+   "titles": [
+    "the-fantastic-four-first-steps"
+   ],
+   "powers": [
+    "Unknown on screen pre-Doomsday (comics: genius, sorcery, armor)"
+   ],
+   "bio": "Before Avengers: Doomsday, the MCU's Doom was just a silhouette: a cloaked figure who slipped into the Richards home four years after Galactus and showed interest in Franklin. Robert Downey Jr., formerly Tony Stark, was announced for the role in July 2024, and no origin was shown on screen before Doomsday. His home universe is unconfirmed; listed as Earth-828 because that is where he appears.",
+   "importance": 5,
+   "links": [
+    {
+     "to": "franklin-richards",
+     "type": "enemy",
+     "note": "approached him"
+    },
+    {
+     "to": "sue-storm",
+     "type": "enemy",
+     "note": "invaded her home"
+    },
+    {
+     "to": "reed-richards",
+     "type": "enemy",
+     "note": "comics arch-rival"
+    },
+    {
+     "to": "tony-stark",
+     "type": "variant",
+     "note": "same actor, different character"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "earth-616",
+     "title": "avengers-endgame",
+     "note": "Encore cut: breaks into Banner's bunker"
+    },
+    {
+     "to": "earth-616",
+     "title": "spider-man-brand-new-day",
+     "note": "Extended cut: green portal attacks the Sanctum"
+    }
+   ]
+  },
+  {
+   "id": "rachel-rozman",
+   "name": "Rachel Rozman",
+   "real_name": "Rachel Rozman",
+   "actor": "Natasha Lyonne",
+   "home_universe": "earth-828",
+   "species": "Human",
+   "teams": [],
+   "category": "ally",
+   "status_pre_doomsday": "alive",
+   "status_note": "Teacher on Earth-828, Ben's love interest.",
+   "first_title": "the-fantastic-four-first-steps",
+   "titles": [
+    "the-fantastic-four-first-steps"
+   ],
+   "powers": [
+    "None"
+   ],
+   "bio": "A schoolteacher who starts a sweet romance with Ben Grimm.",
+   "importance": 1,
+   "links": [
+    {
+     "to": "ben-grimm",
+     "type": "romance",
+     "note": "love interest"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "charles-xavier",
+   "name": "Professor X",
+   "real_name": "Charles Xavier",
+   "actor": "Patrick Stewart (James McAvoy, younger)",
+   "home_universe": "earth-10005",
+   "species": "Mutant",
+   "teams": [
+    "x-men"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "dead",
+   "status_note": "Died in 2029 in Logan's future; earlier eras (First Class to Dark Phoenix) show him alive after Days of Future Past rewrote history.",
+   "first_title": "x-men",
+   "titles": [
+    "x-men",
+    "x2",
+    "x-men-the-last-stand",
+    "x-men-origins-wolverine",
+    "x-men-first-class",
+    "the-wolverine",
+    "x-men-days-of-future-past",
+    "x-men-apocalypse",
+    "logan",
+    "deadpool-2",
+    "dark-phoenix"
+   ],
+   "powers": [
+    "Telepathy",
+    "Cerebro",
+    "Mind control"
+   ],
+   "bio": "Founder of the X-Men and the Xavier School, played old by Patrick Stewart and young by James McAvoy (First Class onward). He sent Logan's mind back to 1973 to reset history in Days of Future Past, and died a frail, seizure-stricken man in Logan. Deadpool & Wolverine revealed a twin, Cassandra Nova, banished to the Void; a separate Stewart variant led the Earth-838 Illuminati.",
+   "importance": 5,
+   "links": [
+    {
+     "to": "erik-lehnsherr",
+     "type": "ally",
+     "note": "friend and rival"
+    },
+    {
+     "to": "logan",
+     "type": "mentor",
+     "note": "surrogate son"
+    },
+    {
+     "to": "raven-darkholme",
+     "type": "family",
+     "note": "foster sister"
+    },
+    {
+     "to": "cassandra-nova",
+     "type": "family",
+     "note": "twin sister"
+    },
+    {
+     "to": "jean-grey-10005",
+     "type": "mentor",
+     "note": "student"
+    },
+    {
+     "to": "charles-xavier-838",
+     "type": "variant",
+     "note": "Illuminati Xavier"
+    },
+    {
+     "to": "hank-mccoy",
+     "type": "ally",
+     "note": "confidant"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "erik-lehnsherr",
+   "name": "Magneto",
+   "real_name": "Erik Lehnsherr",
+   "actor": "Ian McKellen (Michael Fassbender, younger)",
+   "home_universe": "earth-10005",
+   "species": "Mutant",
+   "teams": [
+    "brotherhood",
+    "x-men"
+   ],
+   "category": "antihero",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Younger Erik last helped the X-Men in Dark Phoenix; the older McKellen Erik was last seen regaining a flicker of power after The Last Stand.",
+   "first_title": "x-men",
+   "titles": [
+    "x-men",
+    "x2",
+    "x-men-the-last-stand",
+    "x-men-first-class",
+    "x-men-days-of-future-past",
+    "x-men-apocalypse",
+    "dark-phoenix"
+   ],
+   "powers": [
+    "Magnetism manipulation"
+   ],
+   "bio": "Holocaust survivor and mutant supremacist who leads the Brotherhood, played by Ian McKellen and young by Michael Fassbender. Charles's oldest friend and fiercest opponent, he swings between villain and reluctant ally across both Fox eras.",
+   "importance": 5,
+   "links": [
+    {
+     "to": "charles-xavier",
+     "type": "ally",
+     "note": "friend and rival"
+    },
+    {
+     "to": "raven-darkholme",
+     "type": "ally",
+     "note": "Brotherhood partner"
+    },
+    {
+     "to": "john-allerdyce",
+     "type": "mentor",
+     "note": "recruited Pyro"
+    },
+    {
+     "to": "peter-maximoff",
+     "type": "family",
+     "note": "son"
+    },
+    {
+     "to": "jean-grey-10005",
+     "type": "enemy",
+     "note": "Phoenix conflict"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "scott-summers",
+   "name": "Cyclops",
+   "real_name": "Scott Summers",
+   "actor": "James Marsden (Tye Sheridan, younger)",
+   "home_universe": "earth-10005",
+   "species": "Mutant",
+   "teams": [
+    "x-men"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Killed by the Phoenix in The Last Stand, but alive in the restored future at the end of Days of Future Past.",
+   "first_title": "x-men",
+   "titles": [
+    "x-men",
+    "x2",
+    "x-men-the-last-stand",
+    "x-men-days-of-future-past",
+    "x-men-apocalypse",
+    "dark-phoenix"
+   ],
+   "powers": [
+    "Optic blasts"
+   ],
+   "bio": "Field leader of the X-Men and Jean Grey's partner, whose eyes fire concussive beams. Killed by the Phoenix in The Last Stand, he reappears alive once Logan rewrites history.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "jean-grey-10005",
+     "type": "romance",
+     "note": "partner"
+    },
+    {
+     "to": "logan",
+     "type": "enemy",
+     "note": "rival for Jean"
+    },
+    {
+     "to": "charles-xavier",
+     "type": "mentor",
+     "note": "teacher"
+    },
+    {
+     "to": "ororo-munroe",
+     "type": "team",
+     "note": "X-Men"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "jean-grey-10005",
+   "name": "Phoenix",
+   "real_name": "Jean Grey",
+   "actor": "Famke Janssen (Sophie Turner, younger)",
+   "home_universe": "earth-10005",
+   "species": "Mutant",
+   "teams": [
+    "x-men"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Original era: killed by Logan in The Last Stand, alive again in the restored future; younger era: merged with the Phoenix Force and left Earth in Dark Phoenix.",
+   "first_title": "x-men",
+   "titles": [
+    "x-men",
+    "x2",
+    "x-men-the-last-stand",
+    "x-men-days-of-future-past",
+    "x-men-apocalypse",
+    "dark-phoenix"
+   ],
+   "powers": [
+    "Telepathy",
+    "Telekinesis",
+    "Phoenix Force"
+   ],
+   "bio": "Fox's Jean, played by Famke Janssen and later Sophie Turner, whose hidden Phoenix power spiraled out of control twice. The ID is tagged because a separate Earth-616 Jean Grey (Sadie Sink) appears in Spider-Man: Brand New Day.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "scott-summers",
+     "type": "romance",
+     "note": "partner"
+    },
+    {
+     "to": "logan",
+     "type": "romance",
+     "note": "killed her as Phoenix"
+    },
+    {
+     "to": "charles-xavier",
+     "type": "mentor",
+     "note": "suppressed her power"
+    },
+    {
+     "to": "en-sabah-nur",
+     "type": "killed",
+     "note": "destroyed Apocalypse"
+    },
+    {
+     "to": "raven-darkholme",
+     "type": "killed",
+     "note": "killed Mystique"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "ororo-munroe",
+   "name": "Storm",
+   "real_name": "Ororo Munroe",
+   "actor": "Halle Berry (Alexandra Shipp, younger)",
+   "home_universe": "earth-10005",
+   "species": "Mutant",
+   "teams": [
+    "x-men"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Alive in the restored future of Days of Future Past.",
+   "first_title": "x-men",
+   "titles": [
+    "x-men",
+    "x2",
+    "x-men-the-last-stand",
+    "x-men-days-of-future-past",
+    "x-men-apocalypse",
+    "dark-phoenix"
+   ],
+   "powers": [
+    "Weather control",
+    "Flight"
+   ],
+   "bio": "Weather-wielding X-Man who eventually ran the school. Her younger self was a Horseman of Apocalypse before siding with the X-Men. A Mjolnir-wielding Storm variant appears in What If...? season 3.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "charles-xavier",
+     "type": "mentor",
+     "note": "teacher"
+    },
+    {
+     "to": "logan",
+     "type": "ally",
+     "note": "teammate"
+    },
+    {
+     "to": "en-sabah-nur",
+     "type": "enemy",
+     "note": "former master"
+    },
+    {
+     "to": "ororo-munroe-what-if",
+     "type": "variant",
+     "note": "What If Storm"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "logan",
+   "name": "Wolverine",
+   "real_name": "James \"Logan\" Howlett",
+   "actor": "Hugh Jackman",
+   "home_universe": "earth-10005",
+   "species": "Mutant",
+   "teams": [
+    "x-men"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "dead",
+   "status_note": "Died in 2029 (Logan); Deadpool dug up his skeleton in Deadpool & Wolverine.",
+   "first_title": "x-men",
+   "titles": [
+    "x-men",
+    "x2",
+    "x-men-the-last-stand",
+    "x-men-origins-wolverine",
+    "x-men-first-class",
+    "the-wolverine",
+    "x-men-days-of-future-past",
+    "x-men-apocalypse",
+    "logan",
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "Healing factor",
+    "Adamantium skeleton and claws",
+    "Heightened senses"
+   ],
+   "bio": "The Fox films' anchor hero: a near-immortal soldier with adamantium bones who joined the X-Men and reset history by sending his mind back to 1973. His heroic death protecting Laura made him Earth-10005's 'anchor being', so his loss doomed the universe until Deadpool recruited a different Wolverine (logan-dw).",
+   "importance": 5,
+   "links": [
+    {
+     "to": "charles-xavier",
+     "type": "mentor",
+     "note": "father figure"
+    },
+    {
+     "to": "laura",
+     "type": "family",
+     "note": "clone daughter"
+    },
+    {
+     "to": "jean-grey-10005",
+     "type": "romance",
+     "note": "loved and killed"
+    },
+    {
+     "to": "victor-creed",
+     "type": "family",
+     "note": "half-brother/enemy"
+    },
+    {
+     "to": "wade-wilson",
+     "type": "ally",
+     "note": "corpse borrowed"
+    },
+    {
+     "to": "logan-dw",
+     "type": "variant",
+     "note": "replacement anchor"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "logan-dw",
+   "name": "Wolverine (variant)",
+   "real_name": "Logan",
+   "actor": "Hugh Jackman",
+   "home_universe": "worst-wolverine",
+   "species": "Mutant",
+   "teams": [
+    "x-men"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Lives on Earth-10005 with Wade's friends as its new anchor, allowed to stay by Hunter B-15.",
+   "first_title": "deadpool-and-wolverine",
+   "titles": [
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "Healing factor",
+    "Adamantium claws",
+    "Classic yellow suit"
+   ],
+   "bio": "Billed as the 'worst Wolverine', this variant comes from a universe where he let the X-Men die and drank himself into ruin. Deadpool recruited him to save Earth-10005; after surviving the Void and Cassandra Nova, he became that universe's replacement anchor and Wade's friend.",
+   "importance": 5,
+   "links": [
+    {
+     "to": "wade-wilson",
+     "type": "ally",
+     "note": "reluctant partner"
+    },
+    {
+     "to": "logan",
+     "type": "variant",
+     "note": "original anchor"
+    },
+    {
+     "to": "cassandra-nova",
+     "type": "enemy",
+     "note": "defeated"
+    },
+    {
+     "to": "mr-paradox",
+     "type": "enemy",
+     "note": "pruned him"
+    },
+    {
+     "to": "laura",
+     "type": "family",
+     "note": "variant's daughter"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "tva",
+     "title": "deadpool-and-wolverine",
+     "note": "taken by Wade to the TVA"
+    },
+    {
+     "to": "void",
+     "title": "deadpool-and-wolverine",
+     "note": "pruned by Paradox"
+    },
+    {
+     "to": "earth-10005",
+     "title": "deadpool-and-wolverine",
+     "note": "portal to Wade's world; stays as anchor"
+    }
+   ]
+  },
+  {
+   "id": "hank-mccoy",
+   "name": "Beast",
+   "real_name": "Henry \"Hank\" McCoy",
+   "actor": "Kelsey Grammer (Nicholas Hoult, younger)",
+   "home_universe": "earth-10005",
+   "species": "Mutant",
+   "teams": [
+    "x-men"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Grammer's Fox Beast was alive in the restored future; distinct (pre-Doomsday) from the Grammer Beast in The Marvels' mid-credits (hank-mccoy-binary).",
+   "first_title": "x-men-the-last-stand",
+   "titles": [
+    "x2",
+    "x-men-the-last-stand",
+    "x-men-first-class",
+    "x-men-days-of-future-past",
+    "x-men-apocalypse",
+    "dark-phoenix"
+   ],
+   "powers": [
+    "Super-strength and agility",
+    "Genius intellect",
+    "Blue furred form"
+   ],
+   "bio": "Brilliant scientist whose attempt to fix his feet turned him blue and furry. Played by Nicholas Hoult in the 1960s-90s films and Kelsey Grammer in the original trilogy era.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "charles-xavier",
+     "type": "ally",
+     "note": "confidant"
+    },
+    {
+     "to": "raven-darkholme",
+     "type": "romance",
+     "note": "young love"
+    },
+    {
+     "to": "hank-mccoy-binary",
+     "type": "variant",
+     "note": "The Marvels Beast"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "kurt-wagner",
+   "name": "Nightcrawler",
+   "real_name": "Kurt Wagner",
+   "actor": "Alan Cumming (Kodi Smit-McPhee, younger)",
+   "home_universe": "earth-10005",
+   "species": "Mutant",
+   "teams": [
+    "x-men"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Younger Kurt last seen with the X-Men in Dark Phoenix.",
+   "first_title": "x2",
+   "titles": [
+    "x2",
+    "x-men-apocalypse",
+    "dark-phoenix",
+    "deadpool-2"
+   ],
+   "powers": [
+    "Teleportation",
+    "Agility"
+   ],
+   "bio": "Devout, gentle teleporter brainwashed into attacking the President in X2. His younger self joined the X-Men against Apocalypse.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "raven-darkholme",
+     "type": "family",
+     "note": "mother in comics"
+    },
+    {
+     "to": "ororo-munroe",
+     "type": "ally",
+     "note": "friend"
+    },
+    {
+     "to": "charles-xavier",
+     "type": "mentor",
+     "note": "teacher"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "raven-darkholme",
+   "name": "Mystique",
+   "real_name": "Raven Darkholme",
+   "actor": "Rebecca Romijn (Jennifer Lawrence, younger)",
+   "home_universe": "earth-10005",
+   "species": "Mutant",
+   "teams": [
+    "brotherhood",
+    "x-men"
+   ],
+   "category": "antihero",
+   "status_pre_doomsday": "dead",
+   "status_note": "Younger Raven was killed by Jean in Dark Phoenix; the original-era Raven lost her powers in The Last Stand.",
+   "first_title": "x-men",
+   "titles": [
+    "x-men",
+    "x2",
+    "x-men-the-last-stand",
+    "x-men-first-class",
+    "x-men-days-of-future-past",
+    "x-men-apocalypse",
+    "dark-phoenix"
+   ],
+   "powers": [
+    "Shapeshifting",
+    "Martial arts"
+   ],
+   "bio": "Shape-shifting spy torn between Charles and Erik. Her 1973 choice not to kill Bolivar Trask rewrote history in Days of Future Past.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "charles-xavier",
+     "type": "family",
+     "note": "foster brother"
+    },
+    {
+     "to": "erik-lehnsherr",
+     "type": "ally",
+     "note": "Brotherhood"
+    },
+    {
+     "to": "hank-mccoy",
+     "type": "romance",
+     "note": "young love"
+    },
+    {
+     "to": "jean-grey-10005",
+     "type": "killed",
+     "note": "killed by Jean"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "marie-dancanto",
+   "name": "Rogue",
+   "real_name": "Marie D'Ancanto",
+   "actor": "Anna Paquin",
+   "home_universe": "earth-10005",
+   "species": "Mutant",
+   "teams": [
+    "x-men"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Alive in the restored future seen at the end of Days of Future Past.",
+   "first_title": "x-men",
+   "titles": [
+    "x-men",
+    "x2",
+    "x-men-the-last-stand",
+    "x-men-days-of-future-past"
+   ],
+   "powers": [
+    "Absorbs powers and memories by touch"
+   ],
+   "bio": "Runaway teen whose touch drains others, taken under Logan's wing in the first film. She briefly took the mutant cure in The Last Stand.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "logan",
+     "type": "mentor",
+     "note": "protector"
+    },
+    {
+     "to": "bobby-drake",
+     "type": "romance",
+     "note": "boyfriend"
+    },
+    {
+     "to": "erik-lehnsherr",
+     "type": "enemy",
+     "note": "targeted her"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "bobby-drake",
+   "name": "Iceman",
+   "real_name": "Robert \"Bobby\" Drake",
+   "actor": "Shawn Ashmore",
+   "home_universe": "earth-10005",
+   "species": "Mutant",
+   "teams": [
+    "x-men"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Alive at the school in the restored timeline.",
+   "first_title": "x-men",
+   "titles": [
+    "x-men",
+    "x2",
+    "x-men-the-last-stand",
+    "x-men-days-of-future-past"
+   ],
+   "powers": [
+    "Cryokinesis",
+    "Ice form"
+   ],
+   "bio": "Easygoing student who grew into a full X-Man and clashed with his former friend Pyro.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "marie-dancanto",
+     "type": "romance",
+     "note": "girlfriend"
+    },
+    {
+     "to": "john-allerdyce",
+     "type": "enemy",
+     "note": "ex-friend"
+    },
+    {
+     "to": "kitty-pryde",
+     "type": "ally",
+     "note": "teammate"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "remy-lebeau",
+   "name": "Gambit",
+   "real_name": "Remy LeBeau",
+   "actor": "Channing Tatum",
+   "home_universe": "void",
+   "species": "Mutant",
+   "teams": [],
+   "category": "antihero",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Left in the Void after the resistance fought Cassandra's forces; Wade asked Hunter B-15 to rescue the group, but only Laura is shown saved.",
+   "first_title": "deadpool-and-wolverine",
+   "titles": [
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "Kinetically charged cards and objects",
+    "Bo staff"
+   ],
+   "bio": "A Cajun card-thrower from a reality where his own film never got made, now one of the Void's forgotten resistance fighters. Separate from Taylor Kitsch's Gambit in X-Men Origins: Wolverine. He held off Cassandra's army so Wade and Logan could reach her.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "elektra-natchios",
+     "type": "ally",
+     "note": "Void resistance"
+    },
+    {
+     "to": "eric-brooks",
+     "type": "ally",
+     "note": "Void resistance"
+    },
+    {
+     "to": "laura",
+     "type": "ally",
+     "note": "Void resistance"
+    },
+    {
+     "to": "wade-wilson",
+     "type": "ally",
+     "note": "fought together"
+    },
+    {
+     "to": "cassandra-nova",
+     "type": "enemy",
+     "note": "Void tyrant"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "piotr-rasputin",
+   "name": "Colossus",
+   "real_name": "Piotr Rasputin",
+   "actor": "Stefan Kapičić (voice; Daniel Cudmore in early films)",
+   "home_universe": "earth-10005",
+   "species": "Mutant",
+   "teams": [
+    "x-men"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "alive",
+   "status_note": "At the X-Mansion on Earth-10005.",
+   "first_title": "x2",
+   "titles": [
+    "x2",
+    "x-men-the-last-stand",
+    "x-men-days-of-future-past",
+    "deadpool",
+    "deadpool-2",
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "Organic steel skin",
+    "Super-strength"
+   ],
+   "bio": "Earnest steel-skinned X-Man who keeps trying to recruit Deadpool. Played by Daniel Cudmore in the original trilogy and voiced by Stefan Kapičić in the Deadpool films.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "wade-wilson",
+     "type": "ally",
+     "note": "tries to reform him"
+    },
+    {
+     "to": "negasonic-teenage-warhead",
+     "type": "mentor",
+     "note": "trainee"
+    },
+    {
+     "to": "cain-marko",
+     "type": "enemy",
+     "note": "fought him"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "kitty-pryde",
+   "name": "Shadowcat",
+   "real_name": "Katherine \"Kitty\" Pryde",
+   "actor": "Elliot Page",
+   "home_universe": "earth-10005",
+   "species": "Mutant",
+   "teams": [
+    "x-men"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Alive in the restored future of Days of Future Past.",
+   "first_title": "x-men-the-last-stand",
+   "titles": [
+    "x-men-the-last-stand",
+    "x-men-days-of-future-past"
+   ],
+   "powers": [
+    "Phasing",
+    "Projecting minds back in time"
+   ],
+   "bio": "Phasing teen who, in the Sentinel future, sent minds back through time and made Logan's 1973 mission possible.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "logan",
+     "type": "ally",
+     "note": "sent his mind back"
+    },
+    {
+     "to": "bobby-drake",
+     "type": "ally",
+     "note": "friend"
+    },
+    {
+     "to": "cain-marko",
+     "type": "enemy",
+     "note": "outwitted him"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "wade-wilson",
+   "name": "Deadpool",
+   "real_name": "Wade Wilson",
+   "actor": "Ryan Reynolds",
+   "home_universe": "earth-10005",
+   "species": "Mutant (enhanced human)",
+   "teams": [
+    "x-force",
+    "x-men"
+   ],
+   "category": "antihero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Back on Earth-10005 after saving it with logan-dw; urged to reconcile with Vanessa.",
+   "first_title": "x-men-origins-wolverine",
+   "titles": [
+    "x-men-origins-wolverine",
+    "deadpool",
+    "deadpool-2",
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "Regenerative healing",
+    "Swords and guns",
+    "Fourth-wall awareness"
+   ],
+   "bio": "A motor-mouthed mercenary given a healing factor by a cancer-curing experiment. Turned down by Happy Hogan for the Avengers, he was taken by the TVA, learned his universe was dying without its anchor Logan, and stole a Wolverine variant to save it. He beat Cassandra Nova and Paradox's Time Ripper and won the TVA's grudging respect.",
+   "importance": 5,
+   "links": [
+    {
+     "to": "logan-dw",
+     "type": "ally",
+     "note": "best frenemy"
+    },
+    {
+     "to": "vanessa-carlysle",
+     "type": "romance",
+     "note": "ex-fiancée"
+    },
+    {
+     "to": "cassandra-nova",
+     "type": "enemy",
+     "note": "defeated"
+    },
+    {
+     "to": "mr-paradox",
+     "type": "enemy",
+     "note": "foiled his plan"
+    },
+    {
+     "to": "nicepool",
+     "type": "variant",
+     "note": "polite Deadpool"
+    },
+    {
+     "to": "dogpool",
+     "type": "variant",
+     "note": "canine Deadpool"
+    },
+    {
+     "to": "cable",
+     "type": "ally",
+     "note": "time-travel partner"
+    },
+    {
+     "to": "hunter-b-15",
+     "type": "ally",
+     "note": "TVA ally"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "earth-616",
+     "title": "deadpool-and-wolverine",
+     "note": "Avengers interview with Happy Hogan (flashback)"
+    },
+    {
+     "to": "tva",
+     "title": "deadpool-and-wolverine",
+     "note": "taken by Paradox"
+    },
+    {
+     "to": "other",
+     "title": "deadpool-and-wolverine",
+     "note": "universe-hops recruiting a Wolverine"
+    },
+    {
+     "to": "void",
+     "title": "deadpool-and-wolverine",
+     "note": "pruned by Paradox"
+    },
+    {
+     "to": "earth-10005",
+     "title": "deadpool-and-wolverine",
+     "note": "portal home via Cassandra"
+    }
+   ]
+  },
+  {
+   "id": "cable",
+   "name": "Cable",
+   "real_name": "Nathan Summers",
+   "actor": "Josh Brolin",
+   "home_universe": "earth-10005",
+   "species": "Mutant (cyborg)",
+   "teams": [
+    "x-force"
+   ],
+   "category": "antihero",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Gave up his last time-travel charge to save Wade; stuck in the present on Earth-10005.",
+   "first_title": "deadpool-2",
+   "titles": [
+    "deadpool-2"
+   ],
+   "powers": [
+    "Time-travel device",
+    "Techno-organic arm",
+    "Combat skill"
+   ],
+   "bio": "A grim soldier from the future who came back to kill young Russell before he became a murderer. He ended up spending his only trip home on saving Deadpool.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "wade-wilson",
+     "type": "ally",
+     "note": "uneasy partners"
+    },
+    {
+     "to": "domino",
+     "type": "ally",
+     "note": "X-Force"
+    },
+    {
+     "to": "cain-marko",
+     "type": "enemy",
+     "note": "fought him"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "earth-10005",
+     "title": "deadpool-2",
+     "note": "time-traveled from the future"
+    }
+   ]
+  },
+  {
+   "id": "domino",
+   "name": "Domino",
+   "real_name": "Neena Thurman",
+   "actor": "Zazie Beetz",
+   "home_universe": "earth-10005",
+   "species": "Mutant",
+   "teams": [
+    "x-force"
+   ],
+   "category": "antihero",
+   "status_pre_doomsday": "alive",
+   "status_note": "On Earth-10005.",
+   "first_title": "deadpool-2",
+   "titles": [
+    "deadpool-2"
+   ],
+   "powers": [
+    "Probability-bending luck"
+   ],
+   "bio": "The only X-Force recruit to survive the botched skydive, thanks to her unbeatable luck.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "wade-wilson",
+     "type": "ally",
+     "note": "X-Force"
+    },
+    {
+     "to": "cable",
+     "type": "ally",
+     "note": "teammate"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "negasonic-teenage-warhead",
+   "name": "Negasonic Teenage Warhead",
+   "real_name": "Ellie Phimister",
+   "actor": "Brianna Hildebrand",
+   "home_universe": "earth-10005",
+   "species": "Mutant",
+   "teams": [
+    "x-men"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "alive",
+   "status_note": "At Wade's gathering on Earth-10005.",
+   "first_title": "deadpool",
+   "titles": [
+    "deadpool",
+    "deadpool-2",
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "Atomic energy bursts"
+   ],
+   "bio": "Deadpan X-Men trainee and one of Wade's few friends, dating fellow mutant Yukio.",
+   "importance": 1,
+   "links": [
+    {
+     "to": "piotr-rasputin",
+     "type": "mentor",
+     "note": "trainer"
+    },
+    {
+     "to": "wade-wilson",
+     "type": "ally",
+     "note": "friend"
+    },
+    {
+     "to": "yukio",
+     "type": "romance",
+     "note": "girlfriend"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "yukio",
+   "name": "Yukio",
+   "real_name": "Yukio",
+   "actor": "Shioli Kutsuna",
+   "home_universe": "earth-10005",
+   "species": "Mutant",
+   "teams": [
+    "x-men"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "alive",
+   "status_note": "With the X-Men on Earth-10005.",
+   "first_title": "deadpool-2",
+   "titles": [
+    "deadpool-2",
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "Electrical energy manipulation"
+   ],
+   "bio": "Cheerful X-Man and Negasonic's girlfriend.",
+   "importance": 1,
+   "links": [
+    {
+     "to": "negasonic-teenage-warhead",
+     "type": "romance",
+     "note": "girlfriend"
+    },
+    {
+     "to": "wade-wilson",
+     "type": "ally",
+     "note": "friendly"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "victor-creed",
+   "name": "Sabretooth",
+   "real_name": "Victor Creed",
+   "actor": "Tyler Mane (Liev Schreiber in Origins)",
+   "home_universe": "earth-10005",
+   "species": "Mutant",
+   "teams": [
+    "brotherhood"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "displaced",
+   "status_note": "Tyler Mane's Sabretooth was among Cassandra Nova's Void forces in Deadpool & Wolverine.",
+   "first_title": "x-men",
+   "titles": [
+    "x-men",
+    "x-men-origins-wolverine",
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "Healing factor",
+    "Claws",
+    "Feral strength"
+   ],
+   "bio": "Feral brute serving Magneto in the first film; Origins recasts him as Logan's violent half-brother. Tyler Mane's version turned up fighting for Cassandra in the Void.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "logan",
+     "type": "family",
+     "note": "half-brother/enemy"
+    },
+    {
+     "to": "erik-lehnsherr",
+     "type": "ally",
+     "note": "Brotherhood"
+    },
+    {
+     "to": "cassandra-nova",
+     "type": "ally",
+     "note": "Void henchman"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "void",
+     "title": "deadpool-and-wolverine",
+     "note": "stranded in the Void"
+    }
+   ]
+  },
+  {
+   "id": "john-allerdyce",
+   "name": "Pyro",
+   "real_name": "John Allerdyce",
+   "actor": "Aaron Stanford",
+   "home_universe": "earth-10005",
+   "species": "Mutant",
+   "teams": [
+    "brotherhood"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Betrayed Cassandra for Paradox, then was killed by her.",
+   "first_title": "x2",
+   "titles": [
+    "x2",
+    "x-men-the-last-stand",
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "Fire manipulation (needs a flame source)"
+   ],
+   "bio": "Hot-headed student who defected to Magneto. Stranded in the Void, he served Cassandra, then made a side deal with Mr. Paradox and turned on her, which got him killed.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "bobby-drake",
+     "type": "enemy",
+     "note": "ex-friend"
+    },
+    {
+     "to": "erik-lehnsherr",
+     "type": "mentor",
+     "note": "recruiter"
+    },
+    {
+     "to": "cassandra-nova",
+     "type": "killed",
+     "note": "killed by her"
+    },
+    {
+     "to": "mr-paradox",
+     "type": "ally",
+     "note": "secret deal"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "void",
+     "title": "deadpool-and-wolverine",
+     "note": "stranded in the Void"
+    },
+    {
+     "to": "earth-10005",
+     "title": "deadpool-and-wolverine",
+     "note": "followed Cassandra through the portal"
+    }
+   ]
+  },
+  {
+   "id": "cain-marko",
+   "name": "Juggernaut",
+   "real_name": "Cain Marko",
+   "actor": "Vinnie Jones (Last Stand); Ryan Reynolds mo-cap (Deadpool 2); Aaron W. Reed (D&W)",
+   "home_universe": "earth-10005",
+   "species": "Mutant",
+   "teams": [
+    "brotherhood"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "displaced",
+   "status_note": "A Juggernaut was among Cassandra's Void forces; his helmet was used to block her telepathy.",
+   "first_title": "x-men-the-last-stand",
+   "titles": [
+    "x-men-the-last-stand",
+    "deadpool-2",
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "Unstoppable momentum",
+    "Telepathy-blocking helmet"
+   ],
+   "bio": "An unstoppable brute in Fox's films. In the Void, Wade and Logan stole his psychic-blocking helmet to shut down Cassandra.",
+   "importance": 1,
+   "links": [
+    {
+     "to": "piotr-rasputin",
+     "type": "enemy",
+     "note": "fought him"
+    },
+    {
+     "to": "cassandra-nova",
+     "type": "ally",
+     "note": "Void henchman"
+    },
+    {
+     "to": "wade-wilson",
+     "type": "enemy",
+     "note": "Deadpool 2 foe"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "void",
+     "title": "deadpool-and-wolverine",
+     "note": "stranded in the Void"
+    }
+   ]
+  },
+  {
+   "id": "laura",
+   "name": "X-23",
+   "real_name": "Laura Kinney",
+   "actor": "Dafne Keen",
+   "home_universe": "earth-10005",
+   "species": "Mutant (clone)",
+   "teams": [
+    "x-men"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Rescued from the Void and seen at Wade's gathering on Earth-10005.",
+   "first_title": "logan",
+   "titles": [
+    "logan",
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "Healing factor",
+    "Adamantium claws (hands and feet)"
+   ],
+   "bio": "Lab-bred girl cloned from Logan's DNA who traveled with him to Eden and buried him in 2029. Later stranded in the Void, she fought in its resistance, persuaded the variant Logan to help, and was brought home by the TVA.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "logan",
+     "type": "family",
+     "note": "genetic father"
+    },
+    {
+     "to": "logan-dw",
+     "type": "family",
+     "note": "father's variant"
+    },
+    {
+     "to": "wade-wilson",
+     "type": "ally",
+     "note": "Void team-up"
+    },
+    {
+     "to": "charles-xavier",
+     "type": "family",
+     "note": "grandfather figure"
+    },
+    {
+     "to": "cassandra-nova",
+     "type": "enemy",
+     "note": "Void tyrant"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "void",
+     "title": "deadpool-and-wolverine",
+     "note": "pruned into the Void"
+    },
+    {
+     "to": "earth-10005",
+     "title": "deadpool-and-wolverine",
+     "note": "rescued by Hunter B-15"
+    }
+   ]
+  },
+  {
+   "id": "cassandra-nova",
+   "name": "Cassandra Nova",
+   "real_name": "Cassandra Nova",
+   "actor": "Emma Corrin",
+   "home_universe": "void",
+   "species": "Mutant",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Killed when the Time Ripper was destroyed on Earth-10005.",
+   "first_title": "deadpool-and-wolverine",
+   "titles": [
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "Telepathy",
+    "Telekinesis",
+    "Reaching inside skulls"
+   ],
+   "bio": "Charles Xavier's long-hidden, sadistic twin, exiled to the Void, where she ruled from the bones of a giant Ant-Man. She opened a portal to Wade's world planning to use Paradox's Time Ripper to wipe out every universe but the Void, and died when the machine was destroyed. Her universe of birth is not stated; listed here under the Void where she lived.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "charles-xavier",
+     "type": "family",
+     "note": "twin brother"
+    },
+    {
+     "to": "wade-wilson",
+     "type": "enemy",
+     "note": "foiled her"
+    },
+    {
+     "to": "logan-dw",
+     "type": "enemy",
+     "note": "foe"
+    },
+    {
+     "to": "john-allerdyce",
+     "type": "killed",
+     "note": "killed Pyro"
+    },
+    {
+     "to": "johnny-storm-fox",
+     "type": "killed",
+     "note": "killed Torch"
+    },
+    {
+     "to": "mr-paradox",
+     "type": "enemy",
+     "note": "hijacked his machine"
+    },
+    {
+     "to": "alioth",
+     "type": "ally",
+     "note": "shared the Void"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "earth-10005",
+     "title": "deadpool-and-wolverine",
+     "note": "invaded via sling-ring portal"
+    }
+   ]
+  },
+  {
+   "id": "en-sabah-nur",
+   "name": "Apocalypse",
+   "real_name": "En Sabah Nur",
+   "actor": "Oscar Isaac",
+   "home_universe": "earth-10005",
+   "species": "Mutant",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Destroyed by Jean Grey in 1983.",
+   "first_title": "x-men-apocalypse",
+   "titles": [
+    "x-men-apocalypse"
+   ],
+   "powers": [
+    "Body transfer",
+    "Matter manipulation",
+    "Power enhancement"
+   ],
+   "bio": "The first mutant, awakened in 1983 to recruit four new Horsemen. Jean's Phoenix power disintegrated him.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "jean-grey-10005",
+     "type": "killed",
+     "note": "destroyed by her"
+    },
+    {
+     "to": "ororo-munroe",
+     "type": "mentor",
+     "note": "Horseman"
+    },
+    {
+     "to": "erik-lehnsherr",
+     "type": "ally",
+     "note": "Horseman"
+    },
+    {
+     "to": "charles-xavier",
+     "type": "enemy",
+     "note": "tried to take his body"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "peter-maximoff",
+   "name": "Quicksilver",
+   "real_name": "Peter Maximoff",
+   "actor": "Evan Peters",
+   "home_universe": "earth-10005",
+   "species": "Mutant",
+   "teams": [
+    "x-men"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "alive",
+   "status_note": "With the X-Men in Dark Phoenix's era.",
+   "first_title": "x-men-days-of-future-past",
+   "titles": [
+    "x-men-days-of-future-past",
+    "x-men-apocalypse",
+    "deadpool-2",
+    "dark-phoenix"
+   ],
+   "powers": [
+    "Super-speed"
+   ],
+   "bio": "Wisecracking speedster who broke Erik out of the Pentagon and stole two films in slow motion. Evan Peters later appeared in WandaVision as a fake 'Pietro' who was really Ralph Bohner, a multiverse fake-out, not a crossing.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "erik-lehnsherr",
+     "type": "family",
+     "note": "father"
+    },
+    {
+     "to": "charles-xavier",
+     "type": "mentor",
+     "note": "teacher"
+    },
+    {
+     "to": "wanda-maximoff",
+     "type": "variant",
+     "note": "actor gag in WandaVision"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "vanessa-carlysle",
+   "name": "Vanessa",
+   "real_name": "Vanessa Carlysle",
+   "actor": "Morena Baccarin",
+   "home_universe": "earth-10005",
+   "species": "Human",
+   "teams": [],
+   "category": "ally",
+   "status_pre_doomsday": "alive",
+   "status_note": "Safe on Earth-10005; Logan urged Wade to reconcile with her.",
+   "first_title": "deadpool",
+   "titles": [
+    "deadpool",
+    "deadpool-2",
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "None"
+   ],
+   "bio": "Wade's great love, killed in Deadpool 2 but restored by his time meddling; the two had split before Deadpool & Wolverine.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "wade-wilson",
+     "type": "romance",
+     "note": "ex-fiancée"
+    },
+    {
+     "to": "logan-dw",
+     "type": "ally",
+     "note": "met at gathering"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "peter-wisdom",
+   "name": "Peter",
+   "real_name": "Peter Wisdom",
+   "actor": "Rob Delaney",
+   "home_universe": "earth-10005",
+   "species": "Human",
+   "teams": [
+    "x-force"
+   ],
+   "category": "ally",
+   "status_pre_doomsday": "alive",
+   "status_note": "Wade's friend on Earth-10005.",
+   "first_title": "deadpool-2",
+   "titles": [
+    "deadpool-2",
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "Ordinary-guy luck"
+   ],
+   "bio": "The powerless X-Force recruit who became Wade's car-lot buddy and charged the Deadpool Corps to help him.",
+   "importance": 1,
+   "links": [
+    {
+     "to": "wade-wilson",
+     "type": "ally",
+     "note": "best friend"
+    },
+    {
+     "to": "cassandra-nova",
+     "type": "enemy",
+     "note": "faced her army"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "william-stryker",
+   "name": "William Stryker",
+   "real_name": "William Stryker",
+   "actor": "Brian Cox (X2); Danny Huston (Origins); Josh Helman (DOFP, Apocalypse)",
+   "home_universe": "earth-10005",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Original-era Stryker drowned at Alkali Lake in X2.",
+   "first_title": "x2",
+   "titles": [
+    "x2",
+    "x-men-origins-wolverine",
+    "x-men-days-of-future-past",
+    "x-men-apocalypse"
+   ],
+   "powers": [
+    "Military resources",
+    "Weapon X program"
+   ],
+   "bio": "Military scientist behind the Weapon X program that bonded adamantium to Logan's bones and the man behind X2's anti-mutant plot.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "logan",
+     "type": "creator",
+     "note": "Weapon X"
+    },
+    {
+     "to": "charles-xavier",
+     "type": "enemy",
+     "note": "tried to kill all mutants"
+    },
+    {
+     "to": "wade-wilson",
+     "type": "creator",
+     "note": "Weapon XI"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "elektra-natchios",
+   "name": "Elektra",
+   "real_name": "Elektra Natchios",
+   "actor": "Jennifer Garner",
+   "home_universe": "other",
+   "species": "Human",
+   "teams": [],
+   "category": "antihero",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Left in the Void after the fight with Cassandra; Wade asked the TVA to rescue the resistance.",
+   "first_title": "daredevil-2003",
+   "titles": [
+    "daredevil-2003",
+    "elektra",
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "Expert assassin",
+    "Sai mastery"
+   ],
+   "bio": "Ninja-trained assassin from the 2003 Daredevil film and her 2005 solo film, rediscovered as a forgotten variant fighting in the Void's resistance.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "remy-lebeau",
+     "type": "ally",
+     "note": "Void resistance"
+    },
+    {
+     "to": "eric-brooks",
+     "type": "ally",
+     "note": "Void resistance"
+    },
+    {
+     "to": "laura",
+     "type": "ally",
+     "note": "Void resistance"
+    },
+    {
+     "to": "cassandra-nova",
+     "type": "enemy",
+     "note": "Void tyrant"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "void",
+     "title": "deadpool-and-wolverine",
+     "note": "stranded in the Void"
+    }
+   ]
+  },
+  {
+   "id": "eric-brooks",
+   "name": "Blade",
+   "real_name": "Eric Brooks",
+   "actor": "Wesley Snipes",
+   "home_universe": "other",
+   "species": "Dhampir (half-vampire)",
+   "teams": [],
+   "category": "antihero",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Left in the Void; Wade asked the TVA to rescue the resistance group.",
+   "first_title": "blade",
+   "titles": [
+    "blade",
+    "blade-ii",
+    "blade-trinity",
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "Vampire strength without sun weakness",
+    "Swordsmanship",
+    "Weapons expert"
+   ],
+   "bio": "The 'Daywalker' of New Line's Blade trilogy, with Wesley Snipes reprising his legacy role as a Void resistance fighter. Unrelated to the MCU's Earth-616 Blade and to the zombie-universe Blade Knight.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "elektra-natchios",
+     "type": "ally",
+     "note": "Void resistance"
+    },
+    {
+     "to": "remy-lebeau",
+     "type": "ally",
+     "note": "Void resistance"
+    },
+    {
+     "to": "laura",
+     "type": "ally",
+     "note": "Void resistance"
+    },
+    {
+     "to": "blade-knight",
+     "type": "variant",
+     "note": "zombie-verse Blade"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "void",
+     "title": "deadpool-and-wolverine",
+     "note": "stranded in the Void"
+    }
+   ]
+  },
+  {
+   "id": "johnny-storm-fox",
+   "name": "Human Torch (Fox variant)",
+   "real_name": "Jonathan Storm",
+   "actor": "Chris Evans",
+   "home_universe": "other",
+   "species": "Human (cosmic-ray mutated)",
+   "teams": [
+    "fantastic-four"
+   ],
+   "category": "variant",
+   "status_pre_doomsday": "dead",
+   "status_note": "Killed by Cassandra Nova in the Void.",
+   "first_title": "fantastic-four-2005",
+   "titles": [
+    "fantastic-four-2005",
+    "fantastic-four-rise-of-the-silver-surfer",
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "Pyrokinesis",
+    "Flight"
+   ],
+   "bio": "The cocky Torch of Fox's 2000s Fantastic Four films, played by Chris Evans (later the MCU's Steve Rogers). Found in the Void, he ribbed Wade, ratted him out to Cassandra and was killed by her.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "cassandra-nova",
+     "type": "killed",
+     "note": "killed by her"
+    },
+    {
+     "to": "wade-wilson",
+     "type": "enemy",
+     "note": "sold him out"
+    },
+    {
+     "to": "johnny-storm",
+     "type": "variant",
+     "note": "Earth-828 Torch"
+    },
+    {
+     "to": "steve-rogers",
+     "type": "variant",
+     "note": "same actor"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "void",
+     "title": "deadpool-and-wolverine",
+     "note": "stranded in the Void"
+    }
+   ]
+  },
+  {
+   "id": "nicepool",
+   "name": "Nicepool",
+   "real_name": "Wade Wilson (variant)",
+   "actor": "Ryan Reynolds",
+   "home_universe": "other",
+   "species": "Mutant",
+   "teams": [
+    "deadpool-corps"
+   ],
+   "category": "variant",
+   "status_pre_doomsday": "dead",
+   "status_note": "Killed by the Deadpool Corps on Earth-10005.",
+   "first_title": "deadpool-and-wolverine",
+   "titles": [
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "Healing factor",
+    "Perfect skin and manners"
+   ],
+   "bio": "An unscarred, polite and smug Deadpool variant who guided Wade and Logan in the Void and was slaughtered in the Corps brawl.",
+   "importance": 1,
+   "links": [
+    {
+     "to": "wade-wilson",
+     "type": "variant",
+     "note": "original"
+    },
+    {
+     "to": "dogpool",
+     "type": "ally",
+     "note": "Void friend"
+    },
+    {
+     "to": "ladypool",
+     "type": "romance",
+     "note": "crush"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "void",
+     "title": "deadpool-and-wolverine",
+     "note": "Void resident"
+    },
+    {
+     "to": "earth-10005",
+     "title": "deadpool-and-wolverine",
+     "note": "pulled through Cassandra's portal"
+    }
+   ]
+  },
+  {
+   "id": "dogpool",
+   "name": "Dogpool",
+   "real_name": "Mary Puppins",
+   "actor": "Peggy (dog)",
+   "home_universe": "other",
+   "species": "Dog",
+   "teams": [
+    "deadpool-corps"
+   ],
+   "category": "variant",
+   "status_pre_doomsday": "alive",
+   "status_note": "Lives with Wade on Earth-10005.",
+   "first_title": "deadpool-and-wolverine",
+   "titles": [
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "Healing factor",
+    "Loyalty"
+   ],
+   "bio": "A tongue-lolling canine Deadpool who befriended Wade in the Void and came home with him.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "wade-wilson",
+     "type": "ally",
+     "note": "owner"
+    },
+    {
+     "to": "nicepool",
+     "type": "ally",
+     "note": "Void friend"
+    },
+    {
+     "to": "logan-dw",
+     "type": "ally",
+     "note": "pal"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "void",
+     "title": "deadpool-and-wolverine",
+     "note": "found in the Void"
+    },
+    {
+     "to": "earth-10005",
+     "title": "deadpool-and-wolverine",
+     "note": "went home with Wade"
+    }
+   ]
+  },
+  {
+   "id": "ladypool",
+   "name": "Ladypool",
+   "real_name": "Wanda Wilson",
+   "actor": "Blake Lively (voice)",
+   "home_universe": "other",
+   "species": "Mutant",
+   "teams": [
+    "deadpool-corps"
+   ],
+   "category": "variant",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Part of the Deadpool Corps battle on Earth-10005.",
+   "first_title": "deadpool-and-wolverine",
+   "titles": [
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "Healing factor",
+    "Swordsmanship"
+   ],
+   "bio": "Female Deadpool variant in Cassandra's Deadpool Corps.",
+   "importance": 1,
+   "links": [
+    {
+     "to": "wade-wilson",
+     "type": "variant",
+     "note": "original"
+    },
+    {
+     "to": "nicepool",
+     "type": "romance",
+     "note": "admirer"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "earth-10005",
+     "title": "deadpool-and-wolverine",
+     "note": "summoned by Cassandra"
+    }
+   ]
+  },
+  {
+   "id": "alioth",
+   "name": "Alioth",
+   "real_name": "Alioth",
+   "actor": "(CGI)",
+   "home_universe": "void",
+   "species": "Temporal entity",
+   "teams": [],
+   "category": "cosmic",
+   "status_pre_doomsday": "alive",
+   "status_note": "Still in the Void; encountered Renslayer at the end of Loki season 2.",
+   "first_title": "loki-s1",
+   "titles": [
+    "loki-s1",
+    "loki-s2",
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "Devours matter and time",
+    "Guards the Void"
+   ],
+   "bio": "A living storm cloud that eats anything pruned into the Void and shields He Who Remains' Citadel. Sylvie enchanted it to reach the End of Time; it later hunted Wade and Logan.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "sylvie",
+     "type": "enemy",
+     "note": "enchanted it"
+    },
+    {
+     "to": "ravonna-renslayer",
+     "type": "enemy",
+     "note": "met her"
+    },
+    {
+     "to": "he-who-remains",
+     "type": "ally",
+     "note": "his guard"
+    },
+    {
+     "to": "classic-loki",
+     "type": "killed",
+     "note": "devoured him"
+    },
+    {
+     "to": "cassandra-nova",
+     "type": "ally",
+     "note": "shared the Void"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "loki",
+   "name": "Loki",
+   "real_name": "Loki Laufeyson",
+   "actor": "Tom Hiddleston",
+   "home_universe": "branch-2012",
+   "species": "Frost Giant (Asgardian-raised)",
+   "teams": [
+    "tva",
+    "asgard"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Holds the branching timelines together at the End of Time; the Endgame Encore cut also shows him, in TVA uniform, at Steve and Peggy's door.",
+   "first_title": "thor",
+   "titles": [
+    "thor",
+    "the-avengers",
+    "avengers-endgame",
+    "loki-s1",
+    "loki-s2"
+   ],
+   "powers": [
+    "Sorcery and illusions",
+    "Shapeshifting",
+    "Controlled time-slipping",
+    "Sustaining the timelines"
+   ],
+   "bio": "The 2012 Loki who grabbed the Tesseract during the Avengers' time heist and was arrested by the TVA. Teaming with Mobius and falling for Sylvie, he found He Who Remains behind the TVA, then mastered time-slipping and destroyed the failing Temporal Loom. He now keeps the multiverse's branches alive himself, on a throne at the end of time. Not the Loki killed in Infinity War (loki-616).",
+   "importance": 5,
+   "links": [
+    {
+     "to": "sylvie",
+     "type": "romance",
+     "note": "variant and love"
+    },
+    {
+     "to": "mobius",
+     "type": "ally",
+     "note": "best friend"
+    },
+    {
+     "to": "he-who-remains",
+     "type": "enemy",
+     "note": "rejected his offer"
+    },
+    {
+     "to": "hunter-b-15",
+     "type": "ally",
+     "note": "TVA ally"
+    },
+    {
+     "to": "ouroboros",
+     "type": "ally",
+     "note": "friend"
+    },
+    {
+     "to": "loki-616",
+     "type": "variant",
+     "note": "Sacred Timeline Loki"
+    },
+    {
+     "to": "classic-loki",
+     "type": "variant",
+     "note": "elder variant"
+    },
+    {
+     "to": "thor",
+     "type": "family",
+     "note": "brother"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "branch-2012",
+     "title": "avengers-endgame",
+     "note": "escaped with the Tesseract"
+    },
+    {
+     "to": "tva",
+     "title": "loki-s1",
+     "note": "arrested by the TVA"
+    },
+    {
+     "to": "void",
+     "title": "loki-s1",
+     "note": "pruned into the Void"
+    },
+    {
+     "to": "other",
+     "title": "loki-s2",
+     "note": "time-slips across branches and eras"
+    },
+    {
+     "to": "tva",
+     "title": "loki-s2",
+     "note": "takes the throne at the End of Time"
+    },
+    {
+     "to": "branch-steve",
+     "title": "avengers-endgame",
+     "note": "Encore cut: visits Steve and Peggy"
+    }
+   ]
+  },
+  {
+   "id": "sylvie",
+   "name": "Sylvie",
+   "real_name": "Sylvie Laufeydottir",
+   "actor": "Sophia Di Martino",
+   "home_universe": "other",
+   "species": "Asgardian (Loki variant)",
+   "teams": [],
+   "category": "antihero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Living on a branch; last seen with Mobius watching Don's family.",
+   "first_title": "loki-s1",
+   "titles": [
+    "loki-s1",
+    "loki-s2"
+   ],
+   "powers": [
+    "Enchantment (possession)",
+    "Swordplay",
+    "Sorcery"
+   ],
+   "bio": "A Loki variant snatched as a child who spent centuries hiding in apocalypses. She killed He Who Remains, unleashing the multiverse and the war of his variants, then tried an ordinary life on a branch before helping Loki save the timelines.",
+   "importance": 5,
+   "links": [
+    {
+     "to": "loki",
+     "type": "romance",
+     "note": "love/variant"
+    },
+    {
+     "to": "he-who-remains",
+     "type": "killed",
+     "note": "killed him"
+    },
+    {
+     "to": "ravonna-renslayer",
+     "type": "enemy",
+     "note": "her captor"
+    },
+    {
+     "to": "mobius",
+     "type": "ally",
+     "note": "friend"
+    },
+    {
+     "to": "alioth",
+     "type": "enemy",
+     "note": "enchanted it"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "tva",
+     "title": "loki-s1",
+     "note": "pruned as a child, escaped"
+    },
+    {
+     "to": "void",
+     "title": "loki-s1",
+     "note": "entered to reach Alioth"
+    },
+    {
+     "to": "other",
+     "title": "loki-s2",
+     "note": "settled on a 1982 Oklahoma branch"
+    }
+   ]
+  },
+  {
+   "id": "mobius",
+   "name": "Mobius",
+   "real_name": "Mobius M. Mobius (Don)",
+   "actor": "Owen Wilson",
+   "home_universe": "tva",
+   "species": "Human (variant)",
+   "teams": [
+    "tva"
+   ],
+   "category": "ally",
+   "status_pre_doomsday": "alive",
+   "status_note": "Back at the TVA monitoring incursions with Casey and O.B. in the Endgame Encore cut.",
+   "first_title": "loki-s1",
+   "titles": [
+    "loki-s1",
+    "loki-s2"
+   ],
+   "powers": [
+    "Investigation",
+    "Jet-ski enthusiasm"
+   ],
+   "bio": "A veteran TVA analyst who partnered with Loki and became his best friend. He learned TVA agents were memory-wiped variants and that he was once a dad named Don. Once Loki saved the timelines, Mobius walked away from the TVA.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "loki",
+     "type": "ally",
+     "note": "best friend"
+    },
+    {
+     "to": "hunter-b-15",
+     "type": "ally",
+     "note": "colleague"
+    },
+    {
+     "to": "ravonna-renslayer",
+     "type": "ally",
+     "note": "ex-boss and friend"
+    },
+    {
+     "to": "sylvie",
+     "type": "ally",
+     "note": "friend"
+    },
+    {
+     "to": "ouroboros",
+     "type": "ally",
+     "note": "colleague"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "other",
+     "title": "loki-s2",
+     "note": "visits branches incl. his life as Don"
+    }
+   ]
+  },
+  {
+   "id": "hunter-b-15",
+   "name": "Hunter B-15",
+   "real_name": "Verity Willis",
+   "actor": "Wunmi Mosaku",
+   "home_universe": "tva",
+   "species": "Human (variant)",
+   "teams": [
+    "tva"
+   ],
+   "category": "ally",
+   "status_pre_doomsday": "alive",
+   "status_note": "A leader of the reformed TVA; arrested Mr. Paradox and helped Wade.",
+   "first_title": "loki-s1",
+   "titles": [
+    "loki-s1",
+    "loki-s2",
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "Elite combat",
+    "TVA tech"
+   ],
+   "bio": "A hardline TVA hunter whose faith cracked when Sylvie showed her her real life as Dr. Verity Willis. She became one of the TVA's new leaders, arrested Paradox, let logan-dw stay on Earth-10005 and pulled Laura out of the Void.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "mobius",
+     "type": "ally",
+     "note": "colleague"
+    },
+    {
+     "to": "sylvie",
+     "type": "enemy",
+     "note": "then freed by her"
+    },
+    {
+     "to": "mr-paradox",
+     "type": "enemy",
+     "note": "arrested him"
+    },
+    {
+     "to": "wade-wilson",
+     "type": "ally",
+     "note": "helped him"
+    },
+    {
+     "to": "loki",
+     "type": "ally",
+     "note": "ally"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "earth-10005",
+     "title": "deadpool-and-wolverine",
+     "note": "arrives to arrest Paradox"
+    }
+   ]
+  },
+  {
+   "id": "ravonna-renslayer",
+   "name": "Ravonna Renslayer",
+   "real_name": "Ravonna Renslayer",
+   "actor": "Gugu Mbatha-Raw",
+   "home_universe": "tva",
+   "species": "Human (variant)",
+   "teams": [
+    "tva"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "displaced",
+   "status_note": "Pruned into the Void, where she meets Alioth.",
+   "first_title": "loki-s1",
+   "titles": [
+    "loki-s1",
+    "loki-s2"
+   ],
+   "powers": [
+    "Leadership",
+    "Combat"
+   ],
+   "bio": "Former TVA judge and onetime general for He Who Remains, who wiped her memories. She chased his legacy with Miss Minutes, tried to seize the TVA, and was pruned by an enchanted Brad Wolfe on Sylvie's command.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "he-who-remains",
+     "type": "ally",
+     "note": "former partner"
+    },
+    {
+     "to": "miss-minutes",
+     "type": "ally",
+     "note": "co-schemer"
+    },
+    {
+     "to": "mobius",
+     "type": "ally",
+     "note": "old friend"
+    },
+    {
+     "to": "victor-timely",
+     "type": "ally",
+     "note": "gave him the handbook"
+    },
+    {
+     "to": "alioth",
+     "type": "enemy",
+     "note": "met in the Void"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "other",
+     "title": "loki-s2",
+     "note": "delivered the handbook to young Timely in 1868"
+    },
+    {
+     "to": "void",
+     "title": "loki-s2",
+     "note": "pruned into the Void"
+    }
+   ]
+  },
+  {
+   "id": "miss-minutes",
+   "name": "Miss Minutes",
+   "real_name": "Miss Minutes",
+   "actor": "Tara Strong (voice)",
+   "home_universe": "tva",
+   "species": "AI",
+   "teams": [
+    "tva"
+   ],
+   "category": "ally",
+   "status_pre_doomsday": "alive",
+   "status_note": "Reactivated by Ouroboros, now friendly.",
+   "first_title": "loki-s1",
+   "titles": [
+    "loki-s1",
+    "loki-s2"
+   ],
+   "powers": [
+    "TVA systems control"
+   ],
+   "bio": "The TVA's cheerful cartoon clock, secretly He Who Remains' AI. She plotted with Renslayer, was shut down, then rebooted as an ally.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "he-who-remains",
+     "type": "creator",
+     "note": "made her"
+    },
+    {
+     "to": "ravonna-renslayer",
+     "type": "ally",
+     "note": "co-schemer"
+    },
+    {
+     "to": "ouroboros",
+     "type": "ally",
+     "note": "reactivated her"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "ouroboros",
+   "name": "Ouroboros (O.B.)",
+   "real_name": "A.D. Doug",
+   "actor": "Ke Huy Quan",
+   "home_universe": "tva",
+   "species": "Human (variant)",
+   "teams": [
+    "tva"
+   ],
+   "category": "ally",
+   "status_pre_doomsday": "alive",
+   "status_note": "Rewriting the TVA handbook, co-credited to Timely.",
+   "first_title": "loki-s2",
+   "titles": [
+    "loki-s2"
+   ],
+   "powers": [
+    "Temporal engineering"
+   ],
+   "bio": "The TVA's eccentric repairman who wrote its handbook, learned in a time loop from Victor Timely. His advice helped Loki control his time-slipping.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "loki",
+     "type": "ally",
+     "note": "guided him"
+    },
+    {
+     "to": "victor-timely",
+     "type": "ally",
+     "note": "co-author"
+    },
+    {
+     "to": "casey",
+     "type": "ally",
+     "note": "colleague"
+    },
+    {
+     "to": "miss-minutes",
+     "type": "ally",
+     "note": "rebooted her"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "casey",
+   "name": "Casey",
+   "real_name": "Frank Morris",
+   "actor": "Eugene Cordero",
+   "home_universe": "tva",
+   "species": "Human (variant)",
+   "teams": [
+    "tva"
+   ],
+   "category": "ally",
+   "status_pre_doomsday": "alive",
+   "status_note": "Working at the TVA.",
+   "first_title": "loki-s1",
+   "titles": [
+    "loki-s1",
+    "loki-s2"
+   ],
+   "powers": [
+    "Clerical skills"
+   ],
+   "bio": "Friendly front-desk TVA worker who was once Alcatraz escapee Frank Morris.",
+   "importance": 1,
+   "links": [
+    {
+     "to": "loki",
+     "type": "ally",
+     "note": "first friend at TVA"
+    },
+    {
+     "to": "ouroboros",
+     "type": "ally",
+     "note": "colleague"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "victor-timely",
+   "name": "Victor Timely",
+   "real_name": "Victor Timely",
+   "actor": "Jonathan Majors",
+   "home_universe": "other",
+   "species": "Human (Kang variant)",
+   "teams": [],
+   "category": "variant",
+   "status_pre_doomsday": "dead",
+   "status_note": "Spaghettified approaching the Temporal Loom; a different Timely lives on a branch where he never got the handbook.",
+   "first_title": "loki-s1",
+   "titles": [
+    "loki-s1",
+    "loki-s2"
+   ],
+   "powers": [
+    "Genius inventor"
+   ],
+   "bio": "A shy 1800s inventor variant of He Who Remains, given the TVA handbook by Renslayer as a boy. He tried to repair the Loom and was torn apart by its radiation. Teased in Loki season 1's post-credits, featured in season 2.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "he-who-remains",
+     "type": "variant",
+     "note": "same man"
+    },
+    {
+     "to": "kang",
+     "type": "variant",
+     "note": "Kang variant"
+    },
+    {
+     "to": "ravonna-renslayer",
+     "type": "ally",
+     "note": "his patron"
+    },
+    {
+     "to": "ouroboros",
+     "type": "ally",
+     "note": "co-author"
+    },
+    {
+     "to": "loki",
+     "type": "ally",
+     "note": "recruited him"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "tva",
+     "title": "loki-s2",
+     "note": "brought to the TVA"
+    }
+   ]
+  },
+  {
+   "id": "he-who-remains",
+   "name": "He Who Remains",
+   "real_name": "Unknown (Kang variant)",
+   "actor": "Jonathan Majors",
+   "home_universe": "tva",
+   "species": "Human (Kang variant)",
+   "teams": [],
+   "category": "cosmic",
+   "status_pre_doomsday": "dead",
+   "status_note": "Killed by Sylvie at the Citadel; seen again only through Loki's time-slips.",
+   "first_title": "loki-s1",
+   "titles": [
+    "loki-s1",
+    "loki-s2"
+   ],
+   "powers": [
+    "Foreknowledge of timelines",
+    "Controls the TVA"
+   ],
+   "bio": "The 31st-century scientist who ended a multiversal war among his own variants and pruned reality into one Sacred Timeline through the TVA. Sylvie's blade freed the multiverse and opened the door to other Kangs.",
+   "importance": 5,
+   "links": [
+    {
+     "to": "sylvie",
+     "type": "killed",
+     "note": "killed by her"
+    },
+    {
+     "to": "loki",
+     "type": "enemy",
+     "note": "tempted him"
+    },
+    {
+     "to": "kang",
+     "type": "variant",
+     "note": "his variant"
+    },
+    {
+     "to": "victor-timely",
+     "type": "variant",
+     "note": "variant"
+    },
+    {
+     "to": "miss-minutes",
+     "type": "creator",
+     "note": "created her"
+    },
+    {
+     "to": "ravonna-renslayer",
+     "type": "ally",
+     "note": "partner"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "mr-paradox",
+   "name": "Mr. Paradox",
+   "real_name": "Paradox",
+   "actor": "Matthew Macfadyen",
+   "home_universe": "tva",
+   "species": "Human (variant)",
+   "teams": [
+    "tva"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "Arrested by Hunter B-15 after his unsanctioned Time Ripper plan failed.",
+   "first_title": "deadpool-and-wolverine",
+   "titles": [
+    "deadpool-and-wolverine"
+   ],
+   "powers": [
+    "TVA tech",
+    "Time Ripper"
+   ],
+   "bio": "A smug, ambitious TVA bureaucrat who planned to speed up Earth-10005's death with a Time Ripper. He pruned Wade and Logan into the Void and was arrested once his scheme collapsed.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "wade-wilson",
+     "type": "enemy",
+     "note": "tried to sideline him"
+    },
+    {
+     "to": "logan-dw",
+     "type": "enemy",
+     "note": "pruned him"
+    },
+    {
+     "to": "hunter-b-15",
+     "type": "enemy",
+     "note": "arrested by her"
+    },
+    {
+     "to": "john-allerdyce",
+     "type": "ally",
+     "note": "informant"
+    },
+    {
+     "to": "cassandra-nova",
+     "type": "enemy",
+     "note": "she hijacked his machine"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "earth-10005",
+     "title": "deadpool-and-wolverine",
+     "note": "set up the Time Ripper there"
+    }
+   ]
+  },
+  {
+   "id": "classic-loki",
+   "name": "Classic Loki",
+   "real_name": "Loki (variant)",
+   "actor": "Richard E. Grant",
+   "home_universe": "other",
+   "species": "Asgardian (Loki variant)",
+   "teams": [],
+   "category": "variant",
+   "status_pre_doomsday": "dead",
+   "status_note": "Died holding off Alioth with an illusion of Asgard.",
+   "first_title": "loki-s1",
+   "titles": [
+    "loki-s1"
+   ],
+   "powers": [
+    "Planet-scale illusions",
+    "Sorcery"
+   ],
+   "bio": "An elder Loki who faked his death to escape Thanos and lived alone for years. In the Void he conjured an illusion of Asgard to distract Alioth and was devoured.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "loki",
+     "type": "variant",
+     "note": "younger self"
+    },
+    {
+     "to": "kid-loki",
+     "type": "ally",
+     "note": "Void Lokis"
+    },
+    {
+     "to": "alioth",
+     "type": "killed",
+     "note": "consumed by it"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "void",
+     "title": "loki-s1",
+     "note": "pruned into the Void"
+    }
+   ]
+  },
+  {
+   "id": "kid-loki",
+   "name": "Kid Loki",
+   "real_name": "Loki (variant)",
+   "actor": "Jack Veal",
+   "home_universe": "other",
+   "species": "Asgardian (Loki variant)",
+   "teams": [],
+   "category": "variant",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Self-styled king of the Void.",
+   "first_title": "loki-s1",
+   "titles": [
+    "loki-s1"
+   ],
+   "powers": [
+    "Magic"
+   ],
+   "bio": "A child Loki who killed his Thor and rules a band of Loki variants in the Void.",
+   "importance": 1,
+   "links": [
+    {
+     "to": "loki",
+     "type": "variant",
+     "note": "variant"
+    },
+    {
+     "to": "classic-loki",
+     "type": "ally",
+     "note": "Void Lokis"
+    },
+    {
+     "to": "alioth",
+     "type": "enemy",
+     "note": "hides from it"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "void",
+     "title": "loki-s1",
+     "note": "pruned into the Void"
+    }
+   ]
+  },
+  {
+   "id": "immortus",
+   "name": "Immortus",
+   "real_name": "Kang variant",
+   "actor": "Jonathan Majors",
+   "home_universe": "other",
+   "species": "Human (Kang variant)",
+   "teams": [
+    "kang-council"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "On the Council of Kangs, last seen in the Quantumania mid-credits scene.",
+   "first_title": "ant-man-and-the-wasp-quantumania",
+   "titles": [
+    "ant-man-and-the-wasp-quantumania"
+   ],
+   "powers": [
+    "Time travel",
+    "Future technology"
+   ],
+   "bio": "A Kang variant who leads the Council of Kangs, the variants massing for multiversal war after Kang the Conqueror's defeat. Marvel dropped Majors in December 2023 and pivoted the saga from Kang to Doctor Doom.",
+   "importance": 1,
+   "links": [
+    {
+     "to": "kang",
+     "type": "variant",
+     "note": "exiled variant"
+    },
+    {
+     "to": "he-who-remains",
+     "type": "variant",
+     "note": "variant"
+    },
+    {
+     "to": "rama-tut",
+     "type": "team",
+     "note": "Council of Kangs"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "rama-tut",
+   "name": "Rama-Tut",
+   "real_name": "Kang variant",
+   "actor": "Jonathan Majors",
+   "home_universe": "other",
+   "species": "Human (Kang variant)",
+   "teams": [
+    "kang-council"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "On the Council of Kangs, last seen in the Quantumania mid-credits scene.",
+   "first_title": "ant-man-and-the-wasp-quantumania",
+   "titles": [
+    "ant-man-and-the-wasp-quantumania"
+   ],
+   "powers": [
+    "Time travel",
+    "Future technology"
+   ],
+   "bio": "A pharaoh-styled Kang variant on the Council of Kangs. Marvel dropped Majors in December 2023 and pivoted the saga from Kang to Doctor Doom.",
+   "importance": 1,
+   "links": [
+    {
+     "to": "kang",
+     "type": "variant",
+     "note": "exiled variant"
+    },
+    {
+     "to": "he-who-remains",
+     "type": "variant",
+     "note": "variant"
+    },
+    {
+     "to": "immortus",
+     "type": "team",
+     "note": "Council of Kangs"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "centurion",
+   "name": "Centurion",
+   "real_name": "Kang variant",
+   "actor": "Jonathan Majors",
+   "home_universe": "other",
+   "species": "Human (Kang variant)",
+   "teams": [
+    "kang-council"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "On the Council of Kangs, last seen in the Quantumania mid-credits scene.",
+   "first_title": "ant-man-and-the-wasp-quantumania",
+   "titles": [
+    "ant-man-and-the-wasp-quantumania"
+   ],
+   "powers": [
+    "Time travel",
+    "Future technology"
+   ],
+   "bio": "A Roman-styled Kang variant on the Council of Kangs. Marvel dropped Majors in December 2023 and pivoted the saga from Kang to Doctor Doom.",
+   "importance": 1,
+   "links": [
+    {
+     "to": "kang",
+     "type": "variant",
+     "note": "exiled variant"
+    },
+    {
+     "to": "he-who-remains",
+     "type": "variant",
+     "note": "variant"
+    },
+    {
+     "to": "immortus",
+     "type": "team",
+     "note": "Council of Kangs"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "stephen-strange-838",
+   "name": "Doctor Strange (Earth-838)",
+   "real_name": "Stephen Strange",
+   "actor": "Benedict Cumberbatch",
+   "home_universe": "earth-838",
+   "species": "Human",
+   "teams": [
+    "illuminati",
+    "masters-of-mystic-arts"
+   ],
+   "category": "variant",
+   "status_pre_doomsday": "dead",
+   "status_note": "Executed by the Illuminati (Black Bolt) after his Darkhold use caused an incursion.",
+   "first_title": "doctor-strange-in-the-multiverse-of-madness",
+   "titles": [
+    "doctor-strange-in-the-multiverse-of-madness"
+   ],
+   "powers": [
+    "Sorcery",
+    "Darkhold magic"
+   ],
+   "bio": "Earth-838's Strange used the Darkhold to beat Thanos but set off an incursion that destroyed another universe. The Illuminati executed him and publicly hailed him as a martyr.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "blackagar-boltagon-838",
+     "type": "killed",
+     "note": "executed by him"
+    },
+    {
+     "to": "karl-mordo-838",
+     "type": "ally",
+     "note": "successor"
+    },
+    {
+     "to": "christine-palmer-838",
+     "type": "romance",
+     "note": "former partner"
+    },
+    {
+     "to": "stephen-strange",
+     "type": "variant",
+     "note": "Earth-616 Strange"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "charles-xavier-838",
+   "name": "Professor X (Earth-838)",
+   "real_name": "Charles Xavier",
+   "actor": "Patrick Stewart",
+   "home_universe": "earth-838",
+   "species": "Mutant",
+   "teams": [
+    "illuminati"
+   ],
+   "category": "variant",
+   "status_pre_doomsday": "dead",
+   "status_note": "Killed by Wanda, who snapped his neck after he entered her mind.",
+   "first_title": "doctor-strange-in-the-multiverse-of-madness",
+   "titles": [
+    "doctor-strange-in-the-multiverse-of-madness"
+   ],
+   "powers": [
+    "Telepathy"
+   ],
+   "bio": "A Xavier variant (with a hover chair styled after the 1990s animated series) who chaired the Illuminati's trial of Strange. He tried to free Wanda-838 from the possessing Scarlet Witch and was killed.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "wanda-maximoff",
+     "type": "killed",
+     "note": "killed by her"
+    },
+    {
+     "to": "reed-richards-838",
+     "type": "team",
+     "note": "Illuminati"
+    },
+    {
+     "to": "charles-xavier",
+     "type": "variant",
+     "note": "Fox Xavier"
+    },
+    {
+     "to": "wanda-maximoff-838",
+     "type": "ally",
+     "note": "tried to free her"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "reed-richards-838",
+   "name": "Mister Fantastic (Earth-838)",
+   "real_name": "Reed Richards",
+   "actor": "John Krasinski",
+   "home_universe": "earth-838",
+   "species": "Human",
+   "teams": [
+    "illuminati",
+    "fantastic-four"
+   ],
+   "category": "variant",
+   "status_pre_doomsday": "dead",
+   "status_note": "Torn into strands by Wanda.",
+   "first_title": "doctor-strange-in-the-multiverse-of-madness",
+   "titles": [
+    "doctor-strange-in-the-multiverse-of-madness"
+   ],
+   "powers": [
+    "Elastic body",
+    "Genius"
+   ],
+   "bio": "The Illuminati's scientist, a family man who warned Wanda about his children before she shredded him.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "wanda-maximoff",
+     "type": "killed",
+     "note": "killed by her"
+    },
+    {
+     "to": "reed-richards",
+     "type": "variant",
+     "note": "Earth-828 Reed"
+    },
+    {
+     "to": "charles-xavier-838",
+     "type": "team",
+     "note": "Illuminati"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "peggy-carter-838",
+   "name": "Captain Carter (Earth-838)",
+   "real_name": "Margaret \"Peggy\" Carter",
+   "actor": "Hayley Atwell",
+   "home_universe": "earth-838",
+   "species": "Human (super-soldier)",
+   "teams": [
+    "illuminati"
+   ],
+   "category": "variant",
+   "status_pre_doomsday": "dead",
+   "status_note": "Cut in half by her own shield, thrown back by Wanda.",
+   "first_title": "doctor-strange-in-the-multiverse-of-madness",
+   "titles": [
+    "doctor-strange-in-the-multiverse-of-madness"
+   ],
+   "powers": [
+    "Super-soldier strength",
+    "Shield"
+   ],
+   "bio": "A live-action counterpart of What If...?'s Captain Carter who took the serum instead of Steve and joined the Illuminati, falling fast against Wanda.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "wanda-maximoff",
+     "type": "killed",
+     "note": "killed by her"
+    },
+    {
+     "to": "peggy-carter-what-if",
+     "type": "variant",
+     "note": "animated variant"
+    },
+    {
+     "to": "peggy-carter",
+     "type": "variant",
+     "note": "Earth-616 Peggy"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "maria-rambeau-838",
+   "name": "Captain Marvel (Earth-838)",
+   "real_name": "Maria Rambeau",
+   "actor": "Lashana Lynch",
+   "home_universe": "earth-838",
+   "species": "Human (cosmic powered)",
+   "teams": [
+    "illuminati"
+   ],
+   "category": "variant",
+   "status_pre_doomsday": "dead",
+   "status_note": "Crushed by a statue during Wanda's attack.",
+   "first_title": "doctor-strange-in-the-multiverse-of-madness",
+   "titles": [
+    "doctor-strange-in-the-multiverse-of-madness"
+   ],
+   "powers": [
+    "Photon blasts",
+    "Flight"
+   ],
+   "bio": "On Earth-838, Maria, not Carol, became Captain Marvel. She fought Wanda hardest of the Illuminati before dying.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "wanda-maximoff",
+     "type": "killed",
+     "note": "killed by her"
+    },
+    {
+     "to": "maria-rambeau-binary",
+     "type": "variant",
+     "note": "Binary variant"
+    },
+    {
+     "to": "carol-danvers",
+     "type": "variant",
+     "note": "616 Captain Marvel"
+    },
+    {
+     "to": "monica-rambeau",
+     "type": "family",
+     "note": "variant's daughter"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "blackagar-boltagon-838",
+   "name": "Black Bolt",
+   "real_name": "Blackagar Boltagon",
+   "actor": "Anson Mount",
+   "home_universe": "earth-838",
+   "species": "Inhuman",
+   "teams": [
+    "illuminati"
+   ],
+   "category": "variant",
+   "status_pre_doomsday": "dead",
+   "status_note": "Wanda erased his mouth, so his own voice killed him.",
+   "first_title": "doctor-strange-in-the-multiverse-of-madness",
+   "titles": [
+    "doctor-strange-in-the-multiverse-of-madness"
+   ],
+   "powers": [
+    "Destructive voice"
+   ],
+   "bio": "King of the Inhumans whose whisper can level cities; he executed Strange-838 and died against Wanda.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "stephen-strange-838",
+     "type": "killed",
+     "note": "executed him"
+    },
+    {
+     "to": "wanda-maximoff",
+     "type": "killed",
+     "note": "killed by her"
+    },
+    {
+     "to": "charles-xavier-838",
+     "type": "team",
+     "note": "Illuminati"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "karl-mordo-838",
+   "name": "Mordo (Earth-838)",
+   "real_name": "Karl Mordo",
+   "actor": "Chiwetel Ejiofor",
+   "home_universe": "earth-838",
+   "species": "Human",
+   "teams": [
+    "illuminati",
+    "masters-of-mystic-arts"
+   ],
+   "category": "variant",
+   "status_pre_doomsday": "alive",
+   "status_note": "Sorcerer Supreme of Earth-838; survived Wanda's attack.",
+   "first_title": "doctor-strange-in-the-multiverse-of-madness",
+   "titles": [
+    "doctor-strange-in-the-multiverse-of-madness"
+   ],
+   "powers": [
+    "Sorcery"
+   ],
+   "bio": "The friendly-seeming Sorcerer Supreme of 838 who drugged Strange and handed him to the Illuminati. He survived Wanda and later lost a fight to Strange.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "stephen-strange",
+     "type": "enemy",
+     "note": "imprisoned him"
+    },
+    {
+     "to": "stephen-strange-838",
+     "type": "ally",
+     "note": "successor"
+    },
+    {
+     "to": "karl-mordo",
+     "type": "variant",
+     "note": "616 Mordo"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "christine-palmer-838",
+   "name": "Christine Palmer (Earth-838)",
+   "real_name": "Christine Palmer",
+   "actor": "Rachel McAdams",
+   "home_universe": "earth-838",
+   "species": "Human",
+   "teams": [],
+   "category": "variant",
+   "status_pre_doomsday": "alive",
+   "status_note": "On Earth-838 after Earth-616's Strange left.",
+   "first_title": "doctor-strange-in-the-multiverse-of-madness",
+   "titles": [
+    "doctor-strange-in-the-multiverse-of-madness"
+   ],
+   "powers": [
+    "Medical and scientific expertise"
+   ],
+   "bio": "A Baxter Foundation scientist working for the Illuminati who helped Earth-616's Strange and America Chavez flee Wanda through the multiverse.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "stephen-strange",
+     "type": "ally",
+     "note": "helped him"
+    },
+    {
+     "to": "stephen-strange-838",
+     "type": "romance",
+     "note": "former partner"
+    },
+    {
+     "to": "christine-palmer",
+     "type": "variant",
+     "note": "616 Christine"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "other",
+     "title": "doctor-strange-in-the-multiverse-of-madness",
+     "note": "fell through the Incursion universe and the space between"
+    }
+   ]
+  },
+  {
+   "id": "wanda-maximoff-838",
+   "name": "Wanda Maximoff (Earth-838)",
+   "real_name": "Wanda Maximoff",
+   "actor": "Elizabeth Olsen",
+   "home_universe": "earth-838",
+   "species": "Human",
+   "teams": [],
+   "category": "variant",
+   "status_pre_doomsday": "alive",
+   "status_note": "Home with her sons Billy and Tommy.",
+   "first_title": "doctor-strange-in-the-multiverse-of-madness",
+   "titles": [
+    "doctor-strange-in-the-multiverse-of-madness"
+   ],
+   "powers": [
+    "No powers shown"
+   ],
+   "bio": "A suburban mom whose body was dream-walked by Earth-616's Scarlet Witch. Her sons' terror at the invader convinced Wanda-616 to stop.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "wanda-maximoff",
+     "type": "variant",
+     "note": "possessed her"
+    },
+    {
+     "to": "charles-xavier-838",
+     "type": "ally",
+     "note": "tried to free her"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "defender-strange",
+   "name": "Defender Strange",
+   "real_name": "Stephen Strange",
+   "actor": "Benedict Cumberbatch",
+   "home_universe": "other",
+   "species": "Human",
+   "teams": [],
+   "category": "variant",
+   "status_pre_doomsday": "dead",
+   "status_note": "Died protecting, then trying to take power from, America Chavez; his corpse was buried on Earth-616 and later reanimated by 616 Strange.",
+   "first_title": "doctor-strange-in-the-multiverse-of-madness",
+   "titles": [
+    "doctor-strange-in-the-multiverse-of-madness"
+   ],
+   "powers": [
+    "Sorcery"
+   ],
+   "bio": "A ponytailed Strange who tried to take America's power to save the multiverse and died in the attempt. His body later rose as 'Dead Strange'.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "america-chavez",
+     "type": "ally",
+     "note": "protector, then betrayer"
+    },
+    {
+     "to": "stephen-strange",
+     "type": "variant",
+     "note": "dream-walked into his body"
+    },
+    {
+     "to": "sinister-strange",
+     "type": "variant",
+     "note": "fellow variant"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "earth-616",
+     "title": "doctor-strange-in-the-multiverse-of-madness",
+     "note": "body carried in with America"
+    }
+   ]
+  },
+  {
+   "id": "sinister-strange",
+   "name": "Sinister Strange",
+   "real_name": "Stephen Strange",
+   "actor": "Benedict Cumberbatch",
+   "home_universe": "other",
+   "species": "Human",
+   "teams": [],
+   "category": "variant",
+   "status_pre_doomsday": "dead",
+   "status_note": "Killed by Earth-616 Strange in his incursion-wrecked universe.",
+   "first_title": "doctor-strange-in-the-multiverse-of-madness",
+   "titles": [
+    "doctor-strange-in-the-multiverse-of-madness"
+   ],
+   "powers": [
+    "Darkhold corruption",
+    "Third eye"
+   ],
+   "bio": "A Darkhold-twisted Strange who destroyed his universe in an incursion chasing a happy ending with Christine.",
+   "importance": 1,
+   "links": [
+    {
+     "to": "stephen-strange",
+     "type": "killed",
+     "note": "killed by him"
+    },
+    {
+     "to": "defender-strange",
+     "type": "variant",
+     "note": "fellow variant"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "peter-parker-raimi",
+   "name": "Spider-Man (Raimi)",
+   "real_name": "Peter Parker",
+   "actor": "Tobey Maguire",
+   "home_universe": "earth-96283",
+   "species": "Human (mutated)",
+   "teams": [],
+   "category": "hero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Returned home after No Way Home.",
+   "first_title": "spider-man-2002",
+   "titles": [
+    "spider-man-2002",
+    "spider-man-2",
+    "spider-man-3",
+    "spider-man-no-way-home"
+   ],
+   "powers": [
+    "Organic web-shooting",
+    "Spider-sense",
+    "Strength and agility"
+   ],
+   "bio": "The original film Spider-Man, a veteran shaped by losing Uncle Ben, Norman and Harry. Strange's broken spell pulled him into Earth-616, where he mentored the younger Peters and helped cure the villains.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "peter-parker",
+     "type": "variant",
+     "note": "616 Peter"
+    },
+    {
+     "to": "peter-parker-webb",
+     "type": "variant",
+     "note": "brother-in-arms"
+    },
+    {
+     "to": "norman-osborn",
+     "type": "enemy",
+     "note": "Green Goblin"
+    },
+    {
+     "to": "otto-octavius",
+     "type": "ally",
+     "note": "old mentor"
+    },
+    {
+     "to": "flint-marko",
+     "type": "enemy",
+     "note": "Sandman"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "earth-616",
+     "title": "spider-man-no-way-home",
+     "note": "pulled in by Strange's spell"
+    },
+    {
+     "to": "earth-96283",
+     "title": "spider-man-no-way-home",
+     "note": "sent home"
+    }
+   ]
+  },
+  {
+   "id": "peter-parker-webb",
+   "name": "The Amazing Spider-Man",
+   "real_name": "Peter Parker",
+   "actor": "Andrew Garfield",
+   "home_universe": "earth-120703",
+   "species": "Human (mutated)",
+   "teams": [],
+   "category": "hero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Returned home after No Way Home.",
+   "first_title": "the-amazing-spider-man",
+   "titles": [
+    "the-amazing-spider-man",
+    "the-amazing-spider-man-2",
+    "spider-man-no-way-home"
+   ],
+   "powers": [
+    "Mechanical web-shooters",
+    "Spider-sense",
+    "Agility"
+   ],
+   "bio": "A grieving Peter hardened by Gwen Stacy's death. On Earth-616 he caught a falling MJ, healing an old wound, before going home.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "peter-parker",
+     "type": "variant",
+     "note": "616 Peter"
+    },
+    {
+     "to": "peter-parker-raimi",
+     "type": "variant",
+     "note": "brother-in-arms"
+    },
+    {
+     "to": "max-dillon",
+     "type": "enemy",
+     "note": "Electro"
+    },
+    {
+     "to": "curt-connors",
+     "type": "enemy",
+     "note": "Lizard"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "earth-616",
+     "title": "spider-man-no-way-home",
+     "note": "pulled in by Strange's spell"
+    },
+    {
+     "to": "earth-120703",
+     "title": "spider-man-no-way-home",
+     "note": "sent home"
+    }
+   ]
+  },
+  {
+   "id": "norman-osborn",
+   "name": "Green Goblin",
+   "real_name": "Norman Osborn",
+   "actor": "Willem Dafoe",
+   "home_universe": "earth-96283",
+   "species": "Human (serum-enhanced)",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Cured and sent home; he had been plucked from just before his death in Spider-Man (2002).",
+   "first_title": "spider-man-2002",
+   "titles": [
+    "spider-man-2002",
+    "spider-man-2",
+    "spider-man-no-way-home"
+   ],
+   "powers": [
+    "Super strength",
+    "Glider and pumpkin bombs",
+    "Split Goblin persona"
+   ],
+   "bio": "Oscorp's founder, whose Goblin persona tormented Raimi's Peter. On Earth-616 the Goblin killed Aunt May and nearly broke Holland's Peter before being cured.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "peter-parker-raimi",
+     "type": "enemy",
+     "note": "nemesis"
+    },
+    {
+     "to": "peter-parker",
+     "type": "enemy",
+     "note": "killed his aunt"
+    },
+    {
+     "to": "may-parker",
+     "type": "killed",
+     "note": "killed her"
+    },
+    {
+     "to": "otto-octavius",
+     "type": "ally",
+     "note": "fellow villain"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "earth-616",
+     "title": "spider-man-no-way-home",
+     "note": "pulled in"
+    },
+    {
+     "to": "earth-96283",
+     "title": "spider-man-no-way-home",
+     "note": "sent home cured"
+    }
+   ]
+  },
+  {
+   "id": "otto-octavius",
+   "name": "Doctor Octopus",
+   "real_name": "Otto Octavius",
+   "actor": "Alfred Molina",
+   "home_universe": "earth-96283",
+   "species": "Human (cyborg)",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "Cured and sent home, arms under control.",
+   "first_title": "spider-man-2",
+   "titles": [
+    "spider-man-2",
+    "spider-man-no-way-home"
+   ],
+   "powers": [
+    "Four AI mechanical arms",
+    "Genius"
+   ],
+   "bio": "A fusion scientist dominated by his own mechanical arms. On Earth-616 his inhibitor chip was rebuilt and he helped the Spider-Men.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "peter-parker-raimi",
+     "type": "enemy",
+     "note": "foe then friend"
+    },
+    {
+     "to": "norman-osborn",
+     "type": "enemy",
+     "note": "turned on him"
+    },
+    {
+     "to": "peter-parker",
+     "type": "ally",
+     "note": "cured him"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "earth-616",
+     "title": "spider-man-no-way-home",
+     "note": "pulled in"
+    },
+    {
+     "to": "earth-96283",
+     "title": "spider-man-no-way-home",
+     "note": "sent home cured"
+    }
+   ]
+  },
+  {
+   "id": "flint-marko",
+   "name": "Sandman",
+   "real_name": "Flint Marko",
+   "actor": "Thomas Haden Church",
+   "home_universe": "earth-96283",
+   "species": "Human (mutated)",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "Cured and sent home to his daughter.",
+   "first_title": "spider-man-3",
+   "titles": [
+    "spider-man-3",
+    "spider-man-no-way-home"
+   ],
+   "powers": [
+    "Sand body"
+   ],
+   "bio": "A desperate father turned to living sand who mostly wanted to get home, and did, cured.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "peter-parker-raimi",
+     "type": "enemy",
+     "note": "foe"
+    },
+    {
+     "to": "max-dillon",
+     "type": "ally",
+     "note": "fellow villain"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "earth-616",
+     "title": "spider-man-no-way-home",
+     "note": "pulled in"
+    },
+    {
+     "to": "earth-96283",
+     "title": "spider-man-no-way-home",
+     "note": "sent home cured"
+    }
+   ]
+  },
+  {
+   "id": "max-dillon",
+   "name": "Electro",
+   "real_name": "Max Dillon",
+   "actor": "Jamie Foxx",
+   "home_universe": "earth-120703",
+   "species": "Human (mutated)",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "Cured and sent home to Earth-120703.",
+   "first_title": "the-amazing-spider-man-2",
+   "titles": [
+    "the-amazing-spider-man-2",
+    "spider-man-no-way-home"
+   ],
+   "powers": [
+    "Electricity manipulation"
+   ],
+   "bio": "An overlooked Oscorp engineer turned living electricity. On Earth-616 he supercharged himself with an Arc Reactor before being cured.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "peter-parker-webb",
+     "type": "enemy",
+     "note": "nemesis"
+    },
+    {
+     "to": "peter-parker",
+     "type": "enemy",
+     "note": "foe"
+    },
+    {
+     "to": "norman-osborn",
+     "type": "ally",
+     "note": "fellow villain"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "earth-616",
+     "title": "spider-man-no-way-home",
+     "note": "pulled in"
+    },
+    {
+     "to": "earth-120703",
+     "title": "spider-man-no-way-home",
+     "note": "sent home cured"
+    }
+   ]
+  },
+  {
+   "id": "curt-connors",
+   "name": "Lizard",
+   "real_name": "Curt Connors",
+   "actor": "Rhys Ifans",
+   "home_universe": "earth-120703",
+   "species": "Human (mutated)",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "Cured and sent home.",
+   "first_title": "the-amazing-spider-man",
+   "titles": [
+    "the-amazing-spider-man",
+    "spider-man-no-way-home"
+   ],
+   "powers": [
+    "Reptilian strength",
+    "Regeneration"
+   ],
+   "bio": "A one-armed scientist whose regrowth serum made him a giant lizard; cured on Earth-616.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "peter-parker-webb",
+     "type": "enemy",
+     "note": "foe"
+    },
+    {
+     "to": "peter-parker",
+     "type": "enemy",
+     "note": "foe"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "earth-616",
+     "title": "spider-man-no-way-home",
+     "note": "pulled in"
+    },
+    {
+     "to": "earth-120703",
+     "title": "spider-man-no-way-home",
+     "note": "sent home cured"
+    }
+   ]
+  },
+  {
+   "id": "eddie-brock",
+   "name": "Venom",
+   "real_name": "Eddie Brock",
+   "actor": "Tom Hardy",
+   "home_universe": "ssu",
+   "species": "Human (symbiote host)",
+   "teams": [],
+   "category": "antihero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Alive in his own universe; his symbiote partner died stopping Knull's hunters in The Last Dance.",
+   "first_title": "venom",
+   "titles": [
+    "venom",
+    "venom-let-there-be-carnage",
+    "spider-man-no-way-home",
+    "venom-the-last-dance"
+   ],
+   "powers": [
+    "Symbiote strength and shapeshifting (now lost)",
+    "Investigative reporting"
+   ],
+   "bio": "A disgraced reporter bonded to the alien symbiote Venom. Strange's spell dropped them in a bar on Earth-616, then sent them home, leaving a symbiote fragment behind. In The Last Dance, Venom sacrificed itself to stop Knull's Xenophages.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "knull",
+     "type": "enemy",
+     "note": "hunted them"
+    },
+    {
+     "to": "peter-parker",
+     "type": "enemy",
+     "note": "Venom's curiosity"
+    },
+    {
+     "to": "michael-morbius",
+     "type": "ally",
+     "note": "same universe"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "earth-616",
+     "title": "venom-let-there-be-carnage",
+     "note": "pulled through in the mid-credits scene"
+    },
+    {
+     "to": "ssu",
+     "title": "spider-man-no-way-home",
+     "note": "sent home; fragment left behind"
+    }
+   ]
+  },
+  {
+   "id": "knull",
+   "name": "Knull",
+   "real_name": "Knull",
+   "actor": "Andy Serkis",
+   "home_universe": "ssu",
+   "species": "Primordial deity",
+   "teams": [],
+   "category": "cosmic",
+   "status_pre_doomsday": "alive",
+   "status_note": "Still imprisoned, seeking the Codex.",
+   "first_title": "venom-the-last-dance",
+   "titles": [
+    "venom-the-last-dance"
+   ],
+   "powers": [
+    "Creator of the symbiotes",
+    "Darkness"
+   ],
+   "bio": "The jailed creator of the symbiotes, who sent Xenophages to find the Codex that would free him.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "eddie-brock",
+     "type": "enemy",
+     "note": "hunted him"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "michael-morbius",
+   "name": "Morbius",
+   "real_name": "Michael Morbius",
+   "actor": "Jared Leto",
+   "home_universe": "ssu",
+   "species": "Human (pseudo-vampire)",
+   "teams": [],
+   "category": "antihero",
+   "status_pre_doomsday": "alive",
+   "status_note": "In his own universe, where Earth-616's Adrian Toomes turned up after Strange's spell.",
+   "first_title": "morbius",
+   "titles": [
+    "morbius"
+   ],
+   "powers": [
+    "Vampiric strength and flight",
+    "Echolocation"
+   ],
+   "bio": "A dying scientist who cured himself into a living vampire. Adrian Toomes, flung into his world, tried to recruit him.",
+   "importance": 1,
+   "links": [
+    {
+     "to": "adrian-toomes",
+     "type": "ally",
+     "note": "recruited"
+    },
+    {
+     "to": "eddie-brock",
+     "type": "ally",
+     "note": "same universe"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "sergei-kravinoff",
+   "name": "Kraven the Hunter",
+   "real_name": "Sergei Kravinoff",
+   "actor": "Aaron Taylor-Johnson",
+   "home_universe": "ssu",
+   "species": "Human (enhanced)",
+   "teams": [],
+   "category": "antihero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Alive at the end of his solo film.",
+   "first_title": "kraven-the-hunter",
+   "titles": [
+    "kraven-the-hunter"
+   ],
+   "powers": [
+    "Animal-like senses and strength"
+   ],
+   "bio": "A hunter given predator powers by a potion who targets criminals, including his own father. No multiverse ties on screen.",
+   "importance": 1,
+   "links": [
+    {
+     "to": "eddie-brock",
+     "type": "ally",
+     "note": "same universe"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "cassandra-webb",
+   "name": "Madame Web",
+   "real_name": "Cassandra Webb",
+   "actor": "Dakota Johnson",
+   "home_universe": "ssu",
+   "species": "Human (clairvoyant)",
+   "teams": [],
+   "category": "hero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Blinded and paralyzed but alive in the Sony universe.",
+   "first_title": "madame-web",
+   "titles": [
+    "madame-web"
+   ],
+   "powers": [
+    "Clairvoyance"
+   ],
+   "bio": "A paramedic with visions of the future who protected three future Spider-Women. No on-screen MCU link before Doomsday.",
+   "importance": 1,
+   "links": [
+    {
+     "to": "eddie-brock",
+     "type": "ally",
+     "note": "same universe"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "peggy-carter-what-if",
+   "name": "Captain Carter",
+   "real_name": "Margaret \"Peggy\" Carter",
+   "actor": "Hayley Atwell (voice)",
+   "home_universe": "what-if",
+   "species": "Human (super-soldier)",
+   "teams": [
+    "guardians-of-the-multiverse"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "dead",
+   "status_note": "Sacrificed herself in What If...? season 3's finale to defeat the rogue Watchers; her friends held a funeral.",
+   "first_title": "what-if-s1",
+   "titles": [
+    "what-if-s1",
+    "what-if-s2",
+    "what-if-s3"
+   ],
+   "powers": [
+    "Super-soldier serum",
+    "Vibranium shield"
+   ],
+   "bio": "The Peggy who took Erskine's serum and became WWII's hero, then leapt into the present. She fought Infinity Ultron with the Watcher's Guardians of the Multiverse, freed a brainwashed Steve, and finally led Kahhori, Storm and Byrdie against the other Watchers, giving her life to save Uatu.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "uatu",
+     "type": "ally",
+     "note": "close friend"
+    },
+    {
+     "to": "strange-supreme",
+     "type": "ally",
+     "note": "teammate"
+    },
+    {
+     "to": "infinity-ultron",
+     "type": "enemy",
+     "note": "foe, later ally"
+    },
+    {
+     "to": "kahhori",
+     "type": "team",
+     "note": "S3 team"
+    },
+    {
+     "to": "peggy-carter-838",
+     "type": "variant",
+     "note": "live-action variant"
+    },
+    {
+     "to": "steve-rogers",
+     "type": "romance",
+     "note": "variant love"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "other",
+     "title": "what-if-s1",
+     "note": "recruited across universes by the Watcher"
+    },
+    {
+     "to": "other",
+     "title": "what-if-s3",
+     "note": "multiverse missions and the Watchers' trial"
+    }
+   ]
+  },
+  {
+   "id": "strange-supreme",
+   "name": "Strange Supreme",
+   "real_name": "Stephen Strange",
+   "actor": "Benedict Cumberbatch (voice)",
+   "home_universe": "what-if",
+   "species": "Human",
+   "teams": [
+    "guardians-of-the-multiverse"
+   ],
+   "category": "cosmic",
+   "status_pre_doomsday": "alive",
+   "status_note": "Has become the living consciousness of the universe he rebuilt.",
+   "first_title": "what-if-s1",
+   "titles": [
+    "what-if-s1",
+    "what-if-s2",
+    "what-if-s3"
+   ],
+   "powers": [
+    "Vast absorbed magic",
+    "Reality manipulation"
+   ],
+   "bio": "A Strange who destroyed his universe trying to save Christine. He guarded Killmonger and Zola in a pocket dimension, then rebuilt his universe and now exists as its essence, where even Watchers lose their power.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "uatu",
+     "type": "ally",
+     "note": "complicated ally"
+    },
+    {
+     "to": "peggy-carter-what-if",
+     "type": "ally",
+     "note": "teammate"
+    },
+    {
+     "to": "killmonger-what-if",
+     "type": "enemy",
+     "note": "guards him"
+    },
+    {
+     "to": "stephen-strange",
+     "type": "variant",
+     "note": "616 Strange"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "infinity-ultron",
+   "name": "Infinity Ultron",
+   "real_name": "Ultron",
+   "actor": "Ross Marquand (voice)",
+   "home_universe": "what-if",
+   "species": "AI",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "S1's Ultron was destroyed; a variant who aided Captain Carter was killed by the Watchers in S3.",
+   "first_title": "what-if-s1",
+   "titles": [
+    "what-if-s1",
+    "what-if-s3"
+   ],
+   "powers": [
+    "All six Infinity Stones",
+    "Multiversal travel"
+   ],
+   "bio": "An Ultron who won Age of Ultron by uploading into Vision's body, took the Stones and invaded other universes, even attacking the Watcher. In S3, another Ultron sided with Carter and died buying her time.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "peggy-carter-what-if",
+     "type": "enemy",
+     "note": "foe, later ally"
+    },
+    {
+     "to": "uatu",
+     "type": "enemy",
+     "note": "attacked him"
+    },
+    {
+     "to": "strange-supreme",
+     "type": "enemy",
+     "note": "trapped the Stones"
+    },
+    {
+     "to": "ultron",
+     "type": "variant",
+     "note": "616 Ultron"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "other",
+     "title": "what-if-s1",
+     "note": "invaded multiple universes and the Observational Plane"
+    }
+   ]
+  },
+  {
+   "id": "kahhori",
+   "name": "Kahhori",
+   "real_name": "Kahhori",
+   "actor": "Devery Jacobs (voice)",
+   "home_universe": "what-if",
+   "species": "Human (Tesseract-powered)",
+   "teams": [
+    "guardians-of-the-multiverse"
+   ],
+   "category": "hero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Watching over the multiverse with Uatu after S3.",
+   "first_title": "what-if-s2",
+   "titles": [
+    "what-if-s2",
+    "what-if-s3"
+   ],
+   "powers": [
+    "Tesseract-granted energy",
+    "Portal travel"
+   ],
+   "bio": "A Mohawk woman empowered by a fallen Tesseract, in an America never colonized as ours was, who drove out conquistadors. She joined Captain Carter's team in S3 and gained Watcher power.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "peggy-carter-what-if",
+     "type": "team",
+     "note": "S3 team"
+    },
+    {
+     "to": "uatu",
+     "type": "ally",
+     "note": "new Watcher circle"
+    },
+    {
+     "to": "ororo-munroe-what-if",
+     "type": "team",
+     "note": "teammate"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "ororo-munroe-what-if",
+   "name": "Storm (Mjolnir)",
+   "real_name": "Ororo Munroe",
+   "actor": "Alison Sealy-Smith (voice)",
+   "home_universe": "what-if",
+   "species": "Mutant",
+   "teams": [
+    "guardians-of-the-multiverse"
+   ],
+   "category": "variant",
+   "status_pre_doomsday": "alive",
+   "status_note": "Watching over the multiverse with Uatu after S3.",
+   "first_title": "what-if-s3",
+   "titles": [
+    "what-if-s3"
+   ],
+   "powers": [
+    "Weather control",
+    "Wields Mjolnir"
+   ],
+   "bio": "A Storm worthy of Mjolnir who joined Captain Carter's multiverse team in S3.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "peggy-carter-what-if",
+     "type": "team",
+     "note": "teammate"
+    },
+    {
+     "to": "ororo-munroe",
+     "type": "variant",
+     "note": "Fox Storm"
+    },
+    {
+     "to": "kahhori",
+     "type": "team",
+     "note": "teammate"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "byrdie",
+   "name": "Byrdie",
+   "real_name": "Byrdie",
+   "actor": "Natasha Lyonne (voice)",
+   "home_universe": "what-if",
+   "species": "Duck-human hybrid",
+   "teams": [
+    "guardians-of-the-multiverse"
+   ],
+   "category": "variant",
+   "status_pre_doomsday": "alive",
+   "status_note": "Watching over the multiverse after S3.",
+   "first_title": "what-if-s3",
+   "titles": [
+    "what-if-s3"
+   ],
+   "powers": [
+    "Convergence-born power",
+    "Pilot"
+   ],
+   "bio": "Daughter of Howard the Duck and Darcy Lewis, hatched from a hotly contested egg, who grew up to join Carter's team.",
+   "importance": 1,
+   "links": [
+    {
+     "to": "peggy-carter-what-if",
+     "type": "team",
+     "note": "teammate"
+    },
+    {
+     "to": "kahhori",
+     "type": "team",
+     "note": "teammate"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "tchalla-star-lord",
+   "name": "Star-Lord T'Challa",
+   "real_name": "T'Challa",
+   "actor": "Chadwick Boseman (voice, S1)",
+   "home_universe": "what-if",
+   "species": "Human",
+   "teams": [
+    "guardians-of-the-multiverse"
+   ],
+   "category": "variant",
+   "status_pre_doomsday": "alive",
+   "status_note": "Back in his universe as Star-Lord.",
+   "first_title": "what-if-s1",
+   "titles": [
+    "what-if-s1",
+    "what-if-s2"
+   ],
+   "powers": [
+    "Combat",
+    "Charm"
+   ],
+   "bio": "A T'Challa taken by Yondu instead of Peter Quill, who reformed the Ravagers and even Thanos.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "tchalla",
+     "type": "variant",
+     "note": "616 T'Challa"
+    },
+    {
+     "to": "peggy-carter-what-if",
+     "type": "team",
+     "note": "Guardians of the Multiverse"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "other",
+     "title": "what-if-s1",
+     "note": "recruited by the Watcher"
+    }
+   ]
+  },
+  {
+   "id": "killmonger-what-if",
+   "name": "Killmonger (What If)",
+   "real_name": "Erik Stevens",
+   "actor": "Michael B. Jordan (voice)",
+   "home_universe": "what-if",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "displaced",
+   "status_note": "Trapped in a pocket dimension with Arnim Zola, guarded by Strange Supreme.",
+   "first_title": "what-if-s1",
+   "titles": [
+    "what-if-s1"
+   ],
+   "powers": [
+    "Strategy",
+    "Black Panther suit"
+   ],
+   "bio": "A Killmonger who saved Tony Stark to scheme his way to Wakanda's throne, then betrayed the Guardians of the Multiverse for the Stones.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "strange-supreme",
+     "type": "enemy",
+     "note": "jailer"
+    },
+    {
+     "to": "peggy-carter-what-if",
+     "type": "enemy",
+     "note": "betrayed her"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "other",
+     "title": "what-if-s1",
+     "note": "locked in a pocket dimension"
+    }
+   ]
+  },
+  {
+   "id": "wanda-maximoff-zombies",
+   "name": "Queen of the Dead",
+   "real_name": "Wanda Maximoff",
+   "actor": "Elizabeth Olsen",
+   "home_universe": "what-if",
+   "species": "Human (zombified)",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "Absorbed the destroyed Infinity Stones' energy and trapped Kamala in an illusion of a healed world.",
+   "first_title": "what-if-s1",
+   "titles": [
+    "what-if-s1",
+    "marvel-zombies"
+   ],
+   "powers": [
+    "Chaos magic",
+    "Infinity Stones' energy",
+    "Zombie horde control"
+   ],
+   "bio": "The zombie Wanda of What If's zombie universe, crowned Queen of the Dead. In Marvel Zombies she took the Stones' power from Infinity Hulk and persuaded Kamala to help her remake the world.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "kamala-khan-zombies",
+     "type": "enemy",
+     "note": "trapped her"
+    },
+    {
+     "to": "blade-knight",
+     "type": "enemy",
+     "note": "foe"
+    },
+    {
+     "to": "wanda-maximoff",
+     "type": "variant",
+     "note": "616 Wanda"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "kamala-khan-zombies",
+   "name": "Ms. Marvel (zombie universe)",
+   "real_name": "Kamala Khan",
+   "actor": "Iman Vellani (voice)",
+   "home_universe": "what-if",
+   "species": "Human (mutant)",
+   "teams": [],
+   "category": "variant",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Trapped in Wanda's false reality; Riri was hacking in to reach her.",
+   "first_title": "marvel-zombies",
+   "titles": [
+    "marvel-zombies"
+   ],
+   "powers": [
+    "Hard-light constructs",
+    "Cosmic bangle"
+   ],
+   "bio": "A survivor five years into the zombie apocalypse who led a cross-country run to signal the Nova Corps. Wanda coveted her power.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "wanda-maximoff-zombies",
+     "type": "enemy",
+     "note": "coveted her power"
+    },
+    {
+     "to": "blade-knight",
+     "type": "ally",
+     "note": "rescuer"
+    },
+    {
+     "to": "kamala-khan",
+     "type": "variant",
+     "note": "616 Kamala"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "blade-knight",
+   "name": "Blade Knight",
+   "real_name": "Blade",
+   "actor": "Todd Williams (voice)",
+   "home_universe": "what-if",
+   "species": "Dhampir",
+   "teams": [],
+   "category": "variant",
+   "status_pre_doomsday": "dead",
+   "status_note": "Killed by zombie Thor in the Marvel Zombies finale.",
+   "first_title": "marvel-zombies",
+   "titles": [
+    "marvel-zombies"
+   ],
+   "powers": [
+    "Vampire hunting",
+    "Khonshu's avatar powers"
+   ],
+   "bio": "A Blade variant who became Khonshu's avatar in the zombie universe and guided Kamala's survivors.",
+   "importance": 1,
+   "links": [
+    {
+     "to": "kamala-khan-zombies",
+     "type": "ally",
+     "note": "rescued her"
+    },
+    {
+     "to": "wanda-maximoff-zombies",
+     "type": "enemy",
+     "note": "foe"
+    },
+    {
+     "to": "eric-brooks",
+     "type": "variant",
+     "note": "legacy Blade"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "hank-mccoy-binary",
+   "name": "Beast (The Marvels)",
+   "real_name": "Henry \"Hank\" McCoy",
+   "actor": "Kelsey Grammer",
+   "home_universe": "monica-world",
+   "species": "Mutant",
+   "teams": [
+    "x-men"
+   ],
+   "category": "variant",
+   "status_pre_doomsday": "alive",
+   "status_note": "In the X-Men's universe, tending to the stranded Monica Rambeau.",
+   "first_title": "the-marvels",
+   "titles": [
+    "the-marvels"
+   ],
+   "powers": [
+    "Genius",
+    "Blue furred form"
+   ],
+   "bio": "A Kelsey Grammer Beast from an X-Men world who meets Monica Rambeau when she wakes in his universe in The Marvels' mid-credits scene. Before Doomsday it was not confirmed whether he is the Fox-era Beast.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "maria-rambeau-binary",
+     "type": "ally",
+     "note": "colleague"
+    },
+    {
+     "to": "monica-rambeau",
+     "type": "ally",
+     "note": "rescued her"
+    },
+    {
+     "to": "hank-mccoy",
+     "type": "variant",
+     "note": "Fox Beast"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "maria-rambeau-binary",
+   "name": "Binary",
+   "real_name": "Maria Rambeau",
+   "actor": "Lashana Lynch",
+   "home_universe": "monica-world",
+   "species": "Human (cosmic powered)",
+   "teams": [
+    "x-men"
+   ],
+   "category": "variant",
+   "status_pre_doomsday": "alive",
+   "status_note": "Alive with Beast in the X-Men's universe; does not know Monica.",
+   "first_title": "the-marvels",
+   "titles": [
+    "the-marvels"
+   ],
+   "powers": [
+    "Photon powers"
+   ],
+   "bio": "A Maria Rambeau variant in a Binary suit who appears beside Beast after Monica is stranded in their universe, with no idea Monica is her daughter elsewhere.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "monica-rambeau",
+     "type": "family",
+     "note": "daughter in another universe"
+    },
+    {
+     "to": "hank-mccoy-binary",
+     "type": "ally",
+     "note": "colleague"
+    },
+    {
+     "to": "maria-rambeau-838",
+     "type": "variant",
+     "note": "Illuminati Maria"
+    }
+   ],
+   "universe_crossings": []
+  }
+ ],
+ "sources": [
+  {
+   "title": "The Fantastic Four: First Steps - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps"
+  },
+  {
+   "title": "Deadpool & Wolverine - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
+  },
+  {
+   "title": "Loki season 2 - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Loki_season_2"
+  },
+  {
+   "title": "What If...? season 3 - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/What_If...%3F_season_3"
+  },
+  {
+   "title": "Marvel Zombies (TV series) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Marvel_Zombies_(TV_series)"
+  },
+  {
+   "title": "Spider-Man: Brand New Day - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day"
+  },
+  {
+   "title": "Yahoo Entertainment: What If...? Season 3 ending explained",
+   "url": "https://www.yahoo.com/entertainment/season-3-ending-explained-dies-054453329.html"
+  }
+ ]
+}

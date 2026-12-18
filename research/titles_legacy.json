@@ -1,0 +1,1411 @@
+{
+  "items": [
+    {
+      "id": "x-men",
+      "title": "X-Men",
+      "kind": "film",
+      "franchise": "fox",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2000-07-14",
+      "in_universe_year": 2000,
+      "in_universe_note": "Near future; release year used as a guide.",
+      "universes": [
+        "earth-10005"
+      ],
+      "director": "Bryan Singer",
+      "runtime_min": 104,
+      "box_office_usd": 296300000,
+      "budget_usd": 75000000,
+      "rt_critics": 82,
+      "rt_audience": 83,
+      "logline": "Wolverine and Rogue confront Magneto’s lethal plan to force mutant acceptance.",
+      "summary": "After teenage Rogue’s power harms her boyfriend, she meets Wolverine and is drawn into a clash between Xavier’s peaceful X-Men and Magneto’s militant Brotherhood. Magneto plans to use Rogue to mutate world leaders, but the X-Men destroy his machine, Rogue survives, and Magneto is imprisoned.",
+      "key_events": [
+        "Rogue’s powers put her in Magneto’s sights",
+        "X-Men destroy the Liberty Island mutation machine",
+        "Magneto is imprisoned but vows to escape",
+        "Logan leaves to investigate Alkali Lake"
+      ],
+      "post_credits": null,
+      "leads_to": [
+        "x2"
+      ],
+      "doomsday_relevance": 3,
+      "doomsday_why": "Start here for Xavier and Magneto’s rivalry and Cyclops in the field.",
+      "multiverse_role": "Patrick Stewart plays a different Xavier on Earth-838. Several original X-Men actors return in Doomsday."
+    },
+    {
+      "id": "x2",
+      "title": "X2",
+      "kind": "film",
+      "franchise": "fox",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2003-05-02",
+      "in_universe_year": 2003,
+      "in_universe_note": "Original continuity, shortly after X-Men; approximate.",
+      "universes": [
+        "earth-10005"
+      ],
+      "director": "Bryan Singer",
+      "runtime_min": 133,
+      "box_office_usd": 407700000,
+      "budget_usd": 110000000,
+      "rt_critics": 85,
+      "rt_audience": 85,
+      "logline": "When Stryker targets Xavier’s school, the X-Men join Magneto to stop a mutant genocide.",
+      "summary": "After Colonel Stryker raids Xavier’s school and captures Xavier, his plan to use a brainwashed Professor and Cerebro to kill mutants forces the X-Men into an uneasy alliance with Magneto. They stop the assault, but Jean sacrifices herself to save the X-Jet as the dam floods Alkali Lake; a Phoenix-like shape rises from the water.",
+      "key_events": [
+        "Stryker’s raid scatters Xavier’s students",
+        "X-Men and Magneto halt mutant genocide",
+        "Jean’s sacrifice leaves her fate uncertain",
+        "Pyro leaves the team for Magneto"
+      ],
+      "post_credits": null,
+      "leads_to": [
+        "x-men-the-last-stand"
+      ],
+      "doomsday_relevance": 2,
+      "doomsday_why": "Introduces Nightcrawler and shows why Magneto can be an ally.",
+      "multiverse_role": "Alan Cumming returns as Nightcrawler in Doomsday. Aaron Stanford’s Pyro turns up in the Void in Deadpool & Wolverine."
+    },
+    {
+      "id": "x-men-the-last-stand",
+      "title": "X-Men: The Last Stand",
+      "kind": "film",
+      "franchise": "fox",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2006-05-26",
+      "in_universe_year": 2006,
+      "in_universe_note": "Original continuity; exact year uncertain.",
+      "universes": [
+        "earth-10005"
+      ],
+      "director": "Brett Ratner",
+      "runtime_min": 104,
+      "box_office_usd": 460000000,
+      "budget_usd": 210000000,
+      "rt_critics": 56,
+      "rt_audience": 61,
+      "logline": "A cure divides mutants as Jean Grey’s Phoenix returns, forcing Wolverine to confront the woman he loves.",
+      "summary": "A mutant cure sparks conflict as Magneto’s Brotherhood attacks Alcatraz and Jean’s Phoenix destroys everything around her. Logan kills Jean to stop her; afterward, mutant rights advance, Storm leads Xavier’s school, and Magneto’s powers show a faint return.",
+      "key_events": [
+        "Mystique loses her powers and is abandoned",
+        "Jean kills Cyclops and disintegrates Xavier",
+        "Logan kills Jean to stop the Phoenix"
+      ],
+      "post_credits": "Moira MacTaggert discovers the comatose patient speaks with Xavier’s voice.",
+      "leads_to": [
+        "the-wolverine",
+        "the-marvels"
+      ],
+      "doomsday_relevance": 2,
+      "doomsday_why": "Meet Beast before his return at the end of The Marvels.",
+      "multiverse_role": "Days of Future Past revises Jean and Scott’s fates. Kelsey Grammer later plays Beast opposite Monica Rambeau in a parallel world."
+    },
+    {
+      "id": "x-men-origins-wolverine",
+      "title": "X-Men Origins: Wolverine",
+      "kind": "film",
+      "franchise": "fox",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2009-05-01",
+      "in_universe_year": 1979,
+      "in_universe_note": "Starts in 1845 and spans multiple wars.",
+      "universes": [
+        "earth-10005"
+      ],
+      "director": "Gavin Hood",
+      "runtime_min": 107,
+      "box_office_usd": 373000000,
+      "budget_usd": 150000000,
+      "rt_critics": 37,
+      "rt_audience": 58,
+      "logline": "After his brother betrays him, Wolverine survives a metal-bonding experiment and fights to save captured mutants.",
+      "summary": "James Howlett leaves his half-brother Victor and their military unit behind. Believing Victor killed his partner Kayla, Logan accepts an adamantium skeleton from Stryker. He frees the mutant prisoners, but Stryker’s bullets erase his memories.",
+      "key_events": [
+        "Logan’s escape turns Stryker into his enemy",
+        "Weapon X bonds adamantium to Logan’s skeleton",
+        "Kayla dies; Logan’s memories are erased",
+        "Stryker turns Wade into Weapon XI"
+      ],
+      "post_credits": "The credits show Stryker detained, Logan drinking in Japan, and Weapon XI’s hand reaching for his head in the home-media version.",
+      "leads_to": [
+        "x-men"
+      ],
+      "doomsday_relevance": 1,
+      "doomsday_why": "A useful contrast with Wade’s later origin.",
+      "multiverse_role": "Deadpool 2 sends Wade back to eliminate this version of Weapon XI. The Gambit in the Void is played by Channing Tatum, not Taylor Kitsch."
+    },
+    {
+      "id": "x-men-first-class",
+      "title": "X-Men: First Class",
+      "kind": "film",
+      "franchise": "fox",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2011-06-03",
+      "in_universe_year": 1962,
+      "in_universe_note": "Includes childhood scenes in 1944.",
+      "universes": [
+        "earth-10005"
+      ],
+      "director": "Matthew Vaughn",
+      "runtime_min": 132,
+      "box_office_usd": 353000000,
+      "budget_usd": 140000000,
+      "rt_critics": 86,
+      "rt_audience": 87,
+      "logline": "During the Cuban Missile Crisis, Xavier and Magneto rally young mutants against Shaw, then fracture over humanity.",
+      "summary": "In 1962, Charles Xavier and Erik Lehnsherr gather young mutants to stop Sebastian Shaw from provoking nuclear war. Erik kills Shaw, but a deflected bullet cripples Xavier; the friends split, Xavier opens a school, and Erik becomes Magneto.",
+      "key_events": [
+        "Shaw's nuclear plot draws mutants into conflict",
+        "Erik's revenge kills Shaw, hardening his path",
+        "A deflected bullet leaves Xavier paralyzed",
+        "Xavier opens a school; Erik frees Frost"
+      ],
+      "post_credits": null,
+      "leads_to": [
+        "x-men-days-of-future-past"
+      ],
+      "doomsday_relevance": 2,
+      "doomsday_why": "Explains the personal cost of Xavier and Magneto’s split.",
+      "multiverse_role": "The Cuban Missile Crisis predates the 1973 fork, so this is shared history for both versions of the Fox timeline."
+    },
+    {
+      "id": "the-wolverine",
+      "title": "The Wolverine",
+      "kind": "film",
+      "franchise": "fox",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2013-07-26",
+      "in_universe_year": 2013,
+      "in_universe_note": "Approximate; opens in Nagasaki in 1945.",
+      "universes": [
+        "earth-10005"
+      ],
+      "director": "James Mangold",
+      "runtime_min": 126,
+      "box_office_usd": 414800000,
+      "budget_usd": 100000000,
+      "rt_critics": 71,
+      "rt_audience": 69,
+      "logline": "In Japan, a guilt-ridden Wolverine loses his healing powers and fights to save an heiress.",
+      "summary": "Drawn to Japan by a dying old acquaintance, Logan is poisoned and loses his healing ability while protecting Mariko from a corporate power struggle. He defeats the Silver Samurai, discovers Yashida faked his death, and leaves Japan after Mariko takes control of the company.",
+      "key_events": [
+        "Yashida's failed scheme costs him his life",
+        "Mariko inherits leadership of Yashida Industries",
+        "Logan finally releases his grief over Jean",
+        "Xavier and Magneto warn of a mutant-ending weapon"
+      ],
+      "post_credits": "Two years later, Magneto warns Logan of a weapon that could end the mutant race, and Xavier appears alive.",
+      "leads_to": [
+        "x-men-days-of-future-past"
+      ],
+      "doomsday_relevance": 1,
+      "doomsday_why": "The airport reunion prepares Logan for the Sentinel crisis.",
+      "multiverse_role": "The ending brings Xavier and Magneto back together ahead of the attempt to rewrite 1973."
+    },
+    {
+      "id": "x-men-days-of-future-past",
+      "title": "X-Men: Days of Future Past",
+      "kind": "film",
+      "franchise": "fox",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2014-05-23",
+      "in_universe_year": 1973,
+      "in_universe_note": "Logan’s mind travels from 2023 to 1973 and back.",
+      "universes": [
+        "earth-10005"
+      ],
+      "director": "Bryan Singer",
+      "runtime_min": 131,
+      "box_office_usd": 747900000,
+      "budget_usd": 200000000,
+      "rt_critics": 90,
+      "rt_audience": 91,
+      "logline": "Wolverine races through 1973 to stop Mystique from triggering a mutant-hunting future.",
+      "summary": "In 2023, Sentinels devastate the X-Men, so Wolverine travels back to 1973 to stop Mystique from killing weapons designer Bolivar Trask. Xavier persuades Mystique to spare Trask, the Sentinel program is canceled, and Wolverine wakes in a restored future where the X-Men are alive.",
+      "key_events": [
+        "Sentinels drive the X-Men to their last stand",
+        "Logan traces the Sentinel program to Trask’s murder",
+        "Mystique spares Trask, changing the timeline",
+        "Restored future reunites the surviving X-Men"
+      ],
+      "post_credits": "In ancient Egypt, En Sabah Nur raises stones to build pyramids as his Four Horsemen watch.",
+      "leads_to": [
+        "x-men-apocalypse"
+      ],
+      "doomsday_relevance": 3,
+      "doomsday_why": "The clearest guide to why familiar X-Men can return after dying.",
+      "multiverse_role": "Kitty projects Logan’s consciousness into his younger body. A different choice by Mystique replaces the Sentinel future with one where Scott and Jean live."
+    },
+    {
+      "id": "deadpool",
+      "title": "Deadpool",
+      "kind": "film",
+      "franchise": "fox",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2016-02-12",
+      "in_universe_year": 2016,
+      "in_universe_note": "Approximate; Wade recounts his treatment in flashbacks.",
+      "universes": [
+        "earth-10005"
+      ],
+      "director": "Tim Miller",
+      "runtime_min": 108,
+      "box_office_usd": 782600000,
+      "budget_usd": 58000000,
+      "rt_critics": 85,
+      "rt_audience": 90,
+      "logline": "A mercenary with a new healing factor hunts the man who scarred him.",
+      "summary": "After terminal cancer drives Wade Wilson to Ajax’s experimental treatment, a healing factor saves him but leaves him disfigured. As Deadpool, he rescues Vanessa, kills Ajax after learning no cure exists, and reconciles with her.",
+      "key_events": [
+        "Regeneration saves Wade, but scars remain",
+        "Ajax’s treatment creates Deadpool, not a cure",
+        "Vanessa learns why Wade disappeared and reconciles",
+        "Colossus offers Wade a place with the X-Men"
+      ],
+      "post_credits": "Wade jokes that Cable will appear in the sequel and suggests casting choices.",
+      "leads_to": [
+        "deadpool-2"
+      ],
+      "doomsday_relevance": 2,
+      "doomsday_why": "Introduces the Wade Wilson whose world the TVA targets.",
+      "multiverse_role": "This version of Wade later uses Cable’s device to apply for a job with the Avengers on Earth-616."
+    },
+    {
+      "id": "x-men-apocalypse",
+      "title": "X-Men: Apocalypse",
+      "kind": "film",
+      "franchise": "fox",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2016-05-27",
+      "in_universe_year": 1983,
+      "in_universe_note": "The revised timeline, ten years after the Paris intervention.",
+      "universes": [
+        "earth-10005"
+      ],
+      "director": "Bryan Singer",
+      "runtime_min": 144,
+      "box_office_usd": 544000000,
+      "budget_usd": 178000000,
+      "rt_critics": 47,
+      "rt_audience": 64,
+      "logline": "An ancient mutant rises in 1983 to remake Earth, forcing the X-Men to unite against Four Horsemen.",
+      "summary": "Awakened beneath Cairo, Apocalypse recruits four mutants, while grief draws Magneto to his side. The young X-Men rescue Xavier, two Horsemen turn against Apocalypse, and Jean unleashes her full power to destroy him; Xavier's school begins training a new team.",
+      "key_events": [
+        "Magneto's grief turns him into a Horseman",
+        "Jean's power ends Apocalypse's campaign",
+        "The rebuilt school trains a new X-Men team"
+      ],
+      "post_credits": "Weapon X blood vials are placed in an Essex Corporation briefcase.",
+      "leads_to": [
+        "dark-phoenix"
+      ],
+      "doomsday_relevance": 1,
+      "doomsday_why": "Shows the younger Cyclops and Nightcrawler joining Xavier’s circle.",
+      "multiverse_role": "The altered 1973 history gives the younger X-Men a different path to the team."
+    },
+    {
+      "id": "logan",
+      "title": "Logan",
+      "kind": "film",
+      "franchise": "fox",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2017-03-03",
+      "in_universe_year": 2029,
+      "in_universe_note": "A possible future of the Fox films.",
+      "universes": [
+        "earth-10005"
+      ],
+      "director": "James Mangold",
+      "runtime_min": 137,
+      "box_office_usd": 619200000,
+      "budget_usd": 97000000,
+      "rt_critics": 93,
+      "rt_audience": 91,
+      "logline": "In a dying future, Logan protects his cloned daughter from the killers pursuing her.",
+      "summary": "In 2029, a failing Logan and Charles Xavier flee Transigen with Laura, a young mutant made from Logan’s DNA, while protecting her journey to a refuge. After Xavier and Logan die, Laura and the escaped children head for Canada, and she marks Logan’s grave with an X.",
+      "key_events": [
+        "Transigen’s engineered crops halt mutant births",
+        "Xavier dies during X-24’s attack",
+        "Logan dies protecting escaped mutant children",
+        "Laura marks his grave with an X"
+      ],
+      "post_credits": null,
+      "leads_to": [
+        "deadpool-and-wolverine"
+      ],
+      "doomsday_relevance": 3,
+      "doomsday_why": "Logan’s death sets the stakes for Earth-10005 in Deadpool & Wolverine.",
+      "multiverse_role": "The TVA identifies this Logan as an anchor being. Wade finds a different Wolverine rather than undoing the sacrifice; Laura returns in the Void."
+    },
+    {
+      "id": "deadpool-2",
+      "title": "Deadpool 2",
+      "kind": "film",
+      "franchise": "fox",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2018-05-18",
+      "in_universe_year": 2018,
+      "in_universe_note": "Cable comes from a later era.",
+      "universes": [
+        "earth-10005"
+      ],
+      "director": "David Leitch",
+      "runtime_min": 119,
+      "box_office_usd": 786000000,
+      "budget_usd": 110000000,
+      "rt_critics": 83,
+      "rt_audience": 85,
+      "logline": "Deadpool builds an unlikely team to save a mutant from Cable and his own deadly future.",
+      "summary": "After Vanessa is killed, a shattered Wade joins the X-Men and protects Russell, a young mutant hunted by time-traveling Cable. Wade’s sacrifice changes Russell’s path, and Cable rewinds time to save Wade, then stays behind knowing his family is safe.",
+      "key_events": [
+        "Vanessa’s death sends Wade spiraling",
+        "X-Force’s convoy rescue collapses in tragedy",
+        "Wade’s sacrifice changes Russell’s path",
+        "Cable stays behind, trusting his family’s future"
+      ],
+      "post_credits": "Wade saves Vanessa and Peter, shoots his Weapon XI counterpart and stops Ryan Reynolds from making Green Lantern.",
+      "leads_to": [
+        "deadpool-and-wolverine"
+      ],
+      "doomsday_relevance": 2,
+      "doomsday_why": "Wade acquires the device that takes him to Earth-616.",
+      "multiverse_role": "Cable changes Russell’s future. Wade then treats time travel as a personal editing tool, setting up his encounter with the TVA."
+    },
+    {
+      "id": "dark-phoenix",
+      "title": "Dark Phoenix",
+      "kind": "film",
+      "franchise": "fox",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2019-06-07",
+      "in_universe_year": 1992,
+      "in_universe_note": "Childhood prologue in 1975.",
+      "universes": [
+        "earth-10005"
+      ],
+      "director": "Simon Kinberg",
+      "runtime_min": 114,
+      "box_office_usd": 252400000,
+      "budget_usd": 200000000,
+      "rt_critics": 22,
+      "rt_audience": 64,
+      "logline": "After a cosmic force ignites Jean Grey, the X-Men must stop her power and an alien invasion.",
+      "summary": "A cosmic force amplifies Jean Grey’s powers and tears open the trauma Xavier buried, leaving the X-Men divided as alien leader Vuk seeks to steal it. Jean saves her friends, destroys the D’Bari, kills Vuk in space, and becomes a phoenix of energy; Xavier retires as the school takes Jean’s name.",
+      "key_events": [
+        "Raven’s death fractures the X-Men",
+        "Jean destroys Vuk and the D’Bari",
+        "McCoy becomes dean of renamed school",
+        "Xavier and Magneto reconcile over chess"
+      ],
+      "post_credits": null,
+      "leads_to": [],
+      "doomsday_relevance": 1,
+      "doomsday_why": "Contrasts two versions of the same team’s greatest loss.",
+      "multiverse_role": "This is Jean’s Phoenix story after the 1973 divergence, not a continuation of The Last Stand."
+    },
+    {
+      "id": "the-new-mutants",
+      "title": "The New Mutants",
+      "kind": "film",
+      "franchise": "fox",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2020-08-28",
+      "in_universe_year": 2020,
+      "in_universe_note": "Undated; release year used for sorting only.",
+      "universes": [
+        "earth-10005"
+      ],
+      "director": "Josh Boone",
+      "runtime_min": 94,
+      "box_office_usd": 49200000,
+      "budget_usd": 67000000,
+      "rt_critics": 36,
+      "rt_audience": 55,
+      "logline": "Five young mutants trapped in a secret hospital must face the fears their powers bring to life.",
+      "summary": "Dani Moonstar joins four teenagers in a locked hospital, where their worst fears become real and Dr. Reyes plans to kill her. After the Demon Bear destroys the facility’s control, Dani faces it, calms it, and leads her friends toward town.",
+      "key_events": [
+        "Dani's power makes buried fears physical",
+        "The teens defeat the Demon Bear and escape",
+        "Reyes works for the Essex Corporation"
+      ],
+      "post_credits": null,
+      "leads_to": [],
+      "doomsday_relevance": 0,
+      "doomsday_why": null,
+      "multiverse_role": "Dani glimpses footage from Logan, but the vision does not establish where the hospital fits in that future."
+    },
+    {
+      "id": "fantastic-four-2005",
+      "title": "Fantastic Four",
+      "kind": "film",
+      "franchise": "fox",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2005-07-08",
+      "in_universe_year": 2005,
+      "in_universe_note": "Approximate contemporary setting.",
+      "universes": [
+        "other"
+      ],
+      "director": "Tim Story",
+      "runtime_min": 106,
+      "box_office_usd": 333500000,
+      "budget_usd": 87500000,
+      "rt_critics": 28,
+      "rt_audience": 45,
+      "logline": "A cosmic storm transforms four explorers, while a betrayed industrialist turns his new metal body against them.",
+      "summary": "After cosmic rays give Reed, Sue, Johnny, and Ben extraordinary powers, they struggle to adapt as Victor von Doom mutates into living metal and seeks revenge. The four defeat and freeze Doom, Ben accepts life as the Thing, and Reed proposes to Sue as the team embraces its superhero calling.",
+      "key_events": [
+        "Cosmic radiation reshapes the crew",
+        "Ben chooses to stay the Thing",
+        "The team freezes Doom",
+        "Reed proposes to Sue"
+      ],
+      "post_credits": null,
+      "leads_to": [
+        "fantastic-four-rise-of-the-silver-surfer"
+      ],
+      "doomsday_relevance": 1,
+      "doomsday_why": "Distinguishes the earlier Human Torch from Earth-828’s Johnny.",
+      "multiverse_role": "Chris Evans returns as Johnny Storm in the Void, where Wade initially expects Captain America."
+    },
+    {
+      "id": "fantastic-four-rise-of-the-silver-surfer",
+      "title": "Fantastic Four: Rise of the Silver Surfer",
+      "kind": "film",
+      "franchise": "fox",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2007-06-15",
+      "in_universe_year": 2007,
+      "in_universe_note": "Approximate; after the team’s public debut.",
+      "universes": [
+        "other"
+      ],
+      "director": "Tim Story",
+      "runtime_min": 92,
+      "box_office_usd": 301900000,
+      "budget_usd": 120000000,
+      "rt_critics": 38,
+      "rt_audience": 51,
+      "logline": "The Fantastic Four race to stop the Silver Surfer and Galactus from consuming Earth.",
+      "summary": "The Silver Surfer arrives ahead of Galactus, and Doom steals his board. Johnny borrows his teammates’ powers to defeat Doom, freeing the Surfer to revive Sue and save Earth. Reed and Sue finally get married.",
+      "key_events": [
+        "Johnny temporarily carries all four powers",
+        "Doom steals the board, then falls",
+        "The Silver Surfer saves Earth from Galactus"
+      ],
+      "post_credits": "In the mid-credits scene, the Silver Surfer’s eyes open and his board flies back to him.",
+      "leads_to": [
+        "deadpool-and-wolverine"
+      ],
+      "doomsday_relevance": 1,
+      "doomsday_why": "Compare the two cinematic heralds of Galactus.",
+      "multiverse_role": "The Johnny Storm connection runs through Deadpool & Wolverine. First Steps tells a separate Galactus story on Earth-828."
+    },
+    {
+      "id": "spider-man-2002",
+      "title": "Spider-Man",
+      "kind": "film",
+      "franchise": "sony",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2002-05-03",
+      "in_universe_year": 2001,
+      "in_universe_note": "Approximate; high school through graduation.",
+      "universes": [
+        "earth-96283"
+      ],
+      "director": "Sam Raimi",
+      "runtime_min": 121,
+      "box_office_usd": 825776725,
+      "budget_usd": 139000000,
+      "rt_critics": 90,
+      "rt_audience": 67,
+      "logline": "A bitten teenager becomes Spider-Man and faces the Green Goblin while learning what power demands.",
+      "summary": "After a genetically engineered spider bite gives Peter Parker extraordinary abilities, he becomes Spider-Man and fights crime in New York. The Green Goblin threatens Peter’s loved ones, but Peter defeats him; afterward, he hides his feelings for Mary Jane and carries on with his uncle’s lesson about responsibility.",
+      "key_events": [
+        "Uncle Ben’s death drives Peter toward responsibility",
+        "Green Goblin’s defeat leaves Harry seeking revenge",
+        "Norman dies by his own glider"
+      ],
+      "post_credits": null,
+      "leads_to": [
+        "spider-man-2",
+        "spider-man-no-way-home"
+      ],
+      "doomsday_relevance": 2,
+      "doomsday_why": "Sets up the older Peter’s refusal to let revenge win.",
+      "multiverse_role": "Peter and Norman both reach Earth-616 in No Way Home, but Norman leaves his world before his fatal encounter with the glider."
+    },
+    {
+      "id": "spider-man-2",
+      "title": "Spider-Man 2",
+      "kind": "film",
+      "franchise": "sony",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2004-06-30",
+      "in_universe_year": 2003,
+      "in_universe_note": "About two years after Uncle Ben’s death.",
+      "universes": [
+        "earth-96283"
+      ],
+      "director": "Sam Raimi",
+      "runtime_min": 127,
+      "box_office_usd": 789728142,
+      "budget_usd": 180000000,
+      "rt_critics": 93,
+      "rt_audience": 82,
+      "logline": "Peter Parker abandons Spider-Man, then must reclaim his powers to stop Doctor Octopus and save Mary Jane.",
+      "summary": "Overwhelmed by fading powers and a life stretched thin, Peter quits being Spider-Man while Doctor Octopus rebuilds a catastrophic fusion machine and kidnaps Mary Jane. Harry discovers Peter’s identity; Peter returns, persuades Octavius to stop the machine, and reunites with Mary Jane, who chooses him as he answers the sirens.",
+      "key_events": [
+        "Peter’s return restores his sense of duty",
+        "Octavius sacrifices himself to stop disaster",
+        "Mary Jane chooses Peter despite the danger"
+      ],
+      "post_credits": null,
+      "leads_to": [
+        "spider-man-3",
+        "spider-man-no-way-home"
+      ],
+      "doomsday_relevance": 2,
+      "doomsday_why": "Explains why Peter believes even a dangerous enemy can change.",
+      "multiverse_role": "No Way Home pulls Otto away from his final confrontation with Peter before the reactor sinks."
+    },
+    {
+      "id": "spider-man-3",
+      "title": "Spider-Man 3",
+      "kind": "film",
+      "franchise": "sony",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2007-05-04",
+      "in_universe_year": 2005,
+      "in_universe_note": "Approximate; after Peter and MJ reunite.",
+      "universes": [
+        "earth-96283"
+      ],
+      "director": "Sam Raimi",
+      "runtime_min": 139,
+      "box_office_usd": 896300000,
+      "budget_usd": 258000000,
+      "rt_critics": 62,
+      "rt_audience": 51,
+      "logline": "Peter Parker's black suit sharpens his powers and temper as old friends and new enemies close in.",
+      "summary": "As Peter prepares to propose to Mary Jane, an alien symbiote turns his suit black and feeds his arrogance, while Sandman, Venom, and Harry threaten them. Peter rejects the suit and joins Harry to rescue Mary Jane; Harry dies, Marko is forgiven, and Peter and Mary Jane reunite in a dance.",
+      "key_events": [
+        "Black suit strains Peter and Mary Jane",
+        "Harry dies saving Peter from Venom",
+        "Peter forgives Marko after learning the truth"
+      ],
+      "post_credits": null,
+      "leads_to": [
+        "spider-man-no-way-home"
+      ],
+      "doomsday_relevance": 1,
+      "doomsday_why": "The older Peter has already learned to forgive a killer.",
+      "multiverse_role": "Peter and Sandman cross into No Way Home. This Eddie Brock is a different man from the host in Sony’s Venom trilogy."
+    },
+    {
+      "id": "the-amazing-spider-man",
+      "title": "The Amazing Spider-Man",
+      "kind": "film",
+      "franchise": "sony",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2012-07-03",
+      "in_universe_year": 2012,
+      "in_universe_note": "Opens with the disappearance of Peter’s parents.",
+      "universes": [
+        "earth-120703"
+      ],
+      "director": "Marc Webb",
+      "runtime_min": 136,
+      "box_office_usd": 758700000,
+      "budget_usd": 200000000,
+      "rt_critics": 71,
+      "rt_audience": 77,
+      "logline": "A bitten teen becomes Spider-Man and races to stop a scientist’s mutation plot while guarding his love.",
+      "summary": "Peter Parker gains spider-like powers and becomes Spider-Man, while scientist Curt Connors transforms into the Lizard and threatens New York. With Gwen’s antidote, Peter cures Connors and his victims, but Captain Stacy dies, and Peter hints he may not stay away from Gwen.",
+      "key_events": [
+        "Ben’s death pushes Peter into vigilantism",
+        "Connors’s serum threatens citywide transformation",
+        "Gwen’s antidote cures Connors and victims"
+      ],
+      "post_credits": "In the end-credits scene, a mysterious man speaks with Connors in his prison cell.",
+      "leads_to": [
+        "the-amazing-spider-man-2",
+        "spider-man-no-way-home"
+      ],
+      "doomsday_relevance": 1,
+      "doomsday_why": "Introduces the other Peter and his ties to the Lizard.",
+      "multiverse_role": "Andrew Garfield’s Peter and Rhys Ifans’s Lizard reappear in No Way Home."
+    },
+    {
+      "id": "the-amazing-spider-man-2",
+      "title": "The Amazing Spider-Man 2",
+      "kind": "film",
+      "franchise": "sony",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2014-05-02",
+      "in_universe_year": 2014,
+      "in_universe_note": "Includes a five-month break from crime fighting.",
+      "universes": [
+        "earth-120703"
+      ],
+      "director": "Marc Webb",
+      "runtime_min": 142,
+      "box_office_usd": 709734012,
+      "budget_usd": 200000000,
+      "rt_critics": 50,
+      "rt_audience": 64,
+      "logline": "Spider-Man battles Electro and a poisoned friend while trying to protect Gwen and unravel his parents’ past.",
+      "summary": "Peter faces Electro and Harry while investigating his parents’ past, but Harry discovers his identity and Gwen dies, driving Peter to quit. Five months later, inspired by Gwen’s speech, Peter returns to face the Rhino.",
+      "key_events": [
+        "Gwen’s death drives Peter away from heroism",
+        "Peter returns to face the Rhino",
+        "Electro overloads at the power station"
+      ],
+      "post_credits": "A promotional clip shows Mystique in Days of Future Past. It is not a story crossover.",
+      "leads_to": [
+        "spider-man-no-way-home"
+      ],
+      "doomsday_relevance": 2,
+      "doomsday_why": "Gwen’s death explains Peter’s reaction when MJ falls.",
+      "multiverse_role": "Electro is pulled out of his final battle. On Earth-616, Peter catches MJ after failing to save Gwen in his own world."
+    },
+    {
+      "id": "venom",
+      "title": "Venom",
+      "kind": "film",
+      "franchise": "sony",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2018-10-05",
+      "in_universe_year": 2018,
+      "in_universe_note": "Estimated local year; the story spans several months.",
+      "universes": [
+        "ssu"
+      ],
+      "director": "Ruben Fleischer",
+      "runtime_min": 112,
+      "box_office_usd": 856100000,
+      "budget_usd": 100000000,
+      "rt_critics": 31,
+      "rt_audience": 80,
+      "logline": "A disgraced journalist bonds with an alien parasite and fights to stop its species from consuming Earth.",
+      "summary": "After exposing Life Foundation’s human trials, journalist Eddie Brock becomes host to Venom and battles CEO Carlton Drake, now bonded with Riot. Venom turns against his species and sabotages Riot’s probe, killing Riot and Drake; Eddie and Venom survive, secretly protecting San Francisco by devouring criminals.",
+      "key_events": [
+        "Eddie and Anne lose their jobs and relationship",
+        "Riot and Drake perish in the probe explosion",
+        "Venom and Eddie secretly protect San Francisco",
+        "Box-office hit launches Sony’s Spider-Man Universe"
+      ],
+      "post_credits": "The mid-credits scene shows Cletus Kasady promising “carnage,” while the post-credits clip features Miles Morales and Peter B. Parker.",
+      "leads_to": [
+        "venom-let-there-be-carnage"
+      ],
+      "doomsday_relevance": 1,
+      "doomsday_why": "Introduces the symbiote that briefly reaches the MCU.",
+      "multiverse_role": "This Eddie and Venom later cross to Earth-616 together, unlike the pair from Spider-Man 3."
+    },
+    {
+      "id": "venom-let-there-be-carnage",
+      "title": "Venom: Let There Be Carnage",
+      "kind": "film",
+      "franchise": "sony",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2021-10-01",
+      "in_universe_year": 2020,
+      "in_universe_note": "Estimated Sony chronology; Earth-616 has a different calendar.",
+      "universes": [
+        "ssu",
+        "earth-616"
+      ],
+      "director": "Andy Serkis",
+      "runtime_min": 97,
+      "box_office_usd": 506800000,
+      "budget_usd": 110000000,
+      "rt_critics": 58,
+      "rt_audience": 83,
+      "logline": "Eddie Brock and Venom reunite to stop Cletus Kasady and his deadly new symbiote, Carnage.",
+      "summary": "After Cletus bonds with Carnage, he breaks out of prison and joins forces with Frances Barrison to hunt Eddie and Venom. They reunite, defeat Carnage at Grace Cathedral, and flee as fugitives, while Detective Mulligan is infected by a piece of Carnage.",
+      "key_events": [
+        "Carnage erupts during Cletus's execution",
+        "Venom and Eddie reconcile to fight Carnage",
+        "Mulligan carries a piece of Carnage",
+        "Eddie and Venom escape as fugitives"
+      ],
+      "post_credits": "A flash transports Eddie and Venom to another universe, where they see J. Jonah Jameson reveal Spider-Man's identity as Peter Parker.",
+      "leads_to": [
+        "spider-man-no-way-home",
+        "venom-the-last-dance"
+      ],
+      "doomsday_relevance": 1,
+      "doomsday_why": "Shows the other side of the spell in No Way Home.",
+      "multiverse_role": "Eddie and Venom suddenly find themselves watching the MCU’s Peter Parker on television. Their return leaves a piece of symbiote behind."
+    },
+    {
+      "id": "morbius",
+      "title": "Morbius",
+      "kind": "film",
+      "franchise": "sony",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2022-04-01",
+      "in_universe_year": 2022,
+      "in_universe_note": "Undated modern setting; release year used for sorting.",
+      "universes": [
+        "ssu",
+        "earth-616"
+      ],
+      "director": "Daniel Espinosa",
+      "runtime_min": 104,
+      "box_office_usd": 167500000,
+      "budget_usd": 75000000,
+      "rt_critics": 15,
+      "rt_audience": 71,
+      "logline": "A doctor’s experimental cure gives him a thirst for blood that his closest friend embraces.",
+      "summary": "A cure gives Michael vampire powers, but his surrogate brother Milo takes it too and embraces bloodlust. Michael kills Milo with an antibody, loses Nicholas and Martine, then flies off as Martine mysteriously revives.",
+      "key_events": [
+        "The cure creates two living vampires",
+        "Milo’s violence costs Nicholas and Martine",
+        "Martine revives after drinking Michael’s blood"
+      ],
+      "post_credits": "Adrian Toomes arrives in Michael’s universe and proposes they team up.",
+      "leads_to": [],
+      "doomsday_relevance": 1,
+      "doomsday_why": "An example of traffic going the other way.",
+      "multiverse_role": "Adrian Toomes, the Vulture from Homecoming, lands in Morbius’s world. Why he stays there is unexplained."
+    },
+    {
+      "id": "venom-the-last-dance",
+      "title": "Venom: The Last Dance",
+      "kind": "film",
+      "franchise": "sony",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2024-10-25",
+      "in_universe_year": 2020,
+      "in_universe_note": "Estimated local year; picks up after the visit to Earth-616.",
+      "universes": [
+        "ssu",
+        "earth-616"
+      ],
+      "director": "Kelly Marcel",
+      "runtime_min": 109,
+      "box_office_usd": 478931196,
+      "budget_usd": 120000000,
+      "rt_critics": 40,
+      "rt_audience": 79,
+      "logline": "With Knull’s hunters closing in, Eddie and Venom race to stop a cosmic prison break.",
+      "summary": "Framed for murder and hunted by Knull’s Xenophages, Eddie and Venom flee toward Area 51, carrying the Codex that could free the symbiote creator. As the creatures overwhelm the base, Venom sacrifices himself to destroy the Codex; Eddie survives, is cleared, and honors him at the Statue of Liberty.",
+      "key_events": [
+        "Venom’s sacrifice destroys the Codex",
+        "Strickland’s final stand helps destroy the Xenophages",
+        "Eddie’s actions earn him an expungement",
+        "Knull’s threat looms beyond Venom’s fall"
+      ],
+      "post_credits": "Knull declares the universe unsafe; the bartender escapes Area 51 as a cockroach crawls beside a broken Venom-sample vial.",
+      "leads_to": [],
+      "doomsday_relevance": 1,
+      "doomsday_why": "Closes Eddie’s side of the detour to the MCU.",
+      "multiverse_role": "Eddie and Venom are back in their own reality after the bar scene in No Way Home. The hunt for the Codex happens there."
+    },
+    {
+      "id": "blade",
+      "title": "Blade",
+      "kind": "film",
+      "franchise": "other",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "1998-08-21",
+      "in_universe_year": 1997,
+      "in_universe_note": "Approximate; opens with Blade’s birth in 1967.",
+      "universes": [
+        "other"
+      ],
+      "director": "Stephen Norrington",
+      "runtime_min": 120,
+      "box_office_usd": 131000000,
+      "budget_usd": 45000000,
+      "rt_critics": 59,
+      "rt_audience": 78,
+      "logline": "A half-vampire hunter races to stop Deacon Frost from awakening a blood god and conquering humanity.",
+      "summary": "Blade battles Frost, a vampire rebel seeking godlike power, while Karen searches for a cure to her infection. After Karen’s blood restores him, Blade uses an explosive reaction to destroy Frost and chooses to keep hunting vampires.",
+      "key_events": [
+        "Frost attacks as Blade’s serum falters",
+        "Karen’s blood restores Blade for the final fight",
+        "EDTA’s explosive reaction destroys Frost"
+      ],
+      "post_credits": null,
+      "leads_to": [
+        "blade-ii"
+      ],
+      "doomsday_relevance": 1,
+      "doomsday_why": "Introduces a veteran of the Void resistance.",
+      "multiverse_role": "Wesley Snipes returns as the Daywalker in Deadpool & Wolverine, fighting alongside Elektra, Gambit and Laura."
+    },
+    {
+      "id": "daredevil-2003",
+      "title": "Daredevil",
+      "kind": "film",
+      "franchise": "fox",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2003-02-14",
+      "in_universe_year": 2003,
+      "in_universe_note": "Approximate; includes Matt’s childhood.",
+      "universes": [
+        "other"
+      ],
+      "director": "Mark Steven Johnson",
+      "runtime_min": 103,
+      "box_office_usd": 180000000,
+      "budget_usd": 78000000,
+      "rt_critics": 42,
+      "rt_audience": 35,
+      "logline": "A blind lawyer with heightened senses hunts the mobster who destroyed his family as Daredevil.",
+      "summary": "Blind lawyer Matt Murdock fights organized crime after dark. Bullseye kills Elektra, but Matt spares the man behind the killing, Wilson Fisk, and leaves him for the police. A familiar necklace hints that Elektra’s story might not be over.",
+      "key_events": [
+        "Fisk is arrested after Daredevil defeats him",
+        "Elektra’s necklace hints she may be alive",
+        "Urich protects Daredevil’s secret identity"
+      ],
+      "post_credits": "A hospitalized Bullseye still has enough mobility to kill a fly with a toothpick.",
+      "leads_to": [
+        "elektra"
+      ],
+      "doomsday_relevance": 1,
+      "doomsday_why": "The starting point for Jennifer Garner’s Elektra.",
+      "multiverse_role": "Garner’s Elektra later fights in the Void. This Matt Murdock is separate from the one in Born Again."
+    },
+    {
+      "id": "elektra",
+      "title": "Elektra",
+      "kind": "film",
+      "franchise": "fox",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2005-01-14",
+      "in_universe_year": 2005,
+      "in_universe_note": "Approximate; after the events of Daredevil.",
+      "universes": [
+        "other"
+      ],
+      "director": "Rob Bowman",
+      "runtime_min": 97,
+      "box_office_usd": 57000000,
+      "budget_usd": 43000000,
+      "rt_critics": 11,
+      "rt_audience": 29,
+      "logline": "An assassin hired to kill a father and daughter defies the Hand to protect them.",
+      "summary": "After her revival and training, Elektra becomes a contract killer but refuses to kill Mark and Abby when she discovers they are her targets. She battles the Hand, kills Kirigi, resurrects Abby, and leaves them free to live their lives.",
+      "key_events": [
+        "Stick brings Elektra back to life",
+        "McCabe sacrifices himself to save the trio",
+        "Elektra kills Kirigi and revives Abby",
+        "Elektra refuses to kill her targets"
+      ],
+      "post_credits": null,
+      "leads_to": [
+        "deadpool-and-wolverine"
+      ],
+      "doomsday_relevance": 1,
+      "doomsday_why": "Explains how Elektra survived her first film.",
+      "multiverse_role": "Jennifer Garner returns as Elektra in the Void, where she helps Wade and Logan get past Cassandra’s forces."
+    },
+    {
+      "id": "fantastic-four-2015",
+      "title": "Fantastic Four",
+      "kind": "film",
+      "franchise": "fox",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2015-08-07",
+      "in_universe_year": 2015,
+      "in_universe_note": "The accident occurs a year before the final confrontation.",
+      "universes": [
+        "other"
+      ],
+      "director": "Josh Trank",
+      "runtime_min": 100,
+      "box_office_usd": 168000000,
+      "budget_usd": 120000000,
+      "rt_critics": 9,
+      "rt_audience": 18,
+      "logline": "A portal accident gives four young prodigies volatile powers and unleashes a world-ending threat.",
+      "summary": "After a forbidden journey to Planet Zero transforms Reed, Sue, Johnny, and Ben, they are drawn into government control while Reed searches for a cure. When Victor becomes Doom and threatens Earth, the four defeat him, return home, and claim the name Fantastic Four.",
+      "key_events": [
+        "The accident leaves four teens superpowered",
+        "Doom's assault ends with his disintegration",
+        "They earn Central City and become the Fantastic Four"
+      ],
+      "post_credits": null,
+      "leads_to": [],
+      "doomsday_relevance": 0,
+      "doomsday_why": null,
+      "multiverse_role": "Planet Zero is reached through a dimensional gateway. No on-screen crossover establishes a route to the MCU or Earth-828."
+    },
+    {
+      "id": "blade-ii",
+      "title": "Blade II",
+      "kind": "film",
+      "franchise": "other",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2002-03-22",
+      "in_universe_year": 2002,
+      "in_universe_note": "Approximate; Blade is searching for Whistler.",
+      "universes": [
+        "other"
+      ],
+      "director": "Guillermo del Toro",
+      "runtime_min": 117,
+      "box_office_usd": 155000000,
+      "budget_usd": 54000000,
+      "rt_critics": 57,
+      "rt_audience": 68,
+      "logline": "Blade joins his vampire enemies to stop a mutant plague before it devours both species.",
+      "summary": "In Prague, Blade rescues his mentor and reluctantly joins the vampire Bloodpack to hunt Reapers, mutants born from a vampire experiment whose bites spread the plague. He ends Nomak’s rampage, holds dying Nyssa as sunrise takes her, then tracks down and kills Rush in London.",
+      "key_events": [
+        "Blade and Bloodpack unite against Reapers",
+        "Damaskinos’s experiment unleashes a deadly strain",
+        "Nyssa dies in Blade’s arms at sunrise"
+      ],
+      "post_credits": null,
+      "leads_to": [
+        "blade-trinity"
+      ],
+      "doomsday_relevance": 0,
+      "doomsday_why": null,
+      "multiverse_role": "Continues the career of the Blade seen in the Void. The Reaper outbreak has no direct MCU crossover."
+    },
+    {
+      "id": "blade-trinity",
+      "title": "Blade: Trinity",
+      "kind": "film",
+      "franchise": "other",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2004-12-08",
+      "in_universe_year": 2004,
+      "in_universe_note": "Approximate; after the Reaper crisis.",
+      "universes": [
+        "other"
+      ],
+      "director": "David S. Goyer",
+      "runtime_min": 113,
+      "box_office_usd": 132000000,
+      "budget_usd": 65000000,
+      "rt_critics": 24,
+      "rt_audience": 58,
+      "logline": "Framed by vampires, Blade joins rogue hunters to stop Dracula and a species-wide bloodbath.",
+      "summary": "Vampires frame Blade for murder and wake Dracula, now known as Drake. Blade and the Nightstalkers use Drake’s blood to activate a vampire-killing virus. Drake assumes Blade’s appearance, giving the hunter a way out.",
+      "key_events": [
+        "Blade is framed and arrested by the FBI",
+        "Abigail and King rescue Blade",
+        "Daystar kills Danica and the vampires"
+      ],
+      "post_credits": null,
+      "leads_to": [
+        "deadpool-and-wolverine"
+      ],
+      "doomsday_relevance": 1,
+      "doomsday_why": "The last solo outing for Snipes before the Void.",
+      "multiverse_role": "Snipes returns in Deadpool & Wolverine. Ryan Reynolds plays Hannibal King here, a separate role from Wade Wilson."
+    },
+    {
+      "id": "madame-web",
+      "title": "Madame Web",
+      "kind": "film",
+      "franchise": "sony",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2024-02-14",
+      "in_universe_year": 2003,
+      "in_universe_note": "Set in 2003 in New York City, with a 1973 prologue in the Peruvian Amazon.",
+      "universes": [
+        "ssu"
+      ],
+      "director": "S. J. Clarkson",
+      "runtime_min": 116,
+      "box_office_usd": 100498764,
+      "budget_usd": 80000000,
+      "rt_critics": 10,
+      "rt_audience": null,
+      "logline": "A Manhattan paramedic develops clairvoyant visions and races to save three teenage girls from a spider-powered killer hunting their future selves.",
+      "summary": "After surviving a near-drowning in 2003 New York, paramedic Cassandra Webb unlocks precognitive abilities inherited from a rare Peruvian spider bite suffered by her late mother. Her visions lead her to protect teenagers Julia Cornwall, Anya Corazon, and Mattie Franklin from Ezekiel Sims, who fears the trio will one day become Spider-Women and kill him. Cassie defeats Ezekiel in an explosive warehouse showdown that leaves her blind and paralyzed—while deepening her clairvoyance as she commits to mentoring the girls—just as her friend Ben Parker's sister-in-law Mary gives birth to a baby boy.",
+      "key_events": [
+        "Cassandra Webb unlocks clairvoyance and becomes the blind, wheelchair-bound mentor Madame Web.",
+        "Introduces young versions of Julia Cornwall, Anya Corazon, and Mattie Franklin.",
+        "Ezekiel Sims is killed; Mary Parker gives birth to an unnamed baby boy in 2003."
+      ],
+      "post_credits": null,
+      "leads_to": [],
+      "doomsday_relevance": 0,
+      "doomsday_why": "Standalone 2003 SSU prequel with no connection to Avengers: Doomsday.",
+      "multiverse_role": "Set in Sony's Spider-Man Universe (SSU) without crossing into Earth-616."
+    },
+    {
+      "id": "kraven-the-hunter",
+      "title": "Kraven the Hunter",
+      "kind": "film",
+      "franchise": "sony",
+      "saga": "Legacy",
+      "phase": null,
+      "release_date": "2024-12-13",
+      "in_universe_year": 2024,
+      "in_universe_note": "Contemporary setting with flashbacks sixteen years earlier.",
+      "universes": [
+        "ssu"
+      ],
+      "director": "J. C. Chandor",
+      "runtime_min": 127,
+      "box_office_usd": 61989190,
+      "budget_usd": 110000000,
+      "rt_critics": 15,
+      "rt_audience": null,
+      "logline": "After a lion mauling and a mystical serum grant him apex-predator abilities, Sergei Kravinoff wages a bloody war against his crime-lord father and rival mercenaries.",
+      "summary": "Surviving a childhood lion attack thanks to a mystical potion from young Calypso, Sergei Kravinoff gains superhuman strength, speed, and animal instincts, leaving his ruthless father Nikolai to hunt poachers and mobsters as Kraven. When mutated crime boss Aleksei Sytsevich (the Rhino) kidnaps Sergei's half-brother Dmitri and hires the hypnotic assassin Foreigner, Kraven teams with adult Calypso to kill both foes. Learning Nikolai set the ambush up, Kraven leaves his father to die in a bear attack, only to discover a year later that Dmitri has seized the family empire with shapeshifting powers as the Chameleon.",
+      "key_events": [
+        "Sergei Kravinoff becomes the vigilante Kraven after a mystical serum enhances his physiology.",
+        "Kraven kills Aleksei Sytsevich (Rhino) and leaves his father Nikolai to die.",
+        "Half-brother Dmitri takes over Nikolai's criminal empire with shapeshifting abilities as the Chameleon."
+      ],
+      "post_credits": null,
+      "leads_to": [],
+      "doomsday_relevance": 0,
+      "doomsday_why": "Final standalone SSU film with no crossover into Avengers: Doomsday.",
+      "multiverse_role": "Set in Sony's Spider-Man Universe (SSU) with no cross-universe travel."
+    }
+  ],
+  "sources": [
+    {
+      "title": "X-Men (2000) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/X-Men_(film)"
+    },
+    {
+      "title": "X-Men | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/xmen"
+    },
+    {
+      "title": "X2 (2003) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/X2_(film)"
+    },
+    {
+      "title": "X2 | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/x2_xmen_united"
+    },
+    {
+      "title": "X-Men: The Last Stand (2006) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand"
+    },
+    {
+      "title": "X-Men: The Last Stand | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/x_men_3_the_last_stand?search=x-men+last"
+    },
+    {
+      "title": "X-Men Origins: Wolverine (2009) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/X-Men_Origins:_Wolverine"
+    },
+    {
+      "title": "X-Men Origins: Wolverine | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/wolverine"
+    },
+    {
+      "title": "X-Men: First Class (2011) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/X-Men:_First_Class"
+    },
+    {
+      "title": "X-Men: First Class | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/x_men_first_class"
+    },
+    {
+      "title": "The Wolverine (2013) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Wolverine_(film)"
+    },
+    {
+      "title": "The Wolverine | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/the_wolverine_2012"
+    },
+    {
+      "title": "X-Men: Days of Future Past (2014) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/X-Men:_Days_of_Future_Past"
+    },
+    {
+      "title": "X-Men: Days of Future Past | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/x_men_days_of_future_past"
+    },
+    {
+      "title": "Deadpool (2016) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Deadpool_(film)"
+    },
+    {
+      "title": "Deadpool | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/deadpool"
+    },
+    {
+      "title": "X-Men: Apocalypse (2016) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/X-Men:_Apocalypse"
+    },
+    {
+      "title": "X-Men: Apocalypse | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/x_men_apocalypse"
+    },
+    {
+      "title": "Logan (2017) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Logan_(film)"
+    },
+    {
+      "title": "Logan (2017) | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/logan_2017"
+    },
+    {
+      "title": "Deadpool 2 (2018) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Deadpool_2"
+    },
+    {
+      "title": "Deadpool 2 | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/deadpool_2"
+    },
+    {
+      "title": "Dark Phoenix (2019) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dark_Phoenix_(film)"
+    },
+    {
+      "title": "Dark Phoenix | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/dark_phoenix"
+    },
+    {
+      "title": "The New Mutants (2020) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_New_Mutants_(film)"
+    },
+    {
+      "title": "The New Mutants | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/the_new_mutants"
+    },
+    {
+      "title": "Fantastic Four (2005) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fantastic_Four_(2005_film)"
+    },
+    {
+      "title": "Fantastic Four | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/fantastic_four"
+    },
+    {
+      "title": "Fantastic Four: Rise of the Silver Surfer (2007) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fantastic_Four:_Rise_of_the_Silver_Surfer"
+    },
+    {
+      "title": "Fantastic Four: Rise of the Silver Surfer | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/fantastic_four_rise_of_the_silver_surfer"
+    },
+    {
+      "title": "Spider-Man (2002) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Spider-Man_(2002_film)"
+    },
+    {
+      "title": "Spider-Man | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/spiderman"
+    },
+    {
+      "title": "Spider-Man 2 (2004) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Spider-Man_2"
+    },
+    {
+      "title": "Spider-Man 2 | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/spiderman_2"
+    },
+    {
+      "title": "Spider-Man 3 (2007) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Spider-Man_3"
+    },
+    {
+      "title": "Spider-Man 3 | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/spiderman_3"
+    },
+    {
+      "title": "The Amazing Spider-Man (2012) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_(film)"
+    },
+    {
+      "title": "The Amazing Spider-Man | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/the_amazing_spider_man"
+    },
+    {
+      "title": "The Amazing Spider-Man 2 (2014) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_2"
+    },
+    {
+      "title": "The Amazing Spider-Man 2 | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/the_amazing_spider_man_2"
+    },
+    {
+      "title": "Venom (2018) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Venom_(2018_film)"
+    },
+    {
+      "title": "Venom (2018) | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/venom_2018"
+    },
+    {
+      "title": "Venom: Let There Be Carnage (2021) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Venom:_Let_There_Be_Carnage"
+    },
+    {
+      "title": "Venom: Let There Be Carnage | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/venom_let_there_be_carnage"
+    },
+    {
+      "title": "Morbius (2022) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Morbius_(film)"
+    },
+    {
+      "title": "Morbius | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/morbius"
+    },
+    {
+      "title": "Venom: The Last Dance (2024) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Venom:_The_Last_Dance"
+    },
+    {
+      "title": "Venom: The Last Dance | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/venom_the_last_dance"
+    },
+    {
+      "title": "Blade (1998) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Blade_(1998_film)"
+    },
+    {
+      "title": "Blade | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/1083484-blade"
+    },
+    {
+      "title": "Daredevil (2003) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Daredevil_(film)"
+    },
+    {
+      "title": "Daredevil | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/daredevil"
+    },
+    {
+      "title": "Elektra (2005) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Elektra_(2005_film)"
+    },
+    {
+      "title": "Elektra | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/elektra"
+    },
+    {
+      "title": "Fantastic Four (2015) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fantastic_Four_(2015_film)"
+    },
+    {
+      "title": "Fantastic Four (2015) | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/fantastic_four_2015"
+    },
+    {
+      "title": "Blade II (2002) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Blade_II"
+    },
+    {
+      "title": "Blade II | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/blade_ii"
+    },
+    {
+      "title": "Blade: Trinity (2004) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Blade:_Trinity"
+    },
+    {
+      "title": "Blade: Trinity | Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/blade_trinity"
+    },
+    {
+      "title": "Deadpool & Wolverine",
+      "url": "https://en.wikipedia.org/wiki/Deadpool_&_Wolverine"
+    },
+    {
+      "title": "Spider-Man: No Way Home",
+      "url": "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home"
+    },
+    {
+      "title": "The Marvels",
+      "url": "https://en.wikipedia.org/wiki/The_Marvels"
+    },
+    {
+      "title": "Doctor Strange in the Multiverse of Madness",
+      "url": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+    },
+    {
+      "title": "How to Watch the Wolverine Movies in Order",
+      "url": "https://www.ign.com/articles/wolverine-movies-in-order"
+    },
+    {
+      "title": "The Complete Spider-Man Movie Timeline (So Far) Explained",
+      "url": "https://www.looper.com/1697880/spider-man-movie-timeline-explained/"
+    },
+    {
+      "title": "Avengers: Doomsday (2026) | Cast, Release Date, Characters | Marvel",
+      "url": "https://www.marvel.com/movies/avengers-doomsday"
+    },
+    {
+      "title": "X-MEN CINEMATIC UNIVERSE TIMELINE | uncannyxmen.net",
+      "url": "https://uncannyxmen.net/timelines/x-men-cinematic-universe-timeline"
+    },
+    {
+      "title": "When does Venom: Let There Be Carnage take place?",
+      "url": "https://chronologeek.app/works/marvel/venom-let-there-be-carnage"
+    },
+    {
+      "title": "The Biggest Unanswered Questions In The New Mutants",
+      "url": "https://www.looper.com/284453/the-biggest-unanswered-questions-in-the-new-mutants/"
+    },
+    {
+      "title": "Daredevil (2003) credits scene | MediaStinger",
+      "url": "https://mediastinger.com/daredevil-2003-extra-scene-after-the-credits/"
+    },
+    {
+      "title": "There’s an X-Men: Days of Future Past Scene During Amazing Spider-Man 2’s End Credits - IGN",
+      "url": "https://www.ign.com/articles/2014/04/16/theres-an-x-men-days-of-future-past-scene-during-amazing-spider-man-2s-end-credits"
+    },
+    {
+      "title": "Madame Web (film) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Madame_Web_(film)"
+    },
+    {
+      "title": "Kraven the Hunter (film) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kraven_the_Hunter_(film)"
+    },
+    {
+      "title": "Sony's Spider-Man Universe - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony's_Spider-Man_Universe"
+    },
+    {
+      "title": "List of films based on Marvel Comics publications - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications"
+    }
+  ]
+}

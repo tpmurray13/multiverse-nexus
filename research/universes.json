@@ -1,0 +1,832 @@
+{
+ "items": [
+  {
+   "id": "earth-616",
+   "name": "Sacred Timeline",
+   "designation": "Earth-616",
+   "kind": "prime",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "iron-man",
+   "titles": [
+    "iron-man",
+    "the-incredible-hulk",
+    "iron-man-2",
+    "thor",
+    "captain-america-the-first-avenger",
+    "the-avengers",
+    "iron-man-3",
+    "thor-the-dark-world",
+    "captain-america-the-winter-soldier",
+    "guardians-of-the-galaxy",
+    "avengers-age-of-ultron",
+    "ant-man",
+    "captain-america-civil-war",
+    "doctor-strange",
+    "guardians-of-the-galaxy-vol-2",
+    "spider-man-homecoming",
+    "thor-ragnarok",
+    "black-panther",
+    "avengers-infinity-war",
+    "ant-man-and-the-wasp",
+    "captain-marvel",
+    "avengers-endgame",
+    "spider-man-far-from-home",
+    "wandavision",
+    "the-falcon-and-the-winter-soldier",
+    "black-widow",
+    "shang-chi",
+    "eternals",
+    "hawkeye",
+    "spider-man-no-way-home",
+    "moon-knight",
+    "doctor-strange-in-the-multiverse-of-madness",
+    "ms-marvel",
+    "thor-love-and-thunder",
+    "she-hulk",
+    "werewolf-by-night",
+    "black-panther-wakanda-forever",
+    "guardians-holiday-special",
+    "ant-man-and-the-wasp-quantumania",
+    "guardians-of-the-galaxy-vol-3",
+    "secret-invasion",
+    "the-marvels",
+    "echo",
+    "deadpool-and-wolverine",
+    "agatha-all-along",
+    "captain-america-brave-new-world",
+    "daredevil-born-again-s1",
+    "thunderbolts",
+    "ironheart",
+    "eyes-of-wakanda",
+    "wonder-man",
+    "daredevil-born-again-s2",
+    "spider-man-brand-new-day",
+    "vision-quest"
+   ],
+   "description": "The Avengers reverse the Snap here by borrowing Stones from their own past. Earth-616 is the number used inside the MCU; older reference books call it Earth-199999.",
+   "status_pre_doomsday": "intact",
+   "status_note": "Multiverse collapsing: Doom has reached Bruce Banner (Encore cut) and taken Carol Danvers, and Strange warns Wong (BND extended cut).",
+   "signature": "Avengers after the Blip",
+   "notable_residents": [
+    "sam-wilson",
+    "bucky-barnes",
+    "yelena-belova",
+    "peter-parker",
+    "bruce-banner",
+    "shuri",
+    "thor"
+   ]
+  },
+  {
+   "id": "earth-828",
+   "name": "The Fantastic Four’s Earth",
+   "designation": "Earth-828",
+   "kind": "universe",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "the-fantastic-four-first-steps",
+   "titles": [
+    "the-fantastic-four-first-steps"
+   ],
+   "description": "A spaceflight turns four astronauts into household names. Reed’s inventions and Sue’s diplomacy shape a world that must decide what one child is worth.",
+   "status_pre_doomsday": "intact",
+   "status_note": "Galactus is gone, but Doom has reached Franklin.",
+   "signature": "Space age Manhattan skyline",
+   "notable_residents": [
+    "reed-richards",
+    "sue-storm",
+    "johnny-storm",
+    "ben-grimm",
+    "franklin-richards"
+   ]
+  },
+  {
+   "id": "earth-10005",
+   "name": "The mutant timeline",
+   "designation": "Earth-10005",
+   "kind": "universe",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "x-men",
+   "titles": [
+    "x-men",
+    "x2",
+    "x-men-the-last-stand",
+    "x-men-origins-wolverine",
+    "x-men-first-class",
+    "the-wolverine",
+    "x-men-days-of-future-past",
+    "deadpool",
+    "x-men-apocalypse",
+    "logan",
+    "deadpool-2",
+    "dark-phoenix",
+    "the-new-mutants",
+    "deadpool-and-wolverine"
+   ],
+   "description": "Logan’s trip to 1973 rewrites the Sentinel future. This map groups both histories under the Earth number used for Wade’s world without forcing every Fox film into a single chronology.",
+   "status_pre_doomsday": "intact",
+   "status_note": "Wade and Logan halt its decay; in the Endgame Encore cut the TVA sees it firing on Earth-1127 in an incursion.",
+   "signature": "Mutants against the future",
+   "notable_residents": [
+    "charles-xavier",
+    "erik-lehnsherr",
+    "logan",
+    "wade-wilson"
+   ]
+  },
+  {
+   "id": "earth-838",
+   "name": "Illuminati Earth",
+   "designation": "Earth-838",
+   "kind": "universe",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "doctor-strange-in-the-multiverse-of-madness",
+   "titles": [
+    "doctor-strange-in-the-multiverse-of-madness"
+   ],
+   "description": "This world remembers Strange as a hero. Its Illuminati hide his fatal experiments with another reality until his counterpart arrives.",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Wanda kills most of the council, not the entire world.",
+   "signature": "Green towers red traffic",
+   "notable_residents": [
+    "reed-richards-838",
+    "charles-xavier-838",
+    "stephen-strange-838"
+   ]
+  },
+  {
+   "id": "earth-96283",
+   "name": "Raimi’s New York",
+   "designation": "Earth-96283",
+   "kind": "universe",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "spider-man-2002",
+   "titles": [
+    "spider-man-2002",
+    "spider-man-2",
+    "spider-man-3",
+    "spider-man-no-way-home"
+   ],
+   "description": "This Peter shoots webs from his wrists. His encounter with two younger Peters offers a second chance to save old enemies.",
+   "status_pre_doomsday": "intact",
+   "status_note": "Peter returns home; the revised histories remain unseen.",
+   "signature": "Organic webs elevated trains",
+   "notable_residents": [
+    "peter-parker-raimi"
+   ]
+  },
+  {
+   "id": "earth-120703",
+   "name": "Webb’s New York",
+   "designation": "Earth-120703",
+   "kind": "universe",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "the-amazing-spider-man",
+   "titles": [
+    "the-amazing-spider-man",
+    "the-amazing-spider-man-2",
+    "spider-man-no-way-home"
+   ],
+   "description": "This Peter lost Gwen Stacy in a fall. In another New York he gets a chance to catch MJ.",
+   "status_pre_doomsday": "intact",
+   "status_note": "The closing spell sends Peter back.",
+   "signature": "Electric skies homemade webbing",
+   "notable_residents": [
+    "peter-parker-webb"
+   ]
+  },
+  {
+   "id": "ssu",
+   "name": "The symbiote universe",
+   "designation": "Earth-688",
+   "kind": "universe",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "venom",
+   "titles": [
+    "venom",
+    "venom-let-there-be-carnage",
+    "morbius",
+    "venom-the-last-dance"
+   ],
+   "description": "Eddie Brock shares his body with Venom. Their brief trip to another Earth leaves something alive behind.",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Earth-688 is also catalogued as 688B to distinguish it from other uses.",
+   "signature": "Alien ink neon nights",
+   "notable_residents": [
+    "eddie-brock"
+   ]
+  },
+  {
+   "id": "tva",
+   "name": "Time Variance Authority",
+   "designation": "Outside ordinary time",
+   "kind": "outside-time",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "loki-s1",
+   "titles": [
+    "loki-s1",
+    "loki-s2",
+    "deadpool-and-wolverine",
+    "avengers-endgame"
+   ],
+   "description": "Agents once erased histories that strayed from the official path. After Loki intervenes, they watch over the branches instead.",
+   "status_pre_doomsday": "intact",
+   "status_note": "Encore cut: Mobius, Casey, O.B. and Miss Minutes watch Earth-10005 and Earth-1127 fire on each other as incursions spread.",
+   "signature": "Amber screens endless desks",
+   "notable_residents": [
+    "mobius",
+    "hunter-b-15",
+    "ouroboros",
+    "casey",
+    "miss-minutes"
+   ]
+  },
+  {
+   "id": "void",
+   "name": "The Void",
+   "designation": "End of time",
+   "kind": "outside-time",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "loki-s1",
+   "titles": [
+    "loki-s1",
+    "loki-s2",
+    "deadpool-and-wolverine"
+   ],
+   "description": "Pruning dumps people and debris here. Alioth devours what survives long enough to catch its attention.",
+   "status_pre_doomsday": "intact",
+   "status_note": "Cassandra Nova was killed when her Time Ripper failed (Deadpool & Wolverine); the Void persists.",
+   "signature": "Wreckage beneath violet clouds",
+   "notable_residents": [
+    "laura",
+    "remy-lebeau"
+   ]
+  },
+  {
+   "id": "quantum-realm",
+   "name": "Quantum Realm",
+   "designation": "Subatomic realm",
+   "kind": "realm",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "ant-man",
+   "titles": [
+    "ant-man",
+    "ant-man-and-the-wasp",
+    "avengers-endgame",
+    "ant-man-and-the-wasp-quantumania"
+   ],
+   "description": "Time can pass differently here than on Earth. The Avengers exploit that difference, while Kang tries to escape the civilization he has conquered.",
+   "status_pre_doomsday": "intact",
+   "status_note": "Kang vanishes into his engine core.",
+   "signature": "Subatomic cities strange skies",
+   "notable_residents": [
+    "kang"
+   ]
+  },
+  {
+   "id": "branch-2012",
+   "name": "The Tesseract escape",
+   "designation": "New York • 2012",
+   "kind": "branch",
+   "branches_from": "earth-616",
+   "branch_year": 2012,
+   "first_title": "avengers-endgame",
+   "titles": [
+    "avengers-endgame",
+    "loki-s1"
+   ],
+   "description": "The Avengers’ botched handoff puts the cube within Loki’s reach. His escape separates his story from the Loki who dies aboard the Asgardian ship.",
+   "status_pre_doomsday": "pruned",
+   "status_note": "The TVA resets the branch but keeps Loki.",
+   "signature": "Blue flash fallen briefcase",
+   "notable_residents": [
+    "loki"
+   ]
+  },
+  {
+   "id": "branch-2014",
+   "name": "Thanos leaves the past",
+   "designation": "Morag • 2014",
+   "kind": "branch",
+   "branches_from": "earth-616",
+   "branch_year": 2014,
+   "first_title": "avengers-endgame",
+   "titles": [
+    "avengers-endgame"
+   ],
+   "description": "Two Nebulas share a connection across time. Thanos sees his own future and takes his forces out of their era.",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Thanos and his 2014 army jumped forward and died in 2023; 2014 Gamora survives in the present as a Ravager.",
+   "signature": "Two Nebulas one network",
+   "notable_residents": []
+  },
+  {
+   "id": "branch-steve",
+   "name": "Steve and Peggy’s dance",
+   "designation": "Washington • 1949",
+   "kind": "branch",
+   "branches_from": "earth-616",
+   "branch_year": 1949,
+   "first_title": "avengers-endgame",
+   "titles": [
+    "avengers-endgame"
+   ],
+   "description": "Steve stays for the life he missed. This map follows the directors’ branch interpretation; the writers proposed a loop instead.",
+   "status_pre_doomsday": "unknown",
+   "status_note": "In the Avengers Endgame: Encore cut, Loki in TVA uniform knocks during the dance and offers to help Steve and Peggy.",
+   "signature": "A record still spinning",
+   "notable_residents": [
+    "steve-rogers",
+    "peggy-carter",
+    "loki"
+   ]
+  },
+  {
+   "id": "what-if",
+   "name": "The Watcher’s worlds",
+   "designation": "Multiple alternate Earths",
+   "kind": "universe",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "what-if-s1",
+   "titles": [
+    "what-if-s1",
+    "what-if-s2",
+    "what-if-s3",
+    "marvel-zombies"
+   ],
+   "description": "Each story starts with a different choice or accident. The Watcher can look across these realities and sometimes brings their heroes together.",
+   "status_pre_doomsday": "mixed",
+   "status_note": "Some worlds perish while others survive or are rebuilt.",
+   "signature": "Prismatic windows between stories",
+   "notable_residents": []
+  },
+  {
+   "id": "other",
+   "name": "Other realities",
+   "designation": "Multiple • unnumbered",
+   "kind": "universe",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "doctor-strange",
+   "titles": [
+    "doctor-strange",
+    "doctor-strange-in-the-multiverse-of-madness",
+    "deadpool-and-wolverine"
+   ],
+   "description": "A shared marker for fleeting worlds without their own map entries. It does not imply that these places share a history.",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Individual fates vary.",
+   "signature": "Glimpses through moving portals",
+   "notable_residents": []
+  },
+  {
+   "id": "apocalypse-branches",
+   "name": "Sylvie’s refuges",
+   "designation": "Multiple apocalypse sites",
+   "kind": "branch",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "loki-s1",
+   "titles": [
+    "loki-s1",
+    "loki-s2"
+   ],
+   "description": "A doomed population cannot carry news of a visitor into the future. Sylvie uses disasters like the Alabama hurricane and Lamentis to evade detection.",
+   "status_pre_doomsday": "mixed",
+   "status_note": "Doomed moments scattered across the Sacred Timeline (Roxxcart 2050, Lamentis-1 2077, etc.), not one alternate Earth.",
+   "signature": "Storm aisles falling moons",
+   "notable_residents": [
+    "sylvie"
+   ]
+  },
+  {
+   "id": "sinister-strange",
+   "name": "Sinister Strange’s ruins",
+   "designation": "Unnumbered incursion world",
+   "kind": "universe",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "doctor-strange-in-the-multiverse-of-madness",
+   "titles": [
+    "doctor-strange-in-the-multiverse-of-madness"
+   ],
+   "description": "Buildings drift apart around a lonely Sanctum. Its Strange survived long enough to see what dreamwalking cost him.",
+   "status_pre_doomsday": "dying",
+   "status_note": "An incursion has devastated this reality; no recovery is shown.",
+   "signature": "Broken skyline floating debris",
+   "notable_residents": []
+  },
+  {
+   "id": "earth-617",
+   "name": "Defender Strange’s Earth",
+   "designation": "Earth-617",
+   "kind": "universe",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "doctor-strange-in-the-multiverse-of-madness",
+   "titles": [
+    "doctor-strange-in-the-multiverse-of-madness"
+   ],
+   "description": "This Strange travels with America to find the Book of Vishanti. The designation comes from director commentary, not an on-screen title.",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Defender Strange dies away from home.",
+   "signature": "Blue magic star portals",
+   "notable_residents": []
+  },
+  {
+   "id": "monica-world",
+   "name": "Monica’s landing",
+   "designation": "Unconfirmed mutant Earth",
+   "kind": "universe",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "the-marvels",
+   "titles": [
+    "the-marvels"
+   ],
+   "description": "Monica wakes to a version of her mother who does not recognize her. Beast mentions Charles, but the scene supplies no Earth number.",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Mapped separately because Beast alone does not establish Earth-10005.",
+   "signature": "White laboratory familiar faces",
+   "notable_residents": [
+    "hank-mccoy"
+   ]
+  },
+  {
+   "id": "worst-wolverine",
+   "name": "The worst Wolverine’s home",
+   "designation": "Unnumbered mutant Earth",
+   "kind": "universe",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "deadpool-and-wolverine",
+   "titles": [
+    "deadpool-and-wolverine"
+   ],
+   "description": "Logan was away when his X-Men were killed. His violent response turned the world against him before Wade arrived.",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Its Wolverine now lives on Earth-10005.",
+   "signature": "An empty team uniform",
+   "notable_residents": [
+    "logan-dw"
+   ]
+  },
+  {
+   "id": "utopian-parallel",
+   "name": "Utopian Parallel",
+   "designation": "America’s home",
+   "kind": "universe",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "doctor-strange-in-the-multiverse-of-madness",
+   "titles": [
+    "doctor-strange-in-the-multiverse-of-madness"
+   ],
+   "description": "A frightened America opens a portal that takes her mothers away. Her ability carries her from one reality to another without a device.",
+   "status_pre_doomsday": "unknown",
+   "status_note": "America has not found her mothers.",
+   "signature": "Flowers beneath star portals",
+   "notable_residents": [
+    "america-chavez"
+   ]
+  },
+  {
+   "id": "citadel",
+   "name": "Citadel at the End of Time",
+   "designation": "Beyond Alioth",
+   "kind": "outside-time",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "loki-s1",
+   "titles": [
+    "loki-s1",
+    "loki-s2"
+   ],
+   "description": "He Who Remains watches the timeline from beyond the Void. Here Sylvie and Loki learn who built the TVA and why.",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Loki takes responsibility for the branches after the Loom fails.",
+   "signature": "Black stone golden fractures",
+   "notable_residents": [
+    "he-who-remains"
+   ]
+  },
+  {
+   "id": "kang-arena",
+   "name": "Council of Kangs",
+   "designation": "Unnumbered assembly arena",
+   "kind": "realm",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "ant-man-and-the-wasp-quantumania",
+   "titles": [
+    "ant-man-and-the-wasp-quantumania"
+   ],
+   "description": "Variants gather in a vast arena after news reaches them about the exile. The film does not locate the stadium on a particular Earth or at the Citadel.",
+   "status_pre_doomsday": "unknown",
+   "status_note": "The council calls its members together.",
+   "signature": "Crowded tiers blue portals",
+   "notable_residents": [
+    "kang"
+   ]
+  },
+  {
+   "id": "dark-dimension",
+   "name": "Dark Dimension",
+   "designation": "Dormammu’s domain",
+   "kind": "realm",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "doctor-strange",
+   "titles": [
+    "doctor-strange",
+    "doctor-strange-in-the-multiverse-of-madness"
+   ],
+   "description": "Dormammu rules a dimension beyond conventional time. Strange brings a repeating moment into it to force a bargain.",
+   "status_pre_doomsday": "intact",
+   "status_note": "Clea opens a route back while seeking help with an incursion.",
+   "signature": "Floating worlds violet fire",
+   "notable_residents": [
+    "dormammu"
+   ]
+  },
+  {
+   "id": "mirror-dimension",
+   "name": "Mirror Dimension",
+   "designation": "Reflected space",
+   "kind": "realm",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "doctor-strange",
+   "titles": [
+    "doctor-strange",
+    "spider-man-no-way-home",
+    "doctor-strange-in-the-multiverse-of-madness",
+    "spider-man-brand-new-day"
+   ],
+   "description": "Sorcerers fold a reflection of the physical world around themselves. Peter learns that geometry can be as useful here as magic.",
+   "status_pre_doomsday": "intact",
+   "status_note": "In the Brand New Day extended cut, Strange bursts out of a mirror into the Sanctum to warn Wong the multiverse is collapsing.",
+   "signature": "Folding streets fractal glass",
+   "notable_residents": []
+  },
+  {
+   "id": "noor-dimension",
+   "name": "Noor Dimension",
+   "designation": "Beyond the Veil",
+   "kind": "realm",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "ms-marvel",
+   "titles": [
+    "ms-marvel"
+   ],
+   "description": "The Clandestines want to return to the dimension that exiled them. Tearing open the Veil risks spilling their world into Kamala’s.",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Najma closes the breach in Karachi.",
+   "signature": "Hard light thin veil",
+   "notable_residents": []
+  },
+  {
+   "id": "ta-lo",
+   "name": "Ta Lo",
+   "designation": "Hidden dimension",
+   "kind": "realm",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "shang-chi",
+   "titles": [
+    "shang-chi"
+   ],
+   "description": "A shifting forest conceals the path to Ying Li’s homeland. The village guards a gate that imprisons the Dweller-in-Darkness.",
+   "status_pre_doomsday": "intact",
+   "status_note": "The Great Protector helps repel the escaped threat.",
+   "signature": "Bamboo paths dragon scales",
+   "notable_residents": []
+  },
+  {
+   "id": "earth-1127",
+   "name": "The TVA’s first alert",
+   "designation": "Earth-1127",
+   "kind": "universe",
+   "branches_from": null,
+   "branch_year": null,
+   "first_title": "avengers-endgame",
+   "titles": [
+    "avengers-endgame"
+   ],
+   "description": "The Encore monitors pair this world with the mutant timeline. The alert tells us little about the people living there.",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Seen on a TVA monitor in the Endgame Encore cut locked in an incursion with Earth-10005; whose world it is remains unrevealed.",
+   "signature": "Red warning converging worlds",
+   "notable_residents": []
+  }
+ ],
+ "sources": [
+  {
+   "title": "Captain America: The First Avenger - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
+  },
+  {
+   "title": "X-Men: Days of Future Past - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/X-Men:_Days_of_Future_Past"
+  },
+  {
+   "title": "Ant-Man (film) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ant-Man_(film)"
+  },
+  {
+   "title": "Doctor Strange (2016 film) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
+  },
+  {
+   "title": "Avengers: Infinity War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Avengers:_Infinity_War"
+  },
+  {
+   "title": "Ant-Man and the Wasp - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp"
+  },
+  {
+   "title": "Captain Marvel (film) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Captain_Marvel_(film)"
+  },
+  {
+   "title": "Avengers: Endgame - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+  },
+  {
+   "title": "WandaVision - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/WandaVision"
+  },
+  {
+   "title": "Loki season 1 - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Loki_season_1"
+  },
+  {
+   "title": "Shang-Chi and the Legend of the Ten Rings - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings"
+  },
+  {
+   "title": "Venom: Let There Be Carnage - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Venom:_Let_There_Be_Carnage"
+  },
+  {
+   "title": "What If... the Watcher Broke His Oath? - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/What_If..._the_Watcher_Broke_His_Oath%3F"
+  },
+  {
+   "title": "Spider-Man: No Way Home - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home"
+  },
+  {
+   "title": "Morbius (film) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Morbius_(film)"
+  },
+  {
+   "title": "Doctor Strange in the Multiverse of Madness - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
+  },
+  {
+   "title": "Ms. Marvel (miniseries) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ms._Marvel_(miniseries)"
+  },
+  {
+   "title": "Ant-Man and the Wasp: Quantumania - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp:_Quantumania"
+  },
+  {
+   "title": "Loki season 2 - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Loki_season_2"
+  },
+  {
+   "title": "The Marvels - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Marvels"
+  },
+  {
+   "title": "What If...? season 2 - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/What_If..._Strange_Supreme_Intervened%3F"
+  },
+  {
+   "title": "Deadpool & Wolverine - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
+  },
+  {
+   "title": "Agatha All Along - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)"
+  },
+  {
+   "title": "What If...? season 3 - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/What_If..._What_If%3F"
+  },
+  {
+   "title": "Thunderbolts* - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thunderbolts*"
+  },
+  {
+   "title": "The Fantastic Four: First Steps - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps"
+  },
+  {
+   "title": "Spider-Man: Brand New Day - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day"
+  },
+  {
+   "title": "Multiverse (Marvel Cinematic Universe) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Multiverse_(Marvel_Cinematic_Universe)"
+  },
+  {
+   "title": "Deadpool 2 - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Deadpool_2"
+  },
+  {
+   "title": "Logan (film) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Logan_(film)"
+  },
+  {
+   "title": "Defender Strange | Marvel Cinematic Universe Wiki - Fandom",
+   "url": "https://marvelcinematicuniverse.fandom.com/wiki/Defender_Strange"
+  },
+  {
+   "title": "Earth-TRN954",
+   "url": "https://marvel.fandom.com/wiki/Earth-TRN954"
+  },
+  {
+   "title": "Why Isn’t THE MARVELS on the MCU’s AVENGERS: DOOMSDAY Watch List?",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/why-isn-t-marvels-mcu-174555142.html"
+  },
+  {
+   "title": "What Year Does FANTASTIC FOUR: FIRST STEPS Take Place? Director Matt Shakman Talks About MCU Timeline",
+   "url": "https://geektyrant.com/news/what-year-does-fantastic-four-first-steps-take-place-director-matt-shakman-clears-up-the-mcu-timeline-confusion"
+  },
+  {
+   "title": "Marvel Cinematic Universe timeline - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline"
+  },
+  {
+   "title": "The Steve Rogers Timeline, Mapped: Endgame to Doomsday",
+   "url": "https://thesacredtimeline.com/guides/steve-rogers-timeline-map"
+  },
+  {
+   "title": "Utopian Parallel",
+   "url": "https://marvelcinematicuniverse.fandom.com/wiki/Utopian_Parallel"
+  },
+  {
+   "title": "How The New ‘Avengers Endgame: Encore’ Post-Credit Scenes Tease ‘Avengers: Doomsday’",
+   "url": "https://deadline.com/lists/new-scenes-avengers-endgame-encore-post-credit-doomsday/"
+  },
+  {
+   "title": "Spider-Man: Brand New Day extended cut debuts new tie-ins to Avengers: Doomsday and X-Men",
+   "url": "https://ew.com/avengers-doomsday-x-men-post-credits-scenes-spider-man-brand-new-day-extended-cut-12295922"
+  },
+  {
+   "title": "Wolverine | Marvel Cinematic Universe Wiki | Fandommarvelcinematicuniverse.fandom.com › wiki › Wolverine",
+   "url": "https://marvelcinematicuniverse.fandom.com/wiki/Wolverine"
+  },
+  {
+   "title": "Residents",
+   "url": "https://marvel.fandom.com/wiki/Earth-688B"
+  },
+  {
+   "title": "Avengers: Endgame Script Confirms Old Captain America’s Age and the Year He Returned to Peggy",
+   "url": "https://comicbook.com/marvel/news/avengers-endgame-script-confirms-old-captain-america-age-year-steve-rogers-time-travel-returned-peggy-carter/"
+  },
+  {
+   "title": "Ms. Marvel (Kamala Khan) On Screen Powers, Enemies ...",
+   "url": "https://www.marvel.com/characters/ms-marvel-kamala-khan/on-screen"
+  },
+  {
+   "title": "Earth-120703 | Marvel Database - Fandom",
+   "url": "https://marvel.fandom.com/wiki/Earth-120703"
+  },
+  {
+   "title": "The Marvel Multiverse",
+   "url": "https://www.fun.com/blog/p-998-the-marvel-multiverse.aspx"
+  },
+  {
+   "title": "VisionQuest Post-Credits Scene Brings Back Wanda",
+   "url": "https://popculturepit.com/visionquest-finale-post-credits-wanda-returns/"
+  },
+  {
+   "title": "‘Avengers: Endgame Encore’ Post-Credits Scene Gave Every Marvel Universe a Number, and Most of Them Are Doomed",
+   "url": "https://www.comicbasics.com/avengers-endgame-encore-post-credits-scene-gave-every-marvel-universe-a-number-and-most-of-them-are-doomed/"
+  },
+  {
+   "title": "Citadel at the End of Time | Marvel Cinematic Universe Wiki | Fandom",
+   "url": "https://marvelcinematicuniverse.fandom.com/wiki/Citadel_at_the_End_of_Time"
+  },
+  {
+   "title": "'Ant-Man and the Wasp: Quantumania': Easter Eggs, Details You Missed - Business Insider",
+   "url": "https://www.businessinsider.com/ant-man-and-the-wasp-quantumania-details-easter-eggs-missed-2023-2"
+  }
+ ]
+}

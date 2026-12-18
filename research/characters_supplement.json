@@ -1,0 +1,799 @@
+{
+  "items": [
+    {
+      "id": "wenwu",
+      "name": "Wenwu",
+      "real_name": "Xu Wenwu",
+      "actor": "Tony Leung",
+      "home_universe": "earth-616",
+      "species": "Enhanced Human",
+      "teams": [
+        "ten-rings"
+      ],
+      "category": "villain",
+      "status_pre_doomsday": "dead",
+      "status_note": "Soul consumed by the Dweller-in-Darkness in Ta Lo after passing the Ten Rings to Shang-Chi.",
+      "first_title": "shang-chi",
+      "titles": [
+        "shang-chi"
+      ],
+      "powers": [
+        "Mystical Ten Rings energy projection and immortality",
+        "Millennia of martial arts mastery",
+        "Warlord tactician"
+      ],
+      "bio": "Founder of the Ten Rings and immortal conqueror for a thousand years, Xu Wenwu set aside his rings for love of Ying Li until rivals murdered her. Deceived by the Dweller-in-Darkness mimicking his late wife's voice, he led his army against Ta Lo before realizing his folly too late. With his final act, he saved Shang-Chi and bestowed the Ten Rings upon his son.",
+      "importance": 4,
+      "links": [
+        {
+          "to": "shang-chi",
+          "type": "family",
+          "note": "Son to whom he passed the Ten Rings"
+        },
+        {
+          "to": "xu-xialing",
+          "type": "family",
+          "note": "Daughter who took over the Ten Rings"
+        },
+        {
+          "to": "razor-fist",
+          "type": "ally",
+          "note": "Loyal Ten Rings field lieutenant"
+        },
+        {
+          "to": "trevor-slattery",
+          "type": "enemy",
+          "note": "Imprisoned Slattery as court jester for faking the Mandarin"
+        },
+        {
+          "to": "aldrich-killian",
+          "type": "enemy",
+          "note": "Resented Killian's fake Mandarin stunt"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "ikaris",
+      "name": "Ikaris",
+      "real_name": "Ikaris",
+      "actor": "Richard Madden",
+      "home_universe": "earth-616",
+      "species": "Eternal",
+      "teams": [
+        "eternals"
+      ],
+      "category": "antihero",
+      "status_pre_doomsday": "dead",
+      "status_note": "Flew into the Sun out of guilt after failing to stop the Eternals from aborting Tiamut's Emergence.",
+      "first_title": "eternals",
+      "titles": [
+        "eternals"
+      ],
+      "powers": [
+        "Cosmic energy eye beams",
+        "Flight",
+        "Superhuman strength and durability",
+        "Immortality"
+      ],
+      "bio": "The strongest tactical warrior among Earth's Eternals and Sersi's husband for millennia, Ikaris stayed fanatically loyal to Arishem's directive to let Tiamut's Emergence destroy Earth. He murdered Ajak and betrayed his teammates to protect the mission, only to break down when faced with killing Sersi. Overwhelmed by remorse after the Emergence was halted, he flew straight into the Sun.",
+      "importance": 4,
+      "links": [
+        {
+          "to": "sersi",
+          "type": "romance",
+          "note": "Former wife he could not bring himself to kill"
+        },
+        {
+          "to": "ajak",
+          "type": "killed",
+          "note": "Fed Ajak to Deviants to protect the Emergence"
+        },
+        {
+          "to": "arishem",
+          "type": "creator",
+          "note": "Celestial creator whose mission he obeyed"
+        },
+        {
+          "to": "thena",
+          "type": "team",
+          "note": "Fellow Eternal he fought during the Emergence"
+        },
+        {
+          "to": "kro",
+          "type": "enemy",
+          "note": "Deviant leader he used to eliminate Ajak"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "gamora-2014",
+      "name": "Gamora (2014)",
+      "real_name": "Gamora Zen Whoberi Ben Titan",
+      "actor": "Zoe Saldaña",
+      "home_universe": "branch-2014",
+      "species": "Zehoberei",
+      "teams": [
+        "guardians"
+      ],
+      "category": "variant",
+      "status_pre_doomsday": "alive",
+      "status_note": "Living freely with Stakar Ogord's Ravager clan after helping the Guardians save Rocket in Vol. 3.",
+      "first_title": "avengers-endgame",
+      "titles": [
+        "avengers-endgame",
+        "guardians-of-the-galaxy-vol-3"
+      ],
+      "powers": [
+        "Master assassin and swordswoman",
+        "Cybernetically enhanced strength and agility",
+        "Tactical combatant"
+      ],
+      "bio": "Displaced from 2014 when her Thanos invaded Earth-616 in 2023, this younger Gamora never met Peter Quill or joined the Guardians—yet still defected against Thanos after Nebula showed her their future bond. Vanishing after the Battle of Earth, she found a rough-edged family among the Ravagers. Reluctantly hired by Nebula to help rescue Rocket from the High Evolutionary, she made peace with Quill's grief and returned home to her Ravager crew.",
+      "importance": 4,
+      "links": [
+        {
+          "to": "gamora",
+          "type": "variant",
+          "note": "Earth-616 counterpart sacrificed on Vormir"
+        },
+        {
+          "to": "nebula",
+          "type": "family",
+          "note": "Adoptive sister who convinced her to defect"
+        },
+        {
+          "to": "thanos-2014",
+          "type": "family",
+          "note": "2014 adoptive father she turned against"
+        },
+        {
+          "to": "peter-quill",
+          "type": "ally",
+          "note": "Loved her 616 self; parted on peaceful terms"
+        },
+        {
+          "to": "rocket",
+          "type": "ally",
+          "note": "Helped rescue Rocket from the High Evolutionary"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "earth-616",
+          "title": "avengers-endgame",
+          "note": "Traveled from 2014 branch to 2023 aboard Sanctuary II"
+        }
+      ]
+    },
+    {
+      "id": "clea",
+      "name": "Clea",
+      "real_name": "Clea",
+      "actor": "Charlize Theron",
+      "home_universe": "dark-dimension",
+      "species": "Faltine / Human Hybrid",
+      "teams": [],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Recruited Doctor Strange in New York to fix a multiversal incursion he caused, leading him into the Dark Dimension.",
+      "first_title": "doctor-strange-in-the-multiverse-of-madness",
+      "titles": [
+        "doctor-strange-in-the-multiverse-of-madness"
+      ],
+      "powers": [
+        "Dark Dimension sorcery",
+        "Interdimensional portal slicing",
+        "Mystic blade mastery"
+      ],
+      "bio": "A formidable sorceress hailing from the Dark Dimension, Clea sliced open a glowing rift on a Manhattan street to confront Stephen Strange shortly after he awakened a third eye from using the Darkhold. Warning that Strange's multiversal dreamwalking triggered an incursion, she challenged him to help repair reality and led him straight into the Dark Dimension.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "stephen-strange",
+          "type": "ally",
+          "note": "Recruited Strange to stop an incursion"
+        },
+        {
+          "to": "dormammu",
+          "type": "family",
+          "note": "Tied to the Dark Dimension Dormammu rules"
+        },
+        {
+          "to": "wong",
+          "type": "ally",
+          "note": "Fellow mystic guardian of dimensional balance"
+        },
+        {
+          "to": "america-chavez",
+          "type": "ally",
+          "note": "Multiversal traveler whose crisis preceded Clea's arrival"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "earth-616",
+          "title": "doctor-strange-in-the-multiverse-of-madness",
+          "note": "Sliced open a portal from the Dark Dimension to recruit Strange"
+        }
+      ]
+    },
+    {
+      "id": "christine-palmer",
+      "name": "Christine Palmer",
+      "real_name": "Dr. Christine Palmer",
+      "actor": "Rachel McAdams",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Happily married on Earth-616 after making peace with Stephen Strange at her wedding.",
+      "first_title": "doctor-strange",
+      "titles": [
+        "doctor-strange",
+        "doctor-strange-in-the-multiverse-of-madness"
+      ],
+      "powers": [
+        "Master emergency surgeon",
+        "Medical crisis triage"
+      ],
+      "bio": "A gifted Metro-General Hospital surgeon and Stephen Strange's former colleague and love interest, Christine tried to support Strange after his career-ending crash before his bitterness drove her away. She later saved his life during his astral battle with Kaecilius's Zealots. Years afterward, she moved on and married Charlie, giving Strange the closure he needed—even as he confronted her Earth-838 variant across the multiverse.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "stephen-strange",
+          "type": "romance",
+          "note": "Former lover and lifelong confidante"
+        },
+        {
+          "to": "christine-palmer-838",
+          "type": "variant",
+          "note": "Earth-838 Baxter Foundation scientist variant"
+        },
+        {
+          "to": "wong",
+          "type": "ally",
+          "note": "Attended her wedding alongside Strange"
+        },
+        {
+          "to": "kaecilius",
+          "type": "enemy",
+          "note": "Treated Strange after his clash with Kaecilius's Zealots"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "miek",
+      "name": "Miek",
+      "real_name": "Miek",
+      "actor": "Stephen Murdoch",
+      "home_universe": "earth-616",
+      "species": "Sakaaran Insectoid",
+      "teams": [
+        "revengers",
+        "asgard"
+      ],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Serving as King Valkyrie's suited executive assistant and councilor in New Asgard.",
+      "first_title": "thor-ragnarok",
+      "titles": [
+        "thor-ragnarok",
+        "avengers-endgame",
+        "thor-love-and-thunder"
+      ],
+      "powers": [
+        "Bladed cybernetic exo-suit",
+        "Gladiator combat skills",
+        "Administrative efficiency"
+      ],
+      "bio": "An insectoid gladiator from Sakaar and Korg's inseparable companion, Miek joined Thor's Revengers revolution to escape the Grandmaster and evacuate Asgard. Surviving Thanos's ambush and fighting in the Battle of Earth, Miek settled in New Asgard, trading battle armor for sharp business attire as King Valkyrie's indispensable executive assistant.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "korg",
+          "type": "ally",
+          "note": "Best friend and fellow Sakaaran gladiator"
+        },
+        {
+          "to": "thor",
+          "type": "team",
+          "note": "Fought alongside Thor from Sakaar to Earth"
+        },
+        {
+          "to": "valkyrie",
+          "type": "ally",
+          "note": "Executive assistant to King Valkyrie in New Asgard"
+        },
+        {
+          "to": "grandmaster",
+          "type": "enemy",
+          "note": "Rebelled against the Grandmaster's arena"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "ayo",
+      "name": "Ayo",
+      "real_name": "Ayo",
+      "actor": "Florence Kasumba",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "wakanda"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Serving as General of Wakanda's Dora Milaje following Okoye's dismissal and the Talokan war.",
+      "first_title": "captain-america-civil-war",
+      "titles": [
+        "captain-america-civil-war",
+        "black-panther",
+        "avengers-infinity-war",
+        "the-falcon-and-the-winter-soldier",
+        "black-panther-wakanda-forever"
+      ],
+      "powers": [
+        "Master vibranium spear fighter",
+        "Dora Milaje tactical command",
+        "Deprogramming expertise"
+      ],
+      "bio": "Second-in-command and later General of Wakanda's elite Dora Milaje, Ayo fiercely defended Wakanda through Killmonger's coup, Thanos's invasion, and Namor's attack. She personally helped Bucky Barnes break free of his Hydra trigger words in Wakanda before later tracking Helmut Zemo across Europe to deliver him to the Raft. Deeply devoted to her partner Aneka, she now leads the Dora Milaje into Wakanda's new era.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "aneka",
+          "type": "romance",
+          "note": "Romantic partner and fellow Dora Milaje warrior"
+        },
+        {
+          "to": "okoye",
+          "type": "ally",
+          "note": "Succeeded Okoye as General of the Dora Milaje"
+        },
+        {
+          "to": "bucky-barnes",
+          "type": "ally",
+          "note": "Helped break Bucky's Hydra brainwashing"
+        },
+        {
+          "to": "shuri",
+          "type": "ally",
+          "note": "Fought beside Shuri against Talokan"
+        },
+        {
+          "to": "helmut-zemo",
+          "type": "enemy",
+          "note": "Captured Zemo in Sokovia for the Raft"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "aneka",
+      "name": "Aneka",
+      "real_name": "Aneka",
+      "actor": "Michaela Coel",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "wakanda"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Active Wakandan warrior and Midnight Angel armor pilot alongside Okoye and Ayo.",
+      "first_title": "black-panther-wakanda-forever",
+      "titles": [
+        "black-panther-wakanda-forever"
+      ],
+      "powers": [
+        "Midnight Angel vibranium flight armor",
+        "Dual combat blades",
+        "Dora Milaje martial arts mastery"
+      ],
+      "bio": "An elite Dora Milaje combat instructor unafraid to question tradition, Aneka favored twin daggers over the standard vibranium spear and pushed for newer tactics to defend Wakanda. Alongside Okoye, she donned Shuri's experimental Midnight Angel armor during the sea battle against Namor's Talokan warriors, proving indispensable to Wakanda's defense.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "ayo",
+          "type": "romance",
+          "note": "Romantic partner and Dora Milaje general"
+        },
+        {
+          "to": "okoye",
+          "type": "team",
+          "note": "Co-piloted the Midnight Angel armor with Okoye"
+        },
+        {
+          "to": "shuri",
+          "type": "ally",
+          "note": "Wore Shuri's Midnight Angel suit into battle"
+        },
+        {
+          "to": "namor",
+          "type": "enemy",
+          "note": "Fought Namor's Talokan forces at sea"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "razor-fist",
+      "name": "Razor Fist",
+      "real_name": "Mattias",
+      "actor": "Florian Munteanu",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "ten-rings"
+      ],
+      "category": "antihero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Serving as Xu Xialing's right-hand lieutenant in the reorganized Ten Rings.",
+      "first_title": "shang-chi",
+      "titles": [
+        "shang-chi"
+      ],
+      "powers": [
+        "Prosthetic machete-blade arm (upgraded with dragon-scale blade)",
+        "Heavy close-quarters combat"
+      ],
+      "bio": "A towering Romanian-born enforcer raised by Wenwu's Ten Rings, Razor Fist ambushed Shang-Chi on a San Francisco bus to steal his mother's pendant before leading ground troops into Ta Lo. When the soul-eating Dweller-in-Darkness broke loose, he rallied the Ten Rings to fight alongside Ta Lo's defenders using dragon-scale weapons, later pledging loyalty to Xu Xialing as the organization's new leader.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "wenwu",
+          "type": "ally",
+          "note": "Former Ten Rings master who raised him"
+        },
+        {
+          "to": "xu-xialing",
+          "type": "ally",
+          "note": "Current Ten Rings leader he serves"
+        },
+        {
+          "to": "shang-chi",
+          "type": "enemy",
+          "note": "Fought on a San Francisco bus; allied in Ta Lo"
+        },
+        {
+          "to": "trevor-slattery",
+          "type": "ally",
+          "note": "Fought on the same side during the Ta Lo defense"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "hercules",
+      "name": "Hercules",
+      "real_name": "Hercules",
+      "actor": "Brett Goldstein",
+      "home_universe": "earth-616",
+      "species": "Olympian God",
+      "teams": [],
+      "category": "antihero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Dispatched by Zeus from Omnipotence City to hunt down Thor and restore mortal fear of the gods.",
+      "first_title": "thor-love-and-thunder",
+      "titles": [
+        "thor-love-and-thunder"
+      ],
+      "powers": [
+        "Olympian superhuman strength and durability",
+        "Divine combat mastery",
+        "Immortality"
+      ],
+      "bio": "The formidable Olympian demigod son of Zeus, Hercules was summoned in Omnipotence City after Thor humiliated his father and stole the Thunderbolt. Accepting Zeus's command without hesitation, Hercules set out to track down the God of Thunder and remind mortals why they once feared the pantheons.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "zeus",
+          "type": "family",
+          "note": "Father who ordered him to hunt Thor"
+        },
+        {
+          "to": "thor",
+          "type": "enemy",
+          "note": "Target of his Olympian vendetta"
+        },
+        {
+          "to": "valkyrie",
+          "type": "enemy",
+          "note": "Allied with Thor during the Omnipotence City raid"
+        },
+        {
+          "to": "jane-foster",
+          "type": "enemy",
+          "note": "Fought beside Thor at Omnipotence City"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "ted-man-thing",
+      "name": "Man-Thing",
+      "real_name": "Theodore 'Ted' Sallis",
+      "actor": "Carey Jones",
+      "home_universe": "earth-616",
+      "species": "Swamp Monster (Mutated Human)",
+      "teams": [
+        "midnight-sons"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Free and traveling the woods alongside his best friend Jack Russell after escaping Bloodstone Manor.",
+      "first_title": "werewolf-by-night",
+      "titles": [
+        "werewolf-by-night"
+      ],
+      "powers": [
+        "Corrosive fear-triggered touch ('whatever knows fear burns')",
+        "Immense swamp-matter strength",
+        "Regeneration"
+      ],
+      "bio": "Once a human named Ted Sallis, the gentle yet terrifying swamp creature known as Man-Thing was captured by the Bloodstone cabal and forced into a deadly monster hunt with the Bloodstone gem embedded in his back. Rescued by his close friend Jack Russell and ally Elsa Bloodstone—who calmed him by calling him Ted—Man-Thing incinerated Verussa Bloodstone and escaped back into the wilds with Jack. (Motion capture by Carey Jones; vocalizations by Jeffrey Ford.)",
+      "importance": 3,
+      "links": [
+        {
+          "to": "jack-russell",
+          "type": "ally",
+          "note": "Best friend who infiltrated Bloodstone Manor to free him"
+        },
+        {
+          "to": "elsa-bloodstone",
+          "type": "ally",
+          "note": "Helped rescue Ted from the Bloodstone hunt"
+        },
+        {
+          "to": "wong",
+          "type": "ally",
+          "note": "Connected to the MCU's supernatural corner"
+        },
+        {
+          "to": "stephen-strange",
+          "type": "ally",
+          "note": "Guardian tied to mystical/nexus lore"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "heather-glenn",
+      "name": "Heather Glenn",
+      "real_name": "Dr. Heather Glenn",
+      "actor": "Margarita Levieva",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "villain",
+      "status_pre_doomsday": "alive",
+      "status_note": "Donned Muse's mask and smiled in the mirror at the end of Daredevil: Born Again S2, taking up the killer's mantle.",
+      "first_title": "daredevil-born-again-s1",
+      "titles": [
+        "daredevil-born-again-s1",
+        "daredevil-born-again-s2"
+      ],
+      "powers": [
+        "Clinical psychology and manipulation",
+        "Firearms proficiency"
+      ],
+      "bio": "A New York therapist who dated Matt Murdock and counseled both Wilson and Vanessa Fisk, Heather Glenn unknowingly treated serial killer Bastian Cooper (Muse) until he attacked her in her office. After shooting Muse dead during Daredevil's rescue, Heather was left deeply scarred and grew increasingly hostile toward vigilantes—serving in Mayor Fisk's orbit before her festering rage culminated in her putting on Muse's mask in the Season 2 finale.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "matt-murdock",
+          "type": "romance",
+          "note": "Former girlfriend fractured by his Daredevil secret"
+        },
+        {
+          "to": "bastian-cooper",
+          "type": "killed",
+          "note": "Shot the original Muse dead; later claimed his mask"
+        },
+        {
+          "to": "wilson-fisk",
+          "type": "ally",
+          "note": "Counseled Fisk and was drawn into his mayoral circle"
+        },
+        {
+          "to": "vanessa-fisk",
+          "type": "ally",
+          "note": "Couples therapy client alongside Wilson"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "danny-rand",
+      "name": "Iron Fist",
+      "real_name": "Daniel 'Danny' Rand",
+      "actor": "Finn Jones",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "defenders"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Canonical Earth-616 Defender traveling abroad since Iron Fist S2; confirmed returning in Daredevil: Born Again S3 (2027).",
+      "first_title": "iron-fist",
+      "titles": [
+        "iron-fist",
+        "the-defenders",
+        "luke-cage"
+      ],
+      "powers": [
+        "Mystical Iron Fist chi strike",
+        "K'un-Lun martial arts mastery",
+        "Chi-infused weaponry"
+      ],
+      "bio": "Billionaire heir to Rand Enterprises who survived a Himalayan plane crash and trained in the mystical city of K'un-Lun to claim the mantle of the Immortal Iron Fist, Danny Rand returned to New York to battle the Hand alongside Daredevil, Jessica Jones, and Luke Cage as the Defenders. After passing his Iron Fist power to Colleen Wing and discovering a new way to channel chi through twin guns abroad, Danny is officially integrated into the MCU Sacred Timeline and set to reunite with the Defenders in Daredevil: Born Again Season 3.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "matt-murdock",
+          "type": "team",
+          "note": "Fellow Defender in the battle against the Hand"
+        },
+        {
+          "to": "luke-cage",
+          "type": "team",
+          "note": "Close friend and Defenders partner"
+        },
+        {
+          "to": "jessica-jones",
+          "type": "team",
+          "note": "Fellow Defender in New York"
+        },
+        {
+          "to": "wilson-fisk",
+          "type": "enemy",
+          "note": "New York crime threat opposing the Defenders"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "mortimer-toynbee",
+      "name": "Toad",
+      "real_name": "Mortimer Toynbee",
+      "actor": "Ray Park",
+      "home_universe": "earth-10005",
+      "species": "Mutant",
+      "teams": [
+        "brotherhood"
+      ],
+      "category": "villain",
+      "status_pre_doomsday": "unknown",
+      "status_note": "Blasted by Storm in X-Men (2000); a pruned variant served Cassandra Nova in the Void during Deadpool & Wolverine.",
+      "first_title": "x-men",
+      "titles": [
+        "x-men",
+        "x-men-days-of-future-past",
+        "deadpool-and-wolverine"
+      ],
+      "powers": [
+        "Elongated prehensile tongue",
+        "Superhuman leaping and wall-crawling",
+        "Adhesive mucus spit"
+      ],
+      "bio": "An agile, amphibian-like mutant serving Magneto's Brotherhood of Mutants, Mortimer Toynbee helped abduct Senator Kelly and fought the X-Men at the Statue of Liberty before Storm struck him with lightning. In the revised timeline, a younger Toad (Evan Jonigkeit) was rescued from Vietnam by Mystique, while a TVA-pruned variant (Daniel Medina Ramos) resurfaced in the Void as one of Cassandra Nova's henchmen in Deadpool & Wolverine.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "erik-lehnsherr",
+          "type": "ally",
+          "note": "Served Magneto in the Brotherhood of Mutants"
+        },
+        {
+          "to": "cassandra-nova",
+          "type": "ally",
+          "note": "Void variant served as her henchman"
+        },
+        {
+          "to": "wade-wilson",
+          "type": "enemy",
+          "note": "Captured Deadpool and Wolverine in the Void"
+        },
+        {
+          "to": "logan",
+          "type": "enemy",
+          "note": "Clashed with Wolverine in X-Men and the Void"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "void",
+          "title": "deadpool-and-wolverine",
+          "note": "Pruned variant exiled to the Void by the TVA"
+        }
+      ]
+    },
+    {
+      "id": "blurp",
+      "name": "Blurp",
+      "real_name": "Blurp",
+      "actor": "N/A (CGI Creature)",
+      "home_universe": "earth-616",
+      "species": "F'saki",
+      "teams": [
+        "guardians"
+      ],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Living happily on Knowhere as Adam Warlock's loyal companion and mascot of Rocket's new Guardians.",
+      "first_title": "guardians-of-the-galaxy-vol-3",
+      "titles": [
+        "guardians-of-the-galaxy-vol-3"
+      ],
+      "powers": [
+        "Furry alien durability",
+        "Lovable pet instincts"
+      ],
+      "bio": "A furry, wide-eyed F'saki originally belonging to a Ravager whom Adam Warlock accidentally vaporized while interrogating him on Knowhere's trail, Blurp quickly bonded with the remorseful, childlike Adam. Accompanying Adam through the climactic battle against the High Evolutionary, Blurp became an official furry mascot of Rocket's newly formed Guardians of the Galaxy.",
+      "importance": 1,
+      "links": [
+        {
+          "to": "adam-warlock",
+          "type": "ally",
+          "note": "Adopted pet and constant companion"
+        },
+        {
+          "to": "rocket",
+          "type": "team",
+          "note": "Resides with Rocket's new Guardians on Knowhere"
+        },
+        {
+          "to": "groot",
+          "type": "team",
+          "note": "Fellow member of the reformed Guardians"
+        },
+        {
+          "to": "gamora-2014",
+          "type": "ally",
+          "note": "Originally belonged to her Ravager crew"
+        }
+      ],
+      "universe_crossings": []
+    }
+  ],
+  "sources": [
+    {
+      "title": "Daredevil: Born Again season 3 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_3"
+    },
+    {
+      "title": "Iron Fist (TV series) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Iron_Fist_(TV_series)"
+    },
+    {
+      "title": "Finn Jones Calls Iron Fist's Return in Daredevil: Born Again a 'Wonderful Gift' - IGN",
+      "url": "https://www.ign.com/articles/finn-jones-iron-fist-daredevil-born-again-season-3"
+    },
+    {
+      "title": "Toad (Marvel Comics) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Toad_(Marvel_Comics)"
+    },
+    {
+      "title": "List of X-Men film series characters - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_X-Men_film_series_characters"
+    },
+    {
+      "title": "Man-Thing - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Man-Thing"
+    },
+    {
+      "title": "Muse (character) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Muse_(character)"
+    },
+    {
+      "title": "List of Marvel Cinematic Universe film actors (The Multiverse Saga) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_film_actors_(The_Multiverse_Saga)"
+    }
+  ]
+}

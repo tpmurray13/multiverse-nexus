@@ -1,0 +1,6520 @@
+{
+  "items": [
+    {
+      "id": "tony-stark",
+      "name": "Iron Man",
+      "real_name": "Anthony Edward Stark",
+      "actor": "Robert Downey Jr.",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "avengers"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "dead",
+      "status_note": "Died in 2023 using the Stones against Thanos. The AIs in Vision’s Mindspace are not Tony himself.",
+      "first_title": "iron-man",
+      "titles": [
+        "iron-man",
+        "the-incredible-hulk",
+        "iron-man-2",
+        "the-avengers",
+        "iron-man-3",
+        "avengers-age-of-ultron",
+        "captain-america-civil-war",
+        "spider-man-homecoming",
+        "avengers-infinity-war",
+        "avengers-endgame"
+      ],
+      "powers": [
+        "Genius engineer",
+        "Powered armor",
+        "Nanotech suits",
+        "Arc reactor"
+      ],
+      "bio": "Billionaire arms dealer turned armored hero who kicked off the MCU and co-founded the Avengers. His mistakes built Ultron and split the team over the Accords, but he cracked time travel and traded his life for the universe. Note: Robert Downey Jr. now plays Victor von Doom, a separate character.",
+      "importance": 5,
+      "links": [
+        {
+          "to": "pepper-potts",
+          "type": "romance",
+          "note": "wife"
+        },
+        {
+          "to": "morgan-stark",
+          "type": "family",
+          "note": "daughter"
+        },
+        {
+          "to": "howard-stark",
+          "type": "family",
+          "note": "father"
+        },
+        {
+          "to": "steve-rogers",
+          "type": "ally",
+          "note": "friend and rival"
+        },
+        {
+          "to": "peter-parker",
+          "type": "mentor",
+          "note": "protégé"
+        },
+        {
+          "to": "ultron",
+          "type": "creator",
+          "note": "built Ultron"
+        },
+        {
+          "to": "vision",
+          "type": "creator",
+          "note": "co-created"
+        },
+        {
+          "to": "thanos",
+          "type": "killed",
+          "note": "final snap"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "branch-2012",
+          "title": "avengers-endgame",
+          "note": "The 2012 Tesseract handoff failed in Stark Tower."
+        },
+        {
+          "to": "quantum-realm",
+          "title": "avengers-endgame",
+          "note": "Used the Quantum Realm as the Time Heist route, not a separate destination Earth."
+        },
+        {
+          "to": "earth-616",
+          "title": "avengers-endgame",
+          "note": "Jumped back to Camp Lehigh in 1970 for the Space Stone."
+        }
+      ]
+    },
+    {
+      "id": "steve-rogers",
+      "name": "Captain America",
+      "real_name": "Steven Grant Rogers",
+      "actor": "Chris Evans",
+      "home_universe": "earth-616",
+      "species": "Human (super-soldier)",
+      "teams": [
+        "avengers",
+        "shield"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "retired",
+      "status_note": "Passed his shield to Sam after a lifetime with Peggy. The Endgame Encore cut shows Loki at their door during the dance, not Steve’s fate as an old man.",
+      "first_title": "captain-america-the-first-avenger",
+      "titles": [
+        "captain-america-the-first-avenger",
+        "the-avengers",
+        "thor-the-dark-world",
+        "captain-america-the-winter-soldier",
+        "avengers-age-of-ultron",
+        "ant-man",
+        "captain-america-civil-war",
+        "spider-man-homecoming",
+        "avengers-infinity-war",
+        "captain-marvel",
+        "avengers-endgame"
+      ],
+      "powers": [
+        "Super-soldier strength, speed and healing",
+        "Vibranium shield",
+        "Worthy of Mjolnir",
+        "Tactical leader"
+      ],
+      "bio": "A 1940s weakling made into the first super-soldier, frozen in ice and revived to lead the Avengers. He went rogue over the Sokovia Accords to protect Bucky, then led the final stand against Thanos. After returning the stones he stayed in the past to share a life with Peggy Carter.",
+      "importance": 5,
+      "links": [
+        {
+          "to": "peggy-carter",
+          "type": "romance",
+          "note": "lost love"
+        },
+        {
+          "to": "bucky-barnes",
+          "type": "ally",
+          "note": "best friend"
+        },
+        {
+          "to": "sam-wilson",
+          "type": "successor",
+          "note": "gave him the shield"
+        },
+        {
+          "to": "tony-stark",
+          "type": "ally",
+          "note": "friend and rival"
+        },
+        {
+          "to": "johann-schmidt",
+          "type": "enemy",
+          "note": "Red Skull"
+        },
+        {
+          "to": "natasha-romanoff",
+          "type": "ally",
+          "note": "teammate"
+        },
+        {
+          "to": "thanos",
+          "type": "enemy",
+          "note": "Infinity War"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "branch-2012",
+          "title": "avengers-endgame",
+          "note": "Retrieved the Mind Stone in 2012 New York."
+        },
+        {
+          "to": "branch-steve",
+          "title": "avengers-endgame",
+          "note": "Stayed in the past with Peggy"
+        },
+        {
+          "to": "quantum-realm",
+          "title": "avengers-endgame",
+          "note": "Used the Quantum Realm as the Time Heist route, not a separate destination Earth."
+        },
+        {
+          "to": "earth-616",
+          "title": "avengers-endgame",
+          "note": "Jumped to Camp Lehigh in 1970 for Pym particles."
+        },
+        {
+          "to": "branch-2014",
+          "title": "avengers-endgame",
+          "note": "Left to return the Power and Soul Stones to 2014; the handoffs are not shown."
+        },
+        {
+          "to": "other",
+          "title": "avengers-endgame",
+          "note": "Took Mjolnir and the Reality Stone back for the 2013 Asgard stop."
+        }
+      ]
+    },
+    {
+      "id": "thor",
+      "name": "Thor",
+      "real_name": "Thor Odinson",
+      "actor": "Chris Hemsworth",
+      "home_universe": "earth-616",
+      "species": "Asgardian",
+      "teams": [
+        "avengers",
+        "asgard",
+        "revengers",
+        "guardians"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Wandering the cosmos as a protector while raising Gorr's daughter Love (Thor: Love and Thunder).",
+      "first_title": "thor",
+      "titles": [
+        "thor",
+        "the-avengers",
+        "thor-the-dark-world",
+        "avengers-age-of-ultron",
+        "doctor-strange",
+        "thor-ragnarok",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "thor-love-and-thunder"
+      ],
+      "powers": [
+        "God of Thunder: lightning",
+        "Superhuman strength and longevity",
+        "Stormbreaker",
+        "Mjolnir (reforged)"
+      ],
+      "bio": "Arrogant prince humbled into a hero, he lost his father, mother, brother, home and Jane over a decade of tragedy. He failed to stop the Snap, beheaded Thanos too late, then helped win the Endgame battle and handed New Asgard to Valkyrie. He now travels with Love as a father.",
+      "importance": 5,
+      "links": [
+        {
+          "to": "loki-616",
+          "type": "family",
+          "note": "brother"
+        },
+        {
+          "to": "odin",
+          "type": "family",
+          "note": "father"
+        },
+        {
+          "to": "frigga",
+          "type": "family",
+          "note": "mother"
+        },
+        {
+          "to": "hela",
+          "type": "family",
+          "note": "sister and foe"
+        },
+        {
+          "to": "jane-foster",
+          "type": "romance",
+          "note": "great love"
+        },
+        {
+          "to": "valkyrie",
+          "type": "ally",
+          "note": "fellow Revenger"
+        },
+        {
+          "to": "love",
+          "type": "family",
+          "note": "adopted daughter"
+        },
+        {
+          "to": "bruce-banner",
+          "type": "ally",
+          "note": "friend from work"
+        },
+        {
+          "to": "thanos",
+          "type": "killed",
+          "note": "beheaded"
+        },
+        {
+          "to": "gorr",
+          "type": "enemy",
+          "note": "God Butcher"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "other",
+          "title": "avengers-endgame",
+          "note": "Time heist to Asgard, 2013"
+        },
+        {
+          "to": "quantum-realm",
+          "title": "avengers-endgame",
+          "note": "Used the Quantum Realm as the Time Heist route, not a separate destination Earth."
+        },
+        {
+          "to": "other",
+          "title": "thor-love-and-thunder",
+          "note": "Reached Eternity’s realm and agreed to raise Love."
+        }
+      ]
+    },
+    {
+      "id": "bruce-banner",
+      "name": "Hulk",
+      "real_name": "Robert Bruce Banner",
+      "actor": "Mark Ruffalo",
+      "home_universe": "earth-616",
+      "species": "Human (gamma mutate)",
+      "teams": [
+        "avengers",
+        "revengers"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "displaced",
+      "status_note": "After the Hulk incident in Brand New Day, Banner isolated himself underground. Doom took him from the facility in the Endgame Encore footage.",
+      "first_title": "the-incredible-hulk",
+      "titles": [
+        "the-incredible-hulk",
+        "the-avengers",
+        "iron-man-3",
+        "avengers-age-of-ultron",
+        "thor-ragnarok",
+        "avengers-infinity-war",
+        "captain-marvel",
+        "avengers-endgame",
+        "shang-chi",
+        "she-hulk",
+        "spider-man-brand-new-day"
+      ],
+      "powers": [
+        "Hulk transformation: near-limitless strength",
+        "Genius scientist",
+        "Gamma resistance"
+      ],
+      "bio": "A gamma experiment gone wrong made him the Hulk. He spent years at war with his other self, merged into Smart Hulk to wield the Gauntlet and undo the Snap, and introduced his cousin Jennifer and son Skaar. By Brand New Day he is back to Banner, using tech to keep the Hulk caged. Edward Norton played him in The Incredible Hulk.",
+      "importance": 5,
+      "links": [
+        {
+          "to": "jennifer-walters",
+          "type": "family",
+          "note": "cousin"
+        },
+        {
+          "to": "skaar",
+          "type": "family",
+          "note": "son"
+        },
+        {
+          "to": "natasha-romanoff",
+          "type": "romance",
+          "note": "brief romance"
+        },
+        {
+          "to": "tony-stark",
+          "type": "ally",
+          "note": "science bro"
+        },
+        {
+          "to": "thor",
+          "type": "ally",
+          "note": "friend"
+        },
+        {
+          "to": "peter-parker",
+          "type": "ally",
+          "note": "mentor in BND"
+        },
+        {
+          "to": "thaddeus-ross",
+          "type": "enemy",
+          "note": "hunted him"
+        },
+        {
+          "to": "jean-grey",
+          "type": "enemy",
+          "note": "possessed him in BND"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "branch-2012",
+          "title": "avengers-endgame",
+          "note": "Time heist, Sanctum 2012"
+        },
+        {
+          "to": "quantum-realm",
+          "title": "avengers-endgame",
+          "note": "Used the Quantum Realm as the Time Heist route, not a separate destination Earth."
+        },
+        {
+          "to": "other",
+          "title": "avengers-endgame",
+          "note": "Doom removed him from the bunker in the Encore cut; the destination is not shown."
+        }
+      ]
+    },
+    {
+      "id": "natasha-romanoff",
+      "name": "Black Widow",
+      "real_name": "Natasha Romanoff",
+      "actor": "Scarlett Johansson",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "avengers",
+        "shield",
+        "red-room"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "dead",
+      "status_note": "Sacrificed herself on Vormir in 2014 so the Avengers could get the Soul Stone (Endgame).",
+      "first_title": "iron-man-2",
+      "titles": [
+        "iron-man-2",
+        "the-avengers",
+        "captain-america-the-winter-soldier",
+        "avengers-age-of-ultron",
+        "captain-america-civil-war",
+        "black-widow",
+        "avengers-infinity-war",
+        "captain-marvel",
+        "avengers-endgame"
+      ],
+      "powers": [
+        "Elite spy and assassin",
+        "Hand-to-hand mastery",
+        "Widow's Bite gauntlets"
+      ],
+      "bio": "A Red Room assassin who defected to S.H.I.E.L.D. and became a founding Avenger. Between Civil War and Infinity War she freed her Widow 'sisters' and reunited with her fake Soviet family. She kept the Avengers together after the Snap and died for the Soul Stone.",
+      "importance": 5,
+      "links": [
+        {
+          "to": "yelena-belova",
+          "type": "family",
+          "note": "sister"
+        },
+        {
+          "to": "alexei-shostakov",
+          "type": "family",
+          "note": "adoptive father"
+        },
+        {
+          "to": "melina-vostokoff",
+          "type": "family",
+          "note": "adoptive mother"
+        },
+        {
+          "to": "clint-barton",
+          "type": "ally",
+          "note": "best friend"
+        },
+        {
+          "to": "bruce-banner",
+          "type": "romance",
+          "note": "brief romance"
+        },
+        {
+          "to": "steve-rogers",
+          "type": "ally",
+          "note": "teammate"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "branch-2014",
+          "title": "avengers-endgame",
+          "note": "Time heist, Vormir 2014"
+        },
+        {
+          "to": "quantum-realm",
+          "title": "avengers-endgame",
+          "note": "Used the Quantum Realm as the Time Heist route, not a separate destination Earth."
+        }
+      ]
+    },
+    {
+      "id": "clint-barton",
+      "name": "Hawkeye",
+      "real_name": "Clinton Francis Barton",
+      "actor": "Jeremy Renner",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "avengers",
+        "shield"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "retired",
+      "status_note": "Home with his family after Hawkeye (2021), having passed the mantle to Kate Bishop.",
+      "first_title": "thor",
+      "titles": [
+        "thor",
+        "the-avengers",
+        "avengers-age-of-ultron",
+        "captain-america-civil-war",
+        "avengers-endgame",
+        "hawkeye"
+      ],
+      "powers": [
+        "Master archer",
+        "Trick arrows",
+        "Expert marksman"
+      ],
+      "bio": "S.H.I.E.L.D. sharpshooter brainwashed by Loki, then a founding Avenger. After his family vanished in the Snap he became the vigilante Ronin. He lost Natasha on Vormir and trained Kate Bishop as his successor.",
+      "importance": 4,
+      "links": [
+        {
+          "to": "kate-bishop",
+          "type": "mentor",
+          "note": "successor"
+        },
+        {
+          "to": "natasha-romanoff",
+          "type": "ally",
+          "note": "best friend"
+        },
+        {
+          "to": "yelena-belova",
+          "type": "enemy",
+          "note": "blamed him for Natasha"
+        },
+        {
+          "to": "maya-lopez",
+          "type": "enemy",
+          "note": "Ronin killed her father"
+        },
+        {
+          "to": "loki-616",
+          "type": "enemy",
+          "note": "mind-controlled him"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "branch-2014",
+          "title": "avengers-endgame",
+          "note": "Time heist, Vormir 2014"
+        },
+        {
+          "to": "quantum-realm",
+          "title": "avengers-endgame",
+          "note": "Used the Quantum Realm as the Time Heist route, not a separate destination Earth."
+        },
+        {
+          "to": "earth-616",
+          "title": "avengers-endgame",
+          "note": "Tested the platform with a jump to his family farm before the Snap."
+        }
+      ]
+    },
+    {
+      "id": "sam-wilson",
+      "name": "Captain America",
+      "real_name": "Samuel Thomas Wilson",
+      "actor": "Anthony Mackie",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "avengers"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Building his own Avengers team as Captain America. The New Avengers report a legal dispute over the name in the Thunderbolts* coda.",
+      "first_title": "captain-america-the-winter-soldier",
+      "titles": [
+        "captain-america-the-winter-soldier",
+        "avengers-age-of-ultron",
+        "ant-man",
+        "captain-america-civil-war",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "the-falcon-and-the-winter-soldier",
+        "captain-america-brave-new-world"
+      ],
+      "powers": [
+        "Vibranium wing suit",
+        "Vibranium shield",
+        "Aerial combat",
+        "Pararescue training"
+      ],
+      "bio": "Veteran pararescueman who flew alongside Steve as Falcon. After wrestling with what a Black Captain America means, he took up the shield. In Brave New World he stopped President Ross's Red Hulk rampage and agreed to reform the Avengers.",
+      "importance": 5,
+      "links": [
+        {
+          "to": "steve-rogers",
+          "type": "mentor",
+          "note": "gave him the shield"
+        },
+        {
+          "to": "bucky-barnes",
+          "type": "ally",
+          "note": "partner"
+        },
+        {
+          "to": "joaquin-torres",
+          "type": "mentor",
+          "note": "new Falcon"
+        },
+        {
+          "to": "isaiah-bradley",
+          "type": "ally",
+          "note": "forgotten super-soldier"
+        },
+        {
+          "to": "john-walker",
+          "type": "enemy",
+          "note": "rival Captain"
+        },
+        {
+          "to": "thaddeus-ross",
+          "type": "enemy",
+          "note": "Red Hulk"
+        },
+        {
+          "to": "yelena-belova",
+          "type": "enemy",
+          "note": "Avengers name dispute"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "bucky-barnes",
+      "name": "Winter Soldier",
+      "real_name": "James Buchanan Barnes",
+      "actor": "Sebastian Stan",
+      "home_universe": "earth-616",
+      "species": "Human (super-soldier)",
+      "teams": [
+        "new-avengers",
+        "avengers",
+        "hydra"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Congressman who led the Thunderbolts against Val's scheme and was rebranded a New Avenger based in the Watchtower.",
+      "first_title": "captain-america-the-first-avenger",
+      "titles": [
+        "captain-america-the-first-avenger",
+        "captain-america-the-winter-soldier",
+        "ant-man",
+        "captain-america-civil-war",
+        "black-panther",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "the-falcon-and-the-winter-soldier",
+        "captain-america-brave-new-world",
+        "thunderbolts"
+      ],
+      "powers": [
+        "Super-soldier strength",
+        "Vibranium cybernetic arm",
+        "Assassin training"
+      ],
+      "bio": "Steve's WWII best friend, captured and brainwashed by HYDRA into the Winter Soldier. Wakanda freed his mind; he fought in both Thanos wars and made amends in The Falcon and the Winter Soldier. Now a politician, he ended up as de facto leader of the New Avengers.",
+      "importance": 5,
+      "links": [
+        {
+          "to": "steve-rogers",
+          "type": "ally",
+          "note": "best friend"
+        },
+        {
+          "to": "sam-wilson",
+          "type": "ally",
+          "note": "partner"
+        },
+        {
+          "to": "yelena-belova",
+          "type": "team",
+          "note": "New Avengers"
+        },
+        {
+          "to": "bob-reynolds",
+          "type": "team",
+          "note": "New Avengers"
+        },
+        {
+          "to": "helmut-zemo",
+          "type": "enemy",
+          "note": "framed him"
+        },
+        {
+          "to": "valentina-allegra-de-fontaine",
+          "type": "enemy",
+          "note": "CIA director"
+        },
+        {
+          "to": "howard-stark",
+          "type": "killed",
+          "note": "killed Tony's parents"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "wanda-maximoff",
+      "name": "Scarlet Witch",
+      "real_name": "Wanda Maximoff",
+      "actor": "Elizabeth Olsen",
+      "home_universe": "earth-616",
+      "species": "Human (witch)",
+      "teams": [
+        "avengers"
+      ],
+      "category": "antihero",
+      "status_pre_doomsday": "alive",
+      "status_note": "The VisionQuest finale shows Doom lifting the wreckage at Mount Wundagore. Wanda opens her eyes when he calls to her.",
+      "first_title": "captain-america-the-winter-soldier",
+      "titles": [
+        "captain-america-the-winter-soldier",
+        "avengers-age-of-ultron",
+        "captain-america-civil-war",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "wandavision",
+        "doctor-strange-in-the-multiverse-of-madness",
+        "vision-quest"
+      ],
+      "powers": [
+        "Chaos magic",
+        "Reality warping",
+        "Telekinesis and telepathy",
+        "Dreamwalking"
+      ],
+      "bio": "A Sokovian orphan whose latent witch powers were amplified by the Mind Stone. Grief over Vision led her to trap Westview in a sitcom with imagined sons. Corrupted by the Darkhold, she hunted America Chavez across universes before bringing Wundagore down on herself.",
+      "importance": 5,
+      "links": [
+        {
+          "to": "vision",
+          "type": "romance",
+          "note": "husband"
+        },
+        {
+          "to": "pietro-maximoff",
+          "type": "family",
+          "note": "twin brother"
+        },
+        {
+          "to": "billy-maximoff",
+          "type": "family",
+          "note": "son"
+        },
+        {
+          "to": "tommy-maximoff",
+          "type": "family",
+          "note": "son"
+        },
+        {
+          "to": "agatha-harkness",
+          "type": "enemy",
+          "note": "rival witch"
+        },
+        {
+          "to": "stephen-strange",
+          "type": "enemy",
+          "note": "Multiverse of Madness"
+        },
+        {
+          "to": "america-chavez",
+          "type": "enemy",
+          "note": "hunted her"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "earth-838",
+          "title": "doctor-strange-in-the-multiverse-of-madness",
+          "note": "Dreamwalked into her counterpart and later faced the children through America’s portal."
+        },
+        {
+          "to": "mirror-dimension",
+          "title": "doctor-strange-in-the-multiverse-of-madness",
+          "note": "Escaped Strange’s trap at Kamar-Taj through a reflection."
+        }
+      ]
+    },
+    {
+      "id": "vision",
+      "name": "Vision",
+      "real_name": "Vision",
+      "actor": "Paul Bettany",
+      "home_universe": "earth-616",
+      "species": "Synthezoid",
+      "teams": [
+        "avengers"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Billy and Tommy restore his failing core. Vision plans to meet his sons in Eastview and gives the surviving Ultron a second chance.",
+      "first_title": "avengers-age-of-ultron",
+      "titles": [
+        "avengers-age-of-ultron",
+        "captain-america-civil-war",
+        "avengers-infinity-war",
+        "wandavision",
+        "vision-quest"
+      ],
+      "powers": [
+        "Density control and phasing",
+        "Flight",
+        "Solar energy beam",
+        "Machine intelligence"
+      ],
+      "bio": "Born from Ultron's body, J.A.R.V.I.S. and the Mind Stone. Thanos killed him, S.W.O.R.D. rebuilt him colorless, and Wanda's Westview Vision restored his memories. In VisionQuest he accepts those memories and recognizes the twins as his sons.",
+      "importance": 4,
+      "links": [
+        {
+          "to": "wanda-maximoff",
+          "type": "romance",
+          "note": "wife"
+        },
+        {
+          "to": "tony-stark",
+          "type": "creator",
+          "note": "co-creator"
+        },
+        {
+          "to": "bruce-banner",
+          "type": "creator",
+          "note": "co-creator"
+        },
+        {
+          "to": "ultron",
+          "type": "enemy",
+          "note": "gave Ultron a second chance"
+        },
+        {
+          "to": "tommy-maximoff",
+          "type": "family",
+          "note": "son"
+        },
+        {
+          "to": "billy-maximoff",
+          "type": "family",
+          "note": "son"
+        },
+        {
+          "to": "thanos",
+          "type": "enemy",
+          "note": "killed him"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "james-rhodes",
+      "name": "War Machine",
+      "real_name": "James Rupert Rhodes",
+      "actor": "Don Cheadle",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "avengers"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Revealed in Secret Invasion to have been held captive while a Skrull (Raava) impersonated him; rescued at the series' end.",
+      "first_title": "iron-man",
+      "titles": [
+        "iron-man",
+        "iron-man-2",
+        "iron-man-3",
+        "avengers-age-of-ultron",
+        "captain-america-civil-war",
+        "avengers-infinity-war",
+        "captain-marvel",
+        "avengers-endgame",
+        "the-falcon-and-the-winter-soldier",
+        "secret-invasion"
+      ],
+      "powers": [
+        "War Machine armor",
+        "Military pilot and strategist"
+      ],
+      "bio": "Air Force officer and Tony's best friend, wearing the War Machine armor since 2010. Paralysed in Civil War, he walked again with Stark tech. A Skrull doppelganger took his place as a U.S. envoy until Secret Invasion. Terrence Howard played him in Iron Man.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "tony-stark",
+          "type": "ally",
+          "note": "best friend"
+        },
+        {
+          "to": "nick-fury",
+          "type": "ally",
+          "note": "Secret Invasion"
+        },
+        {
+          "to": "nebula",
+          "type": "ally",
+          "note": "time heist partner"
+        },
+        {
+          "to": "sam-wilson",
+          "type": "ally",
+          "note": "teammate"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "branch-2014",
+          "title": "avengers-endgame",
+          "note": "Time heist, Morag 2014"
+        },
+        {
+          "to": "quantum-realm",
+          "title": "avengers-endgame",
+          "note": "Used the Quantum Realm as the Time Heist route, not a separate destination Earth."
+        }
+      ]
+    },
+    {
+      "id": "scott-lang",
+      "name": "Ant-Man",
+      "real_name": "Scott Edward Harris Lang",
+      "actor": "Paul Rudd",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "avengers"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Back home with Cassie, Hope, Hank and Janet after escaping the Quantum Realm and defeating Kang (Quantumania).",
+      "first_title": "ant-man",
+      "titles": [
+        "ant-man",
+        "captain-america-civil-war",
+        "ant-man-and-the-wasp",
+        "avengers-endgame",
+        "ant-man-and-the-wasp-quantumania"
+      ],
+      "powers": [
+        "Pym Particle shrinking and growing (Giant-Man)",
+        "Ant communication",
+        "Ex-burglar skills"
+      ],
+      "bio": "A reformed thief who inherited Hank Pym's suit. Trapped in the Quantum Realm during the Snap, he came out with the idea of time travel. He later beat Kang the Conqueror with his family in the Quantum Realm.",
+      "importance": 4,
+      "links": [
+        {
+          "to": "cassie-lang",
+          "type": "family",
+          "note": "daughter"
+        },
+        {
+          "to": "hope-van-dyne",
+          "type": "romance",
+          "note": "partner"
+        },
+        {
+          "to": "hank-pym",
+          "type": "mentor",
+          "note": "original Ant-Man"
+        },
+        {
+          "to": "janet-van-dyne",
+          "type": "ally",
+          "note": "partner's mother"
+        },
+        {
+          "to": "kang",
+          "type": "enemy",
+          "note": "Quantumania"
+        },
+        {
+          "to": "ava-starr",
+          "type": "enemy",
+          "note": "former foe"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "quantum-realm",
+          "title": "ant-man-and-the-wasp",
+          "note": "Trapped during the Snap"
+        },
+        {
+          "to": "quantum-realm",
+          "title": "ant-man-and-the-wasp-quantumania",
+          "note": "Pulled in, fought Kang"
+        },
+        {
+          "to": "branch-2012",
+          "title": "avengers-endgame",
+          "note": "Time heist, New York 2012"
+        },
+        {
+          "to": "quantum-realm",
+          "title": "avengers-endgame",
+          "note": "Used the Quantum Realm as the Time Heist route, not a separate destination Earth."
+        },
+        {
+          "to": "quantum-realm",
+          "title": "ant-man",
+          "note": "Shrank past the subatomic threshold and found a way back."
+        }
+      ]
+    },
+    {
+      "id": "hope-van-dyne",
+      "name": "Wasp",
+      "real_name": "Hope van Dyne",
+      "actor": "Evangeline Lilly",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "avengers"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Running the Pym van Dyne Foundation and living with Scott after Quantumania.",
+      "first_title": "ant-man",
+      "titles": [
+        "ant-man",
+        "ant-man-and-the-wasp",
+        "avengers-endgame",
+        "ant-man-and-the-wasp-quantumania"
+      ],
+      "powers": [
+        "Wasp suit: shrinking, flight, energy blasts",
+        "Martial arts",
+        "Business leadership"
+      ],
+      "bio": "Hank and Janet's daughter, who trained Scott before taking the Wasp suit herself. She helped rescue her mother from the Quantum Realm and was later pulled back in for the fight with Kang.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "scott-lang",
+          "type": "romance",
+          "note": "partner"
+        },
+        {
+          "to": "hank-pym",
+          "type": "family",
+          "note": "father"
+        },
+        {
+          "to": "janet-van-dyne",
+          "type": "family",
+          "note": "mother"
+        },
+        {
+          "to": "cassie-lang",
+          "type": "family",
+          "note": "stepdaughter figure"
+        },
+        {
+          "to": "ava-starr",
+          "type": "enemy",
+          "note": "Ghost"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "quantum-realm",
+          "title": "ant-man-and-the-wasp-quantumania",
+          "note": "Fought Kang"
+        }
+      ]
+    },
+    {
+      "id": "cassie-lang",
+      "name": "Cassie Lang",
+      "real_name": "Cassandra Lang",
+      "actor": "Kathryn Newton",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Living with Scott and Hope after Quantumania, now a size-changing hero in her own suit.",
+      "first_title": "ant-man",
+      "titles": [
+        "ant-man",
+        "ant-man-and-the-wasp",
+        "avengers-endgame",
+        "ant-man-and-the-wasp-quantumania"
+      ],
+      "powers": [
+        "Pym-tech suit (shrinking and growing)",
+        "Quantum engineering"
+      ],
+      "bio": "Scott's daughter, who grew up while he was lost in the Quantum Realm. Her quantum signal device accidentally dragged the family into Kang's realm, where she led a revolt. Abby Ryder Fortson and Emma Fuhrmann played her younger.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "scott-lang",
+          "type": "family",
+          "note": "father"
+        },
+        {
+          "to": "hope-van-dyne",
+          "type": "ally",
+          "note": "stepmother figure"
+        },
+        {
+          "to": "hank-pym",
+          "type": "mentor",
+          "note": "taught her science"
+        },
+        {
+          "to": "kang",
+          "type": "enemy",
+          "note": "Quantumania"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "quantum-realm",
+          "title": "ant-man-and-the-wasp-quantumania",
+          "note": "Fought Kang"
+        }
+      ]
+    },
+    {
+      "id": "hank-pym",
+      "name": "Hank Pym",
+      "real_name": "Henry Pym",
+      "actor": "Michael Douglas",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "shield"
+      ],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Home with Janet after Quantumania.",
+      "first_title": "ant-man",
+      "titles": [
+        "ant-man",
+        "ant-man-and-the-wasp",
+        "avengers-endgame",
+        "ant-man-and-the-wasp-quantumania"
+      ],
+      "powers": [
+        "Pym Particles",
+        "Genius scientist",
+        "Ant control tech"
+      ],
+      "bio": "Original Ant-Man who quit S.H.I.E.L.D. to keep his particles away from Howard Stark. He recruited Scott and eventually rescued his wife Janet from the Quantum Realm.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "janet-van-dyne",
+          "type": "romance",
+          "note": "wife"
+        },
+        {
+          "to": "hope-van-dyne",
+          "type": "family",
+          "note": "daughter"
+        },
+        {
+          "to": "scott-lang",
+          "type": "mentor",
+          "note": "successor"
+        },
+        {
+          "to": "howard-stark",
+          "type": "enemy",
+          "note": "old rival"
+        },
+        {
+          "to": "ava-starr",
+          "type": "enemy",
+          "note": "Ghost"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "quantum-realm",
+          "title": "ant-man-and-the-wasp",
+          "note": "Rescued Janet"
+        },
+        {
+          "to": "quantum-realm",
+          "title": "ant-man-and-the-wasp-quantumania",
+          "note": "Fought Kang"
+        }
+      ]
+    },
+    {
+      "id": "janet-van-dyne",
+      "name": "Wasp (original)",
+      "real_name": "Janet van Dyne",
+      "actor": "Michelle Pfeiffer",
+      "home_universe": "earth-616",
+      "species": "Human (quantum-enhanced)",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Home with Hank after helping defeat Kang (Quantumania).",
+      "first_title": "ant-man",
+      "titles": [
+        "ant-man",
+        "ant-man-and-the-wasp",
+        "avengers-endgame",
+        "ant-man-and-the-wasp-quantumania"
+      ],
+      "powers": [
+        "Wasp suit",
+        "Quantum healing energy",
+        "Quantum Realm knowledge"
+      ],
+      "bio": "The first Wasp, lost in the Quantum Realm for 30 years. There she met and stranded Kang, a secret she kept until Quantumania forced her to face him.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "hank-pym",
+          "type": "romance",
+          "note": "husband"
+        },
+        {
+          "to": "hope-van-dyne",
+          "type": "family",
+          "note": "daughter"
+        },
+        {
+          "to": "kang",
+          "type": "enemy",
+          "note": "stranded him"
+        },
+        {
+          "to": "ava-starr",
+          "type": "ally",
+          "note": "healed her"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "quantum-realm",
+          "title": "ant-man-and-the-wasp",
+          "note": "After decades inside, returned to normal size with Hank."
+        },
+        {
+          "to": "quantum-realm",
+          "title": "ant-man-and-the-wasp-quantumania",
+          "note": "Returned to fight Kang"
+        },
+        {
+          "to": "quantum-realm",
+          "title": "ant-man",
+          "note": "Disappeared while disabling a Soviet missile in 1987."
+        }
+      ]
+    },
+    {
+      "id": "peter-parker",
+      "name": "Spider-Man",
+      "real_name": "Peter Benjamin Parker",
+      "actor": "Tom Holland",
+      "home_universe": "earth-616",
+      "species": "Human (enhanced)",
+      "teams": [
+        "avengers"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Recovering after shielding Jean Grey from a bullet. He introduces himself to Ned again; their old handshake feels familiar, but the spell has not been undone.",
+      "first_title": "captain-america-civil-war",
+      "titles": [
+        "captain-america-civil-war",
+        "spider-man-homecoming",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "spider-man-far-from-home",
+        "spider-man-no-way-home",
+        "spider-man-brand-new-day"
+      ],
+      "powers": [
+        "Spider strength and agility",
+        "Spider-sense",
+        "Wall-crawling",
+        "Organic web-spinning (BND)",
+        "Genius inventor"
+      ],
+      "bio": "A Queens teen recruited by Tony Stark, dusted in the Snap and restored for Endgame. Mysterio outed him, and his bid to undo that tore the multiverse open; he lost May and erased himself from everyone's memory. Four years later he is a solo street-level hero learning not to go it alone.",
+      "importance": 5,
+      "links": [
+        {
+          "to": "tony-stark",
+          "type": "mentor",
+          "note": "father figure"
+        },
+        {
+          "to": "may-parker",
+          "type": "family",
+          "note": "aunt"
+        },
+        {
+          "to": "michelle-jones",
+          "type": "romance",
+          "note": "MJ"
+        },
+        {
+          "to": "ned-leeds",
+          "type": "ally",
+          "note": "best friend"
+        },
+        {
+          "to": "happy-hogan",
+          "type": "ally",
+          "note": "guardian"
+        },
+        {
+          "to": "stephen-strange",
+          "type": "ally",
+          "note": "cast the spell"
+        },
+        {
+          "to": "peter-parker-raimi",
+          "type": "variant",
+          "note": "met in NWH"
+        },
+        {
+          "to": "peter-parker-webb",
+          "type": "variant",
+          "note": "met in NWH"
+        },
+        {
+          "to": "frank-castle",
+          "type": "ally",
+          "note": "uneasy partner"
+        },
+        {
+          "to": "jean-grey",
+          "type": "ally",
+          "note": "saved her"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "mirror-dimension",
+          "title": "spider-man-no-way-home",
+          "note": "Trapped Strange in the Mirror Dimension using geometry and webs; the other Peters came to his Earth."
+        }
+      ]
+    },
+    {
+      "id": "stephen-strange",
+      "name": "Doctor Strange",
+      "real_name": "Stephen Vincent Strange",
+      "actor": "Benedict Cumberbatch",
+      "home_universe": "earth-616",
+      "species": "Human (sorcerer)",
+      "teams": [
+        "masters-of-mystic-arts",
+        "avengers"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "unknown",
+      "status_note": "Returned through a mirror in the extended Brand New Day coda to warn Wong about the abductions. A green portal breaches the Sanctum; the outcome is unseen.",
+      "first_title": "doctor-strange",
+      "titles": [
+        "doctor-strange",
+        "thor-ragnarok",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "spider-man-no-way-home",
+        "doctor-strange-in-the-multiverse-of-madness",
+        "spider-man-brand-new-day"
+      ],
+      "powers": [
+        "Mystic arts",
+        "Portals and spells",
+        "Eye of Agamotto (formerly)",
+        "Cloak of Levitation",
+        "Dreamwalking"
+      ],
+      "bio": "A surgeon whose ruined hands led him to Kamar-Taj and the Time Stone. He saw the one future where Thanos lost and gave up the stone to reach it. His spell for Peter cracked the multiverse, and he crossed universes to protect America Chavez from Wanda.",
+      "importance": 5,
+      "links": [
+        {
+          "to": "wong",
+          "type": "ally",
+          "note": "Sorcerer Supreme"
+        },
+        {
+          "to": "america-chavez",
+          "type": "ally",
+          "note": "protected her"
+        },
+        {
+          "to": "peter-parker",
+          "type": "ally",
+          "note": "cast the spell"
+        },
+        {
+          "to": "wanda-maximoff",
+          "type": "enemy",
+          "note": "Multiverse of Madness"
+        },
+        {
+          "to": "stephen-strange-838",
+          "type": "variant",
+          "note": "Illuminati Strange"
+        },
+        {
+          "to": "thanos",
+          "type": "enemy",
+          "note": "Titan duel"
+        },
+        {
+          "to": "tony-stark",
+          "type": "ally",
+          "note": "Infinity War"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "other",
+          "title": "doctor-strange",
+          "note": "The Ancient One sent his consciousness through multiple dimensions."
+        },
+        {
+          "to": "mirror-dimension",
+          "title": "doctor-strange",
+          "note": "Entered a reflection of the city that sorcerers can reshape."
+        },
+        {
+          "to": "dark-dimension",
+          "title": "doctor-strange",
+          "note": "Trapped Dormammu in a time loop until he agreed to withdraw."
+        },
+        {
+          "to": "mirror-dimension",
+          "title": "spider-man-no-way-home",
+          "note": "Chased Peter into the Mirror Dimension and was stranded there until Ned opened a portal."
+        },
+        {
+          "to": "other",
+          "title": "doctor-strange-in-the-multiverse-of-madness",
+          "note": "Fell through a succession of worlds with America, including one made of paint."
+        },
+        {
+          "to": "earth-838",
+          "title": "doctor-strange-in-the-multiverse-of-madness",
+          "note": "Faced the Illuminati and learned the danger of incursions."
+        },
+        {
+          "to": "sinister-strange",
+          "title": "doctor-strange-in-the-multiverse-of-madness",
+          "note": "Landed with Christine in the remnants of an incursion and confronted a corrupted counterpart."
+        },
+        {
+          "to": "earth-616",
+          "title": "doctor-strange-in-the-multiverse-of-madness",
+          "note": "Dreamwalked back into Defender Strange’s body to help America at Wundagore."
+        },
+        {
+          "to": "dark-dimension",
+          "title": "doctor-strange-in-the-multiverse-of-madness",
+          "note": "Stepped through Clea’s portal to address an incursion."
+        },
+        {
+          "to": "mirror-dimension",
+          "title": "spider-man-brand-new-day",
+          "note": "Fled through a mirror into the Sanctum in the extended credits scene."
+        }
+      ]
+    },
+    {
+      "id": "wong",
+      "name": "Wong",
+      "real_name": "Wong",
+      "actor": "Benedict Wong",
+      "home_universe": "earth-616",
+      "species": "Human (sorcerer)",
+      "teams": [
+        "masters-of-mystic-arts"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "unknown",
+      "status_note": "Still Sorcerer Supreme. He and Strange face a breach at the New York Sanctum in the extended Brand New Day coda.",
+      "first_title": "doctor-strange",
+      "titles": [
+        "doctor-strange",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "shang-chi",
+        "spider-man-no-way-home",
+        "doctor-strange-in-the-multiverse-of-madness",
+        "she-hulk",
+        "spider-man-brand-new-day"
+      ],
+      "powers": [
+        "Mystic arts",
+        "Sling ring portals",
+        "Encyclopedic mystic knowledge"
+      ],
+      "bio": "Kamar-Taj's dry-witted librarian who became Sorcerer Supreme during Strange's five-year absence. He trains America Chavez and quietly connects corners of the MCU, from Shang-Chi's rings to She-Hulk's courtroom.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "stephen-strange",
+          "type": "ally",
+          "note": "best friend"
+        },
+        {
+          "to": "america-chavez",
+          "type": "mentor",
+          "note": "student"
+        },
+        {
+          "to": "shang-chi",
+          "type": "ally",
+          "note": "Ten Rings study"
+        },
+        {
+          "to": "jennifer-walters",
+          "type": "ally",
+          "note": "She-Hulk"
+        },
+        {
+          "to": "wanda-maximoff",
+          "type": "enemy",
+          "note": "Kamar-Taj attack"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "tchalla",
+      "name": "Black Panther",
+      "real_name": "T'Challa",
+      "actor": "Chadwick Boseman",
+      "home_universe": "earth-616",
+      "species": "Human (Heart-Shaped Herb)",
+      "teams": [
+        "wakanda",
+        "avengers"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "dead",
+      "status_note": "Died of an illness before Wakanda Forever; his son Toussaint lives in Haiti.",
+      "first_title": "captain-america-civil-war",
+      "titles": [
+        "captain-america-civil-war",
+        "black-panther",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "black-panther-wakanda-forever"
+      ],
+      "powers": [
+        "Heart-Shaped Herb enhancement",
+        "Vibranium nanotech suit",
+        "King and warrior"
+      ],
+      "bio": "Wakanda's king, who survived Killmonger's coup and opened his nation to the world. Dusted in the Snap, he returned for the final battle. His passing, honoring Chadwick Boseman, shaped Wakanda Forever.",
+      "importance": 4,
+      "links": [
+        {
+          "to": "shuri",
+          "type": "family",
+          "note": "sister"
+        },
+        {
+          "to": "ramonda",
+          "type": "family",
+          "note": "mother"
+        },
+        {
+          "to": "nakia",
+          "type": "romance",
+          "note": "partner"
+        },
+        {
+          "to": "toussaint",
+          "type": "family",
+          "note": "son"
+        },
+        {
+          "to": "erik-stevens",
+          "type": "enemy",
+          "note": "Killmonger"
+        },
+        {
+          "to": "okoye",
+          "type": "ally",
+          "note": "general"
+        },
+        {
+          "to": "bucky-barnes",
+          "type": "ally",
+          "note": "sheltered him"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "other",
+          "title": "black-panther",
+          "note": "Visited his father on the Ancestral Plane through the heart-shaped herb."
+        }
+      ]
+    },
+    {
+      "id": "carol-danvers",
+      "name": "Captain Marvel",
+      "real_name": "Carol Danvers",
+      "actor": "Brie Larson",
+      "home_universe": "earth-616",
+      "species": "Human-Kree hybrid",
+      "teams": [
+        "avengers",
+        "the-marvels"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "displaced",
+      "status_note": "Strange reports that Doom has taken Carol in the extended Brand New Day coda. Her destination is not shown.",
+      "first_title": "captain-marvel",
+      "titles": [
+        "captain-marvel",
+        "avengers-endgame",
+        "shang-chi",
+        "ms-marvel",
+        "the-marvels",
+        "spider-man-brand-new-day"
+      ],
+      "powers": [
+        "Photon blasts",
+        "Flight and space travel",
+        "Superhuman strength",
+        "Binary form"
+      ],
+      "bio": "An Air Force pilot turned Kree soldier by Tesseract energy, who broke free and spent decades in space. She rescued Tony and fought Thanos in Endgame. Her destruction of the Supreme Intelligence created the Kree vendetta that ended with Monica lost across realities.",
+      "importance": 4,
+      "links": [
+        {
+          "to": "monica-rambeau",
+          "type": "family",
+          "note": "goddaughter figure"
+        },
+        {
+          "to": "kamala-khan",
+          "type": "mentor",
+          "note": "idol"
+        },
+        {
+          "to": "nick-fury",
+          "type": "ally",
+          "note": "old friend"
+        },
+        {
+          "to": "maria-rambeau",
+          "type": "ally",
+          "note": "best friend"
+        },
+        {
+          "to": "talos",
+          "type": "ally",
+          "note": "Skrull ally"
+        },
+        {
+          "to": "dar-benn",
+          "type": "enemy",
+          "note": "The Marvels"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "earth-616",
+          "title": "the-marvels",
+          "note": "Quantum entanglement swapped her into Kamala’s bedroom within the same universe. Only Monica crossed the breach."
+        },
+        {
+          "to": "other",
+          "title": "spider-man-brand-new-day",
+          "note": "Strange reports that Doom took Carol. The extended cut does not establish where she went or whether she crossed universes."
+        }
+      ]
+    },
+    {
+      "id": "shang-chi",
+      "name": "Shang-Chi",
+      "real_name": "Xu Shang-Chi",
+      "actor": "Simu Liu",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Wields the Ten Rings; last seen (Shang-Chi mid-credits) studying the rings' mysterious beacon with Wong, Bruce Banner and Carol Danvers.",
+      "first_title": "shang-chi",
+      "titles": [
+        "shang-chi"
+      ],
+      "powers": [
+        "Ten Rings",
+        "Martial arts mastery",
+        "Ta Lo chi techniques"
+      ],
+      "bio": "Son of Ten Rings warlord Wenwu, raised as an assassin before fleeing to San Francisco as 'Shaun'. He stopped his father from freeing the Dweller-in-Darkness and inherited the rings, which emit a signal no one has explained.",
+      "importance": 4,
+      "links": [
+        {
+          "to": "wenwu",
+          "type": "family",
+          "note": "father"
+        },
+        {
+          "to": "xu-xialing",
+          "type": "family",
+          "note": "sister"
+        },
+        {
+          "to": "katy-chen",
+          "type": "ally",
+          "note": "best friend"
+        },
+        {
+          "to": "wong",
+          "type": "ally",
+          "note": "mentor"
+        },
+        {
+          "to": "bruce-banner",
+          "type": "ally",
+          "note": "rings study"
+        },
+        {
+          "to": "carol-danvers",
+          "type": "ally",
+          "note": "rings study"
+        },
+        {
+          "to": "trevor-slattery",
+          "type": "ally",
+          "note": "Ta Lo trip"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "ta-lo",
+          "title": "shang-chi",
+          "note": "Entered his mother’s hidden homeland and defended the gate."
+        }
+      ]
+    },
+    {
+      "id": "xu-xialing",
+      "name": "Xialing",
+      "real_name": "Xu Xialing",
+      "actor": "Meng'er Zhang",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "ten-rings"
+      ],
+      "category": "antihero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Leads a rebuilt Ten Rings that trains women warriors (Shang-Chi mid-credits).",
+      "first_title": "shang-chi",
+      "titles": [
+        "shang-chi"
+      ],
+      "powers": [
+        "Rope dart",
+        "Martial arts"
+      ],
+      "bio": "Shang-Chi's sister, ignored by their father, who built an underground fight club and then took over his organization.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "shang-chi",
+          "type": "family",
+          "note": "brother"
+        },
+        {
+          "to": "wenwu",
+          "type": "family",
+          "note": "father"
+        },
+        {
+          "to": "katy-chen",
+          "type": "ally",
+          "note": "friend"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "ta-lo",
+          "title": "shang-chi",
+          "note": "Crossed the forest with her brother and fought the soul eaters."
+        }
+      ]
+    },
+    {
+      "id": "katy-chen",
+      "name": "Katy",
+      "real_name": "Katy Chen",
+      "actor": "Awkwafina",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Back in San Francisco with Shang-Chi.",
+      "first_title": "shang-chi",
+      "titles": [
+        "shang-chi"
+      ],
+      "powers": [
+        "Archery",
+        "Getaway driving"
+      ],
+      "bio": "Shang-Chi's loyal best friend, a valet who learned archery in Ta Lo and helped save it.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "shang-chi",
+          "type": "ally",
+          "note": "best friend"
+        },
+        {
+          "to": "xu-xialing",
+          "type": "ally",
+          "note": "friend"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "ta-lo",
+          "title": "shang-chi",
+          "note": "Drove through the moving forest and took up a bow in Ta Lo."
+        }
+      ]
+    },
+    {
+      "id": "joaquin-torres",
+      "name": "Falcon",
+      "real_name": "Joaquin Torres",
+      "actor": "Danny Ramirez",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "avengers"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Recovering after the battle over Celestial Island. Sam wants the new Falcon on his Avengers team.",
+      "first_title": "the-falcon-and-the-winter-soldier",
+      "titles": [
+        "the-falcon-and-the-winter-soldier",
+        "captain-america-brave-new-world"
+      ],
+      "powers": [
+        "Falcon wing suit",
+        "Air Force intelligence",
+        "Redwing drone"
+      ],
+      "bio": "An Air Force officer who helped Sam and inherited his Falcon wings. He was badly hurt fending off mind-controlled fighter jets over Celestial Island.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "sam-wilson",
+          "type": "mentor",
+          "note": "partner"
+        },
+        {
+          "to": "isaiah-bradley",
+          "type": "ally",
+          "note": "trained together"
+        },
+        {
+          "to": "bucky-barnes",
+          "type": "ally",
+          "note": "teammate"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "isaiah-bradley",
+      "name": "Isaiah Bradley",
+      "real_name": "Isaiah Bradley",
+      "actor": "Carl Lumbly",
+      "home_universe": "earth-616",
+      "species": "Human (super-soldier)",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Exonerated after being mind-controlled into the White House attack (Brave New World).",
+      "first_title": "the-falcon-and-the-winter-soldier",
+      "titles": [
+        "the-falcon-and-the-winter-soldier",
+        "captain-america-brave-new-world"
+      ],
+      "powers": [
+        "Super-soldier strength"
+      ],
+      "bio": "A Korean War super-soldier the government jailed and experimented on for decades. Sam honored him publicly, and in BNW he was framed via mind control and cleared.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "sam-wilson",
+          "type": "ally",
+          "note": "friend"
+        },
+        {
+          "to": "bucky-barnes",
+          "type": "ally",
+          "note": "fought him in Korea"
+        },
+        {
+          "to": "joaquin-torres",
+          "type": "ally",
+          "note": "trains him"
+        },
+        {
+          "to": "samuel-sterns",
+          "type": "enemy",
+          "note": "mind-controlled him"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "ruth-bat-seraph",
+      "name": "Ruth Bat-Seraph",
+      "real_name": "Ruth Bat-Seraph",
+      "actor": "Shira Haas",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "red-room"
+      ],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Ex-Black Widow who ran security for President Ross and helped Sam in Brave New World.",
+      "first_title": "captain-america-brave-new-world",
+      "titles": [
+        "captain-america-brave-new-world"
+      ],
+      "powers": [
+        "Widow training",
+        "Security expertise"
+      ],
+      "bio": "A former Red Room operative turned U.S. security advisor who sided with Sam against Sterns.",
+      "importance": 1,
+      "links": [
+        {
+          "to": "sam-wilson",
+          "type": "ally",
+          "note": "Brave New World"
+        },
+        {
+          "to": "thaddeus-ross",
+          "type": "ally",
+          "note": "boss"
+        },
+        {
+          "to": "joaquin-torres",
+          "type": "ally",
+          "note": "Brave New World"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "yelena-belova",
+      "name": "Yelena Belova",
+      "real_name": "Yelena Belova",
+      "actor": "Florence Pugh",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "new-avengers",
+        "red-room"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Leads the New Avengers and uses the Black Widow name. She helps Peter identify Sara Grey in redacted Damage Control files.",
+      "first_title": "black-widow",
+      "titles": [
+        "black-widow",
+        "hawkeye",
+        "thunderbolts",
+        "spider-man-brand-new-day"
+      ],
+      "powers": [
+        "Widow combat training",
+        "Marksmanship",
+        "Espionage"
+      ],
+      "bio": "Natasha's 'little sister' from a fake Soviet family, freed from Red Room mind control. Grief sent her after Clint Barton, then into dirty work for Val. She pulled Bob out of the Void and became the face of the New Avengers.",
+      "importance": 5,
+      "links": [
+        {
+          "to": "natasha-romanoff",
+          "type": "family",
+          "note": "sister"
+        },
+        {
+          "to": "alexei-shostakov",
+          "type": "family",
+          "note": "father figure"
+        },
+        {
+          "to": "melina-vostokoff",
+          "type": "family",
+          "note": "mother figure"
+        },
+        {
+          "to": "bob-reynolds",
+          "type": "team",
+          "note": "saved him"
+        },
+        {
+          "to": "bucky-barnes",
+          "type": "team",
+          "note": "New Avengers"
+        },
+        {
+          "to": "john-walker",
+          "type": "team",
+          "note": "New Avengers"
+        },
+        {
+          "to": "ava-starr",
+          "type": "team",
+          "note": "New Avengers"
+        },
+        {
+          "to": "valentina-allegra-de-fontaine",
+          "type": "enemy",
+          "note": "'we own you now'"
+        },
+        {
+          "to": "clint-barton",
+          "type": "enemy",
+          "note": "Hawkeye feud"
+        },
+        {
+          "to": "peter-parker",
+          "type": "ally",
+          "note": "BND"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "alexei-shostakov",
+      "name": "Red Guardian",
+      "real_name": "Alexei Shostakov",
+      "actor": "David Harbour",
+      "home_universe": "earth-616",
+      "species": "Human (Soviet super-soldier)",
+      "teams": [
+        "new-avengers",
+        "red-room"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "New Avenger living at the Watchtower (Thunderbolts*).",
+      "first_title": "black-widow",
+      "titles": [
+        "black-widow",
+        "thunderbolts"
+      ],
+      "powers": [
+        "Super-soldier strength",
+        "Shield"
+      ],
+      "bio": "The Soviet answer to Captain America and Yelena's boastful adoptive father. Driving limos when the Thunderbolts formed, he rescued Yelena's crew and became a New Avenger.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "yelena-belova",
+          "type": "family",
+          "note": "daughter"
+        },
+        {
+          "to": "natasha-romanoff",
+          "type": "family",
+          "note": "daughter"
+        },
+        {
+          "to": "melina-vostokoff",
+          "type": "family",
+          "note": "former 'wife'"
+        },
+        {
+          "to": "john-walker",
+          "type": "team",
+          "note": "New Avengers"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "john-walker",
+      "name": "U.S. Agent",
+      "real_name": "John Walker",
+      "actor": "Wyatt Russell",
+      "home_universe": "earth-616",
+      "species": "Human (super-soldier)",
+      "teams": [
+        "new-avengers"
+      ],
+      "category": "antihero",
+      "status_pre_doomsday": "alive",
+      "status_note": "New Avenger at the Watchtower after Thunderbolts*.",
+      "first_title": "the-falcon-and-the-winter-soldier",
+      "titles": [
+        "the-falcon-and-the-winter-soldier",
+        "thunderbolts"
+      ],
+      "powers": [
+        "Super-soldier serum",
+        "Military tactics",
+        "Shield"
+      ],
+      "bio": "The government's replacement Captain America, who took the serum and disgraced the shield by executing a man in public. Val rebranded him U.S. Agent; he ended up on Yelena's team.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "sam-wilson",
+          "type": "enemy",
+          "note": "rival Captain"
+        },
+        {
+          "to": "bucky-barnes",
+          "type": "team",
+          "note": "New Avengers"
+        },
+        {
+          "to": "valentina-allegra-de-fontaine",
+          "type": "enemy",
+          "note": "former handler"
+        },
+        {
+          "to": "yelena-belova",
+          "type": "team",
+          "note": "New Avengers"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "ava-starr",
+      "name": "Ghost",
+      "real_name": "Ava Starr",
+      "actor": "Hannah John-Kamen",
+      "home_universe": "earth-616",
+      "species": "Human (quantum-phased)",
+      "teams": [
+        "new-avengers"
+      ],
+      "category": "antihero",
+      "status_pre_doomsday": "alive",
+      "status_note": "New Avenger at the Watchtower after Thunderbolts*.",
+      "first_title": "ant-man-and-the-wasp",
+      "titles": [
+        "ant-man-and-the-wasp",
+        "thunderbolts"
+      ],
+      "powers": [
+        "Quantum phasing",
+        "Intangibility",
+        "Combat training"
+      ],
+      "bio": "A quantum accident left her phasing in and out of reality and in constant pain. Janet eased her condition; she later did black-ops for Val and joined the Thunderbolts, killing Taskmaster in the opening trap.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "janet-van-dyne",
+          "type": "ally",
+          "note": "healed her"
+        },
+        {
+          "to": "hank-pym",
+          "type": "enemy",
+          "note": "father's rival"
+        },
+        {
+          "to": "antonia-dreykov",
+          "type": "killed",
+          "note": "O.X.E. vault"
+        },
+        {
+          "to": "yelena-belova",
+          "type": "team",
+          "note": "New Avengers"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "bob-reynolds",
+      "name": "Sentry",
+      "real_name": "Robert Reynolds",
+      "actor": "Lewis Pullman",
+      "home_universe": "earth-616",
+      "species": "Human (enhanced)",
+      "teams": [
+        "new-avengers"
+      ],
+      "category": "antihero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Stays with the New Avengers but avoids using his powers for fear of unleashing the Void again.",
+      "first_title": "thunderbolts",
+      "titles": [
+        "thunderbolts"
+      ],
+      "powers": [
+        "Near-godlike strength and flight",
+        "Energy projection",
+        "The Void: darkness that traps minds"
+      ],
+      "bio": "A troubled addict who volunteered for O.X.E.'s Sentry project and gained immense power, plus a dark alter ego, the Void. When Val tried to kill him, the Void swallowed New York until the Thunderbolts pulled him back.",
+      "importance": 4,
+      "links": [
+        {
+          "to": "yelena-belova",
+          "type": "team",
+          "note": "saved him"
+        },
+        {
+          "to": "valentina-allegra-de-fontaine",
+          "type": "enemy",
+          "note": "created him"
+        },
+        {
+          "to": "bucky-barnes",
+          "type": "team",
+          "note": "New Avengers"
+        },
+        {
+          "to": "alexei-shostakov",
+          "type": "team",
+          "note": "New Avengers"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "antonia-dreykov",
+      "name": "Taskmaster",
+      "real_name": "Antonia Dreykov",
+      "actor": "Olga Kurylenko",
+      "home_universe": "earth-616",
+      "species": "Human (enhanced)",
+      "teams": [
+        "red-room"
+      ],
+      "category": "antihero",
+      "status_pre_doomsday": "dead",
+      "status_note": "Killed by Ghost in the O.X.E. vault early in Thunderbolts*.",
+      "first_title": "black-widow",
+      "titles": [
+        "black-widow",
+        "thunderbolts"
+      ],
+      "powers": [
+        "Photographic reflexes (mimics fighting styles)"
+      ],
+      "bio": "Dreykov's daughter, turned into a cybernetic Red Room enforcer. Freed by Natasha, she drifted into Val's employ and was killed in the trap that formed the Thunderbolts.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "natasha-romanoff",
+          "type": "enemy",
+          "note": "maimed her by accident"
+        },
+        {
+          "to": "ava-starr",
+          "type": "killed",
+          "note": "killed her"
+        },
+        {
+          "to": "yelena-belova",
+          "type": "ally",
+          "note": "Widow sisters"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "melina-vostokoff",
+      "name": "Melina Vostokoff",
+      "real_name": "Melina Vostokoff",
+      "actor": "Rachel Weisz",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "red-room"
+      ],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Freed from the Red Room after Black Widow; off-screen since.",
+      "first_title": "black-widow",
+      "titles": [
+        "black-widow"
+      ],
+      "powers": [
+        "Widow training",
+        "Scientist"
+      ],
+      "bio": "Red Room scientist and Natasha and Yelena's fake mother, who turned on Dreykov.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "yelena-belova",
+          "type": "family",
+          "note": "daughter"
+        },
+        {
+          "to": "natasha-romanoff",
+          "type": "family",
+          "note": "daughter"
+        },
+        {
+          "to": "alexei-shostakov",
+          "type": "family",
+          "note": "partner"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "kamala-khan",
+      "name": "Ms. Marvel",
+      "real_name": "Kamala Khan",
+      "actor": "Iman Vellani",
+      "home_universe": "earth-616",
+      "species": "Human (mutant)",
+      "teams": [
+        "young-avengers",
+        "the-marvels"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Approached Kate Bishop about forming a team. Kamala and Carol each wore one Quantum Band at the end of The Marvels.",
+      "first_title": "ms-marvel",
+      "titles": [
+        "ms-marvel",
+        "the-marvels"
+      ],
+      "powers": [
+        "Hard-light constructs",
+        "Embiggening",
+        "Quantum Bands"
+      ],
+      "bio": "A Jersey City superfan whose family bangle awakened light powers, revealed to stem from a mutant gene. Entangled with Carol and Monica, she named the Marvels and lost Monica to another universe.",
+      "importance": 4,
+      "links": [
+        {
+          "to": "carol-danvers",
+          "type": "mentor",
+          "note": "idol"
+        },
+        {
+          "to": "monica-rambeau",
+          "type": "ally",
+          "note": "the Marvels"
+        },
+        {
+          "to": "kate-bishop",
+          "type": "ally",
+          "note": "first recruit"
+        },
+        {
+          "to": "cassie-lang",
+          "type": "ally",
+          "note": "possible recruit"
+        },
+        {
+          "to": "dar-benn",
+          "type": "enemy",
+          "note": "The Marvels"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "earth-616",
+          "title": "ms-marvel",
+          "note": "Time travel within her own history: guided young Sana to her father during Partition in 1947."
+        }
+      ]
+    },
+    {
+      "id": "kate-bishop",
+      "name": "Hawkeye",
+      "real_name": "Kate Bishop",
+      "actor": "Hailee Steinfeld",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "young-avengers"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Being recruited by Kamala Khan for a new young team (The Marvels).",
+      "first_title": "hawkeye",
+      "titles": [
+        "hawkeye",
+        "the-marvels"
+      ],
+      "powers": [
+        "Expert archer",
+        "Martial arts",
+        "Trick arrows"
+      ],
+      "bio": "A wealthy archer inspired by Clint at the Battle of New York. She exposed her mother's criminal ties and earned the Hawkeye name.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "clint-barton",
+          "type": "mentor",
+          "note": "mentor"
+        },
+        {
+          "to": "yelena-belova",
+          "type": "enemy",
+          "note": "then friend"
+        },
+        {
+          "to": "kamala-khan",
+          "type": "ally",
+          "note": "recruiter"
+        },
+        {
+          "to": "wilson-fisk",
+          "type": "enemy",
+          "note": "Hawkeye"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "america-chavez",
+      "name": "America Chavez",
+      "real_name": "America Chavez",
+      "actor": "Xochitl Gomez",
+      "home_universe": "utopian-parallel",
+      "species": "Human (Utopian)",
+      "teams": [
+        "masters-of-mystic-arts"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Training at Kamar-Taj with Wong after Multiverse of Madness.",
+      "first_title": "doctor-strange-in-the-multiverse-of-madness",
+      "titles": [
+        "doctor-strange-in-the-multiverse-of-madness"
+      ],
+      "powers": [
+        "Opens star-shaped portals between universes",
+        "Superhuman strength"
+      ],
+      "bio": "A teen from the Utopian Parallel who can punch holes between realities. Wanda hunted her across universes for her power until America learned to control it.",
+      "importance": 4,
+      "links": [
+        {
+          "to": "stephen-strange",
+          "type": "ally",
+          "note": "protector"
+        },
+        {
+          "to": "wong",
+          "type": "mentor",
+          "note": "teacher"
+        },
+        {
+          "to": "wanda-maximoff",
+          "type": "enemy",
+          "note": "hunted her"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "earth-616",
+          "title": "doctor-strange-in-the-multiverse-of-madness",
+          "note": "Landed in New York"
+        },
+        {
+          "to": "earth-838",
+          "title": "doctor-strange-in-the-multiverse-of-madness",
+          "note": "Illuminati universe"
+        },
+        {
+          "to": "other",
+          "title": "doctor-strange-in-the-multiverse-of-madness",
+          "note": "Traversed many worlds, including the crossroads where Defender Strange died."
+        }
+      ]
+    },
+    {
+      "id": "monica-rambeau",
+      "name": "Photon",
+      "real_name": "Monica Rambeau",
+      "actor": "Teyonah Parris",
+      "home_universe": "earth-616",
+      "species": "Human (enhanced)",
+      "teams": [
+        "the-marvels"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "displaced",
+      "status_note": "Sealed the rupture from the far side and woke beside Beast and Binary, a version of her mother. The Marvels does not identify this Earth by number.",
+      "first_title": "captain-marvel",
+      "titles": [
+        "captain-marvel",
+        "wandavision",
+        "the-marvels"
+      ],
+      "powers": [
+        "Sees and absorbs electromagnetic energy",
+        "Phasing",
+        "Flight"
+      ],
+      "bio": "Maria Rambeau's daughter, a S.W.O.R.D. agent who gained powers passing through Wanda's Hex. She joined Carol and Kamala as the Marvels and gave up her place in her own universe to close a rupture. Akira Akbar played her as a child in Captain Marvel.",
+      "importance": 4,
+      "links": [
+        {
+          "to": "carol-danvers",
+          "type": "family",
+          "note": "aunt figure"
+        },
+        {
+          "to": "maria-rambeau",
+          "type": "family",
+          "note": "mother"
+        },
+        {
+          "to": "kamala-khan",
+          "type": "ally",
+          "note": "the Marvels"
+        },
+        {
+          "to": "nick-fury",
+          "type": "ally",
+          "note": "S.A.B.E.R."
+        },
+        {
+          "to": "wanda-maximoff",
+          "type": "ally",
+          "note": "WandaVision"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "monica-world",
+          "title": "the-marvels",
+          "note": "Stayed on the far side to close the tear. Beast and Binary found her there."
+        }
+      ]
+    },
+    {
+      "id": "riri-williams",
+      "name": "Ironheart",
+      "real_name": "Riri Williams",
+      "actor": "Dominique Thorne",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Mephisto brought Natalie back after Riri accepted his bargain. Marks appeared on Riri’s arm, but the full price is still unknown.",
+      "first_title": "black-panther-wakanda-forever",
+      "titles": [
+        "black-panther-wakanda-forever",
+        "ironheart"
+      ],
+      "powers": [
+        "Genius engineer",
+        "Ironheart armor (now magic-tech)",
+        "Built a vibranium detector"
+      ],
+      "bio": "An MIT prodigy whose vibranium detector drew Talokan's wrath, sheltered by Shuri. Back in Chicago she fused tech with magic to defeat Parker Robbins, and paid for it with a devil's bargain.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "shuri",
+          "type": "ally",
+          "note": "mentor"
+        },
+        {
+          "to": "natalie-washington",
+          "type": "ally",
+          "note": "best friend"
+        },
+        {
+          "to": "mephisto",
+          "type": "enemy",
+          "note": "bargain for Natalie"
+        },
+        {
+          "to": "parker-robbins",
+          "type": "enemy",
+          "note": "the Hood"
+        },
+        {
+          "to": "tony-stark",
+          "type": "successor",
+          "note": "spiritual heir"
+        },
+        {
+          "to": "namor",
+          "type": "enemy",
+          "note": "hunted her"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "natalie-washington",
+      "name": "Natalie Washington",
+      "real_name": "Natalie Washington",
+      "actor": "Lyric Ross",
+      "home_universe": "earth-616",
+      "species": "Human (resurrected)",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Mephisto restored the real Natalie, not the AI that Riri modeled on her.",
+      "first_title": "ironheart",
+      "titles": [
+        "ironheart"
+      ],
+      "powers": [
+        "Formerly the suit AI N.A.T.A.L.I.E."
+      ],
+      "bio": "Riri's best friend, killed in a drive-by; Riri rebuilt her as an AI and then brought her back for real via Mephisto.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "riri-williams",
+          "type": "ally",
+          "note": "best friend"
+        },
+        {
+          "to": "mephisto",
+          "type": "enemy",
+          "note": "revived her"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "billy-maximoff",
+      "name": "Wiccan",
+      "real_name": "Billy Maximoff",
+      "actor": "Joe Locke",
+      "home_universe": "earth-616",
+      "species": "Human (witch)",
+      "teams": [
+        "young-avengers"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Living in Eastview; reunited with Tommy and helped restore Vision in VisionQuest's finale.",
+      "first_title": "wandavision",
+      "titles": [
+        "wandavision",
+        "agatha-all-along",
+        "vision-quest"
+      ],
+      "powers": [
+        "Chaos magic and spellcasting",
+        "Reality-altering magic"
+      ],
+      "bio": "One of Wanda's Westview twins, whose soul slipped into teen Billy Kaplan's body. He walked the Witches' Road with Agatha and learned he is a powerful witch. Julian Hilliard played him as a child.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "wanda-maximoff",
+          "type": "family",
+          "note": "mother"
+        },
+        {
+          "to": "tommy-maximoff",
+          "type": "family",
+          "note": "twin"
+        },
+        {
+          "to": "vision",
+          "type": "family",
+          "note": "father"
+        },
+        {
+          "to": "agatha-harkness",
+          "type": "mentor",
+          "note": "frenemy"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "tommy-maximoff",
+      "name": "Speed",
+      "real_name": "Thomas Shepherd (Tommy Maximoff)",
+      "actor": "Ruaridh Mollica",
+      "home_universe": "earth-616",
+      "species": "Human (speedster)",
+      "teams": [],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Reunited with Billy, helped restart Vision’s core and made plans to meet his family in Eastview.",
+      "first_title": "wandavision",
+      "titles": [
+        "wandavision",
+        "vision-quest"
+      ],
+      "powers": [
+        "Super-speed",
+        "Phasing and energy redirection"
+      ],
+      "bio": "Billy gave his twin’s soul a second chance in the body of Thomas Shepherd. On the run with Lisa, Tommy used his speed to help save Vision. Jett Klyne played the younger Tommy.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "vision",
+          "type": "family",
+          "note": "father"
+        },
+        {
+          "to": "billy-maximoff",
+          "type": "family",
+          "note": "twin"
+        },
+        {
+          "to": "wanda-maximoff",
+          "type": "family",
+          "note": "mother"
+        },
+        {
+          "to": "ultron",
+          "type": "enemy",
+          "note": "VisionQuest"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "pietro-maximoff",
+      "name": "Quicksilver",
+      "real_name": "Pietro Maximoff",
+      "actor": "Aaron Taylor-Johnson",
+      "home_universe": "earth-616",
+      "species": "Human (enhanced)",
+      "teams": [
+        "avengers"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "dead",
+      "status_note": "Killed protecting Clint in Sokovia (Age of Ultron).",
+      "first_title": "captain-america-the-winter-soldier",
+      "titles": [
+        "captain-america-the-winter-soldier",
+        "avengers-age-of-ultron"
+      ],
+      "powers": [
+        "Super-speed"
+      ],
+      "bio": "Wanda's twin, a HYDRA volunteer who joined the Avengers and died in Sokovia. WandaVision's 'Pietro' was an impostor.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "wanda-maximoff",
+          "type": "family",
+          "note": "twin"
+        },
+        {
+          "to": "clint-barton",
+          "type": "ally",
+          "note": "saved him"
+        },
+        {
+          "to": "ultron",
+          "type": "enemy",
+          "note": "Sokovia"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "shuri",
+      "name": "Black Panther",
+      "real_name": "Shuri",
+      "actor": "Letitia Wright",
+      "home_universe": "earth-616",
+      "species": "Human (Heart-Shaped Herb)",
+      "teams": [
+        "wakanda"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Black Panther after Wakanda Forever; spared Namor, made a fragile truce with Talokan, and met T'Challa's son in Haiti.",
+      "first_title": "black-panther",
+      "titles": [
+        "black-panther",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "black-panther-wakanda-forever"
+      ],
+      "powers": [
+        "Genius inventor",
+        "Black Panther suit",
+        "Heart-Shaped Herb enhancement"
+      ],
+      "bio": "Wakanda's tech genius, who tried to save Vision and lost her brother and mother in quick succession. She rebuilt the Herb, took the mantle and chose mercy over war.",
+      "importance": 4,
+      "links": [
+        {
+          "to": "tchalla",
+          "type": "family",
+          "note": "brother"
+        },
+        {
+          "to": "ramonda",
+          "type": "family",
+          "note": "mother"
+        },
+        {
+          "to": "namor",
+          "type": "enemy",
+          "note": "uneasy truce"
+        },
+        {
+          "to": "riri-williams",
+          "type": "ally",
+          "note": "protégé"
+        },
+        {
+          "to": "mbaku",
+          "type": "ally",
+          "note": "advisor"
+        },
+        {
+          "to": "okoye",
+          "type": "ally",
+          "note": "general"
+        },
+        {
+          "to": "toussaint",
+          "type": "family",
+          "note": "nephew"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "other",
+          "title": "black-panther-wakanda-forever",
+          "note": "Met Killmonger on the Ancestral Plane after taking the synthetic herb."
+        }
+      ]
+    },
+    {
+      "id": "mbaku",
+      "name": "M'Baku",
+      "real_name": "M'Baku",
+      "actor": "Winston Duke",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "wakanda"
+      ],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Succeeded to Wakanda’s throne after Shuri declined to challenge him. Shuri retains the Black Panther mantle.",
+      "first_title": "black-panther",
+      "titles": [
+        "black-panther",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "black-panther-wakanda-forever"
+      ],
+      "powers": [
+        "Great strength",
+        "Jabari warrior"
+      ],
+      "bio": "Once T'Challa's challenger, he became Wakanda's loyal protector and Shuri's blunt advisor.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "tchalla",
+          "type": "ally",
+          "note": "old rival"
+        },
+        {
+          "to": "shuri",
+          "type": "ally",
+          "note": "adviser"
+        },
+        {
+          "to": "okoye",
+          "type": "ally",
+          "note": "fellow warrior"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "okoye",
+      "name": "Okoye",
+      "real_name": "Okoye",
+      "actor": "Danai Gurira",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "wakanda"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Stripped of her Dora Milaje rank, now fighting as a Midnight Angel (Wakanda Forever).",
+      "first_title": "black-panther",
+      "titles": [
+        "black-panther",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "black-panther-wakanda-forever"
+      ],
+      "powers": [
+        "Spear mastery",
+        "Midnight Angel armor"
+      ],
+      "bio": "General of the Dora Milaje and Wakanda's fiercest loyalist, demoted after Riri's abduction.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "tchalla",
+          "type": "ally",
+          "note": "king"
+        },
+        {
+          "to": "shuri",
+          "type": "ally",
+          "note": "queen"
+        },
+        {
+          "to": "ramonda",
+          "type": "ally",
+          "note": "queen mother"
+        },
+        {
+          "to": "natasha-romanoff",
+          "type": "ally",
+          "note": "post-Snap Avengers"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "nakia",
+      "name": "Nakia",
+      "real_name": "Nakia",
+      "actor": "Lupita Nyong'o",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "wakanda"
+      ],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Living in Haiti, raising T'Challa's son Toussaint.",
+      "first_title": "black-panther",
+      "titles": [
+        "black-panther",
+        "black-panther-wakanda-forever"
+      ],
+      "powers": [
+        "War Dog spy",
+        "Combat skills"
+      ],
+      "bio": "A War Dog spy and T'Challa's love, who hid their son from the world after the Snap.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "tchalla",
+          "type": "romance",
+          "note": "partner"
+        },
+        {
+          "to": "toussaint",
+          "type": "family",
+          "note": "son"
+        },
+        {
+          "to": "shuri",
+          "type": "ally",
+          "note": "friend"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "ramonda",
+      "name": "Queen Ramonda",
+      "real_name": "Ramonda",
+      "actor": "Angela Bassett",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "wakanda"
+      ],
+      "category": "ally",
+      "status_pre_doomsday": "dead",
+      "status_note": "Drowned saving Riri during Talokan's attack (Wakanda Forever).",
+      "first_title": "black-panther",
+      "titles": [
+        "black-panther",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "black-panther-wakanda-forever"
+      ],
+      "powers": [
+        "Queen of Wakanda"
+      ],
+      "bio": "T'Challa and Shuri's mother, who ruled Wakanda after his death.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "tchalla",
+          "type": "family",
+          "note": "son"
+        },
+        {
+          "to": "shuri",
+          "type": "family",
+          "note": "daughter"
+        },
+        {
+          "to": "namor",
+          "type": "killed",
+          "note": "died in his attack"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "toussaint",
+      "name": "Toussaint",
+      "real_name": "T'Challa (son)",
+      "actor": "Divine Love Konadu-Sun",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "wakanda"
+      ],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "A child in Haiti who now knows he is T'Challa's son (Wakanda Forever mid-credits).",
+      "first_title": "black-panther-wakanda-forever",
+      "titles": [
+        "black-panther-wakanda-forever"
+      ],
+      "powers": [],
+      "bio": "T'Challa and Nakia's secret son, heir to a royal legacy.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "tchalla",
+          "type": "family",
+          "note": "father"
+        },
+        {
+          "to": "nakia",
+          "type": "family",
+          "note": "mother"
+        },
+        {
+          "to": "shuri",
+          "type": "family",
+          "note": "aunt"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "everett-ross",
+      "name": "Everett Ross",
+      "real_name": "Everett K. Ross",
+      "actor": "Martin Freeman",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Freed alongside Rhodey from the Skrulls’ compound. The length of his captivity is unclear.",
+      "first_title": "captain-america-civil-war",
+      "titles": [
+        "captain-america-civil-war",
+        "black-panther",
+        "black-panther-wakanda-forever",
+        "secret-invasion"
+      ],
+      "powers": [
+        "CIA tradecraft",
+        "Pilot"
+      ],
+      "bio": "A CIA agent who became Wakanda's man in Washington, defying his ex-wife Val to protect them.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "valentina-allegra-de-fontaine",
+          "type": "enemy",
+          "note": "ex-wife"
+        },
+        {
+          "to": "shuri",
+          "type": "ally",
+          "note": "friend"
+        },
+        {
+          "to": "okoye",
+          "type": "ally",
+          "note": "rescued him"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "namor",
+      "name": "Namor",
+      "real_name": "K'uk'ulkan",
+      "actor": "Tenoch Huerta Mejía",
+      "home_universe": "earth-616",
+      "species": "Talokanil (mutant)",
+      "teams": [
+        "talokan"
+      ],
+      "category": "antihero",
+      "status_pre_doomsday": "alive",
+      "status_note": "King of Talokan; accepted Shuri's mercy and a truce, while privately expecting the surface world to turn on Wakanda.",
+      "first_title": "black-panther-wakanda-forever",
+      "titles": [
+        "black-panther-wakanda-forever"
+      ],
+      "powers": [
+        "Flight via ankle wings",
+        "Superhuman strength",
+        "Amphibious",
+        "Centuries-long lifespan"
+      ],
+      "bio": "A Mayan-descended mutant who built an undersea empire powered by vibranium. He waged war on Wakanda to protect Talokan's secret, then yielded to Shuri.",
+      "importance": 4,
+      "links": [
+        {
+          "to": "shuri",
+          "type": "enemy",
+          "note": "truce"
+        },
+        {
+          "to": "namora",
+          "type": "ally",
+          "note": "cousin and general"
+        },
+        {
+          "to": "attuma",
+          "type": "ally",
+          "note": "warrior"
+        },
+        {
+          "to": "riri-williams",
+          "type": "enemy",
+          "note": "hunted her"
+        },
+        {
+          "to": "ramonda",
+          "type": "killed",
+          "note": "died in his attack"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "namora",
+      "name": "Namora",
+      "real_name": "Namora",
+      "actor": "Mabel Cadena",
+      "home_universe": "earth-616",
+      "species": "Talokanil",
+      "teams": [
+        "talokan"
+      ],
+      "category": "antihero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Namor's warrior cousin, in Talokan after Wakanda Forever.",
+      "first_title": "black-panther-wakanda-forever",
+      "titles": [
+        "black-panther-wakanda-forever"
+      ],
+      "powers": [
+        "Amphibious strength",
+        "Spear combat"
+      ],
+      "bio": "A fierce Talokan general who questioned Namor's truce with Wakanda.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "namor",
+          "type": "family",
+          "note": "cousin"
+        },
+        {
+          "to": "attuma",
+          "type": "ally",
+          "note": "comrade"
+        },
+        {
+          "to": "shuri",
+          "type": "enemy",
+          "note": "Wakanda war"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "attuma",
+      "name": "Attuma",
+      "real_name": "Attuma",
+      "actor": "Alex Livinalli",
+      "home_universe": "earth-616",
+      "species": "Talokanil",
+      "teams": [
+        "talokan"
+      ],
+      "category": "antihero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Talokan warrior, still serving Namor after Wakanda Forever.",
+      "first_title": "black-panther-wakanda-forever",
+      "titles": [
+        "black-panther-wakanda-forever"
+      ],
+      "powers": [
+        "Amphibious strength",
+        "Bladed combat"
+      ],
+      "bio": "One of Namor's top warriors, who dueled Okoye.",
+      "importance": 1,
+      "links": [
+        {
+          "to": "namor",
+          "type": "ally",
+          "note": "king"
+        },
+        {
+          "to": "namora",
+          "type": "ally",
+          "note": "comrade"
+        },
+        {
+          "to": "okoye",
+          "type": "enemy",
+          "note": "Wakanda Forever"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "peter-quill",
+      "name": "Star-Lord",
+      "real_name": "Peter Jason Quill",
+      "actor": "Chris Pratt",
+      "home_universe": "earth-616",
+      "species": "Human-Celestial hybrid",
+      "teams": [
+        "guardians",
+        "ravagers"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Left the Guardians after Vol. 3 to live with his grandfather on Earth; the credits promise Star-Lord will return.",
+      "first_title": "guardians-of-the-galaxy",
+      "titles": [
+        "guardians-of-the-galaxy",
+        "guardians-of-the-galaxy-vol-2",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "thor-love-and-thunder",
+        "guardians-holiday-special",
+        "guardians-of-the-galaxy-vol-3"
+      ],
+      "powers": [
+        "Element guns and jet boots",
+        "Pilot",
+        "Leader"
+      ],
+      "bio": "Abducted from Earth as a boy, he grew up a Ravager and formed the Guardians. He killed his Celestial father Ego, lost Gamora to Thanos, and finally went home.",
+      "importance": 4,
+      "links": [
+        {
+          "to": "gamora",
+          "type": "romance",
+          "note": "lost love"
+        },
+        {
+          "to": "gamora-2014",
+          "type": "romance",
+          "note": "variant"
+        },
+        {
+          "to": "ego",
+          "type": "killed",
+          "note": "father"
+        },
+        {
+          "to": "yondu-udonta",
+          "type": "family",
+          "note": "adoptive father"
+        },
+        {
+          "to": "rocket",
+          "type": "ally",
+          "note": "friend"
+        },
+        {
+          "to": "mantis",
+          "type": "family",
+          "note": "half-sister"
+        },
+        {
+          "to": "thanos",
+          "type": "enemy",
+          "note": "killed Gamora"
+        },
+        {
+          "to": "thor",
+          "type": "ally",
+          "note": "teammate"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "gamora",
+      "name": "Gamora",
+      "real_name": "Gamora",
+      "actor": "Zoe Saldaña",
+      "home_universe": "earth-616",
+      "species": "Zehoberei",
+      "teams": [
+        "guardians"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "dead",
+      "status_note": "Thrown to her death by Thanos on Vormir (Infinity War); her 2014 variant (gamora-2014) survives as a Ravager.",
+      "first_title": "guardians-of-the-galaxy",
+      "titles": [
+        "guardians-of-the-galaxy",
+        "guardians-of-the-galaxy-vol-2",
+        "avengers-infinity-war"
+      ],
+      "powers": [
+        "Elite assassin",
+        "Enhanced cybernetics"
+      ],
+      "bio": "Thanos's adopted daughter who rebelled and found family with the Guardians. Thanos sacrificed her for the Soul Stone.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "thanos",
+          "type": "killed",
+          "note": "killed her"
+        },
+        {
+          "to": "nebula",
+          "type": "family",
+          "note": "sister"
+        },
+        {
+          "to": "peter-quill",
+          "type": "romance",
+          "note": "love"
+        },
+        {
+          "to": "gamora-2014",
+          "type": "variant",
+          "note": "past self"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "rocket",
+      "name": "Rocket",
+      "real_name": "Rocket (89P13)",
+      "actor": "Bradley Cooper (voice)",
+      "home_universe": "earth-616",
+      "species": "Uplifted raccoon",
+      "teams": [
+        "guardians",
+        "avengers"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "New captain of the Guardians after Vol. 3.",
+      "first_title": "guardians-of-the-galaxy",
+      "titles": [
+        "guardians-of-the-galaxy",
+        "guardians-of-the-galaxy-vol-2",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "thor-love-and-thunder",
+        "guardians-holiday-special",
+        "guardians-of-the-galaxy-vol-3"
+      ],
+      "powers": [
+        "Engineering genius",
+        "Weapons expert",
+        "Pilot"
+      ],
+      "bio": "A raccoon uplifted by the High Evolutionary, sarcastic and brilliant. He survived the Snap, joined the time heist, and finally confronted his creator.",
+      "importance": 4,
+      "links": [
+        {
+          "to": "groot",
+          "type": "ally",
+          "note": "best friend"
+        },
+        {
+          "to": "peter-quill",
+          "type": "ally",
+          "note": "teammate"
+        },
+        {
+          "to": "high-evolutionary",
+          "type": "enemy",
+          "note": "creator"
+        },
+        {
+          "to": "thor",
+          "type": "ally",
+          "note": "Infinity War"
+        },
+        {
+          "to": "nebula",
+          "type": "ally",
+          "note": "post-Snap"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "other",
+          "title": "avengers-endgame",
+          "note": "Time heist to Asgard, 2013"
+        },
+        {
+          "to": "quantum-realm",
+          "title": "avengers-endgame",
+          "note": "Used the Quantum Realm as the Time Heist route, not a separate destination Earth."
+        }
+      ]
+    },
+    {
+      "id": "groot",
+      "name": "Groot",
+      "real_name": "Groot",
+      "actor": "Vin Diesel (voice)",
+      "home_universe": "earth-616",
+      "species": "Flora colossus",
+      "teams": [
+        "guardians",
+        "avengers"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Fully grown, serving in Rocket's Guardians after Vol. 3.",
+      "first_title": "guardians-of-the-galaxy",
+      "titles": [
+        "guardians-of-the-galaxy",
+        "guardians-of-the-galaxy-vol-2",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "thor-love-and-thunder",
+        "guardians-holiday-special",
+        "guardians-of-the-galaxy-vol-3"
+      ],
+      "powers": [
+        "Regrowth and branch manipulation",
+        "Great strength"
+      ],
+      "bio": "The original Groot died saving the team in 2014; this is his regrown offspring, from sapling to giant.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "rocket",
+          "type": "ally",
+          "note": "best friend"
+        },
+        {
+          "to": "peter-quill",
+          "type": "ally",
+          "note": "teammate"
+        },
+        {
+          "to": "thor",
+          "type": "ally",
+          "note": "made Stormbreaker's handle"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "drax",
+      "name": "Drax",
+      "real_name": "Drax",
+      "actor": "Dave Bautista",
+      "home_universe": "earth-616",
+      "species": "Alien (unspecified)",
+      "teams": [
+        "guardians"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Stayed on Knowhere caring for the children rescued in Vol. 3.",
+      "first_title": "guardians-of-the-galaxy",
+      "titles": [
+        "guardians-of-the-galaxy",
+        "guardians-of-the-galaxy-vol-2",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "thor-love-and-thunder",
+        "guardians-holiday-special",
+        "guardians-of-the-galaxy-vol-3"
+      ],
+      "powers": [
+        "Great strength",
+        "Blades"
+      ],
+      "bio": "A literal-minded warrior who lost his family to Ronan and Thanos, and found new purpose as a father figure.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "mantis",
+          "type": "ally",
+          "note": "best friend"
+        },
+        {
+          "to": "peter-quill",
+          "type": "ally",
+          "note": "teammate"
+        },
+        {
+          "to": "thanos",
+          "type": "enemy",
+          "note": "killed his family"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "mantis",
+      "name": "Mantis",
+      "real_name": "Mantis",
+      "actor": "Pom Klementieff",
+      "home_universe": "earth-616",
+      "species": "Celestial hybrid",
+      "teams": [
+        "guardians"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Left the Guardians after Vol. 3 to find her own path.",
+      "first_title": "guardians-of-the-galaxy-vol-2",
+      "titles": [
+        "guardians-of-the-galaxy-vol-2",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "thor-love-and-thunder",
+        "guardians-holiday-special",
+        "guardians-of-the-galaxy-vol-3"
+      ],
+      "powers": [
+        "Empathic touch: sense and alter emotions",
+        "Sleep induction"
+      ],
+      "bio": "Ego's servant and secret daughter, who joined the Guardians and grew into her own person.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "peter-quill",
+          "type": "family",
+          "note": "half-brother"
+        },
+        {
+          "to": "drax",
+          "type": "ally",
+          "note": "best friend"
+        },
+        {
+          "to": "ego",
+          "type": "family",
+          "note": "father"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "nebula",
+      "name": "Nebula",
+      "real_name": "Nebula",
+      "actor": "Karen Gillan",
+      "home_universe": "earth-616",
+      "species": "Luphomoid cyborg",
+      "teams": [
+        "guardians",
+        "avengers"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Stayed to lead and rebuild Knowhere after Vol. 3.",
+      "first_title": "guardians-of-the-galaxy",
+      "titles": [
+        "guardians-of-the-galaxy",
+        "guardians-of-the-galaxy-vol-2",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "thor-love-and-thunder",
+        "guardians-holiday-special",
+        "guardians-of-the-galaxy-vol-3"
+      ],
+      "powers": [
+        "Cybernetic body",
+        "Assassin skills"
+      ],
+      "bio": "Thanos's abused daughter who reconciled with Gamora, was stranded in space with Tony, and killed her own 2014 self during the time heist.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "gamora",
+          "type": "family",
+          "note": "sister"
+        },
+        {
+          "to": "thanos",
+          "type": "enemy",
+          "note": "father"
+        },
+        {
+          "to": "tony-stark",
+          "type": "ally",
+          "note": "stranded together"
+        },
+        {
+          "to": "rocket",
+          "type": "ally",
+          "note": "teammate"
+        },
+        {
+          "to": "james-rhodes",
+          "type": "ally",
+          "note": "time heist"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "branch-2014",
+          "title": "avengers-endgame",
+          "note": "Time heist, Morag 2014"
+        },
+        {
+          "to": "quantum-realm",
+          "title": "avengers-endgame",
+          "note": "Used the Quantum Realm as the Time Heist route, not a separate destination Earth."
+        },
+        {
+          "to": "earth-616",
+          "title": "avengers-endgame",
+          "note": "Brought back to 2023 aboard the invading Thanos’s ship, not by her own return jump."
+        }
+      ]
+    },
+    {
+      "id": "kraglin",
+      "name": "Kraglin",
+      "real_name": "Kraglin Obfonteri",
+      "actor": "Sean Gunn",
+      "home_universe": "earth-616",
+      "species": "Xandarian",
+      "teams": [
+        "guardians",
+        "ravagers"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Mastered Yondu’s arrow and joined Rocket’s new Guardians, seen on a mission together in the Vol. 3 credits.",
+      "first_title": "guardians-of-the-galaxy",
+      "titles": [
+        "guardians-of-the-galaxy",
+        "guardians-of-the-galaxy-vol-2",
+        "avengers-endgame",
+        "thor-love-and-thunder",
+        "guardians-holiday-special",
+        "guardians-of-the-galaxy-vol-3"
+      ],
+      "powers": [
+        "Yaka arrow",
+        "Pilot"
+      ],
+      "bio": "Yondu's loyal first mate turned Guardian.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "yondu-udonta",
+          "type": "ally",
+          "note": "captain"
+        },
+        {
+          "to": "cosmo",
+          "type": "ally",
+          "note": "partner"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "cosmo",
+      "name": "Cosmo",
+      "real_name": "Cosmo",
+      "actor": "Maria Bakalova (voice)",
+      "home_universe": "earth-616",
+      "species": "Telepathic dog",
+      "teams": [
+        "guardians"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Member of Rocket's new Guardians.",
+      "first_title": "guardians-of-the-galaxy",
+      "titles": [
+        "guardians-of-the-galaxy",
+        "guardians-holiday-special",
+        "guardians-of-the-galaxy-vol-3"
+      ],
+      "powers": [
+        "Telepathy",
+        "Telekinesis"
+      ],
+      "bio": "A Soviet space dog who gained psychic powers and became Knowhere's security chief.",
+      "importance": 1,
+      "links": [
+        {
+          "to": "kraglin",
+          "type": "ally",
+          "note": "partner"
+        },
+        {
+          "to": "rocket",
+          "type": "ally",
+          "note": "captain"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "yondu-udonta",
+      "name": "Yondu",
+      "real_name": "Yondu Udonta",
+      "actor": "Michael Rooker",
+      "home_universe": "earth-616",
+      "species": "Centaurian",
+      "teams": [
+        "ravagers"
+      ],
+      "category": "antihero",
+      "status_pre_doomsday": "dead",
+      "status_note": "Died saving Peter Quill on Ego's planet (Vol. 2).",
+      "first_title": "guardians-of-the-galaxy",
+      "titles": [
+        "guardians-of-the-galaxy",
+        "guardians-of-the-galaxy-vol-2"
+      ],
+      "powers": [
+        "Whistle-controlled Yaka arrow"
+      ],
+      "bio": "The Ravager who abducted Peter and raised him, revealing his love only at the end.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "peter-quill",
+          "type": "family",
+          "note": "adoptive son"
+        },
+        {
+          "to": "kraglin",
+          "type": "ally",
+          "note": "first mate"
+        },
+        {
+          "to": "ego",
+          "type": "enemy",
+          "note": "Vol. 2"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "adam-warlock",
+      "name": "Adam Warlock",
+      "real_name": "Adam Warlock",
+      "actor": "Will Poulter",
+      "home_universe": "earth-616",
+      "species": "Sovereign (artificial)",
+      "teams": [
+        "guardians"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Joined Rocket's Guardians after Vol. 3.",
+      "first_title": "guardians-of-the-galaxy-vol-2",
+      "titles": [
+        "guardians-of-the-galaxy-vol-2",
+        "guardians-of-the-galaxy-vol-3"
+      ],
+      "powers": [
+        "Flight",
+        "Superhuman strength",
+        "Energy manipulation"
+      ],
+      "bio": "A golden being grown by the Sovereign to destroy the Guardians, redeemed after Groot spared him. Vol. 2's post-credits showed his cocoon.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "rocket",
+          "type": "ally",
+          "note": "captain"
+        },
+        {
+          "to": "groot",
+          "type": "ally",
+          "note": "saved him"
+        },
+        {
+          "to": "phyla",
+          "type": "ally",
+          "note": "teammate"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "phyla",
+      "name": "Phyla",
+      "real_name": "Phyla",
+      "actor": "Kai Zen",
+      "home_universe": "earth-616",
+      "species": "Modified humanoid",
+      "teams": [
+        "guardians"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Fights alongside Rocket’s new Guardians in the first Vol. 3 credits scene.",
+      "first_title": "guardians-of-the-galaxy-vol-3",
+      "titles": [
+        "guardians-of-the-galaxy-vol-3"
+      ],
+      "powers": [
+        "Enhanced strength"
+      ],
+      "bio": "A child freed from the High Evolutionary's labs who joined the Guardians.",
+      "importance": 1,
+      "links": [
+        {
+          "to": "rocket",
+          "type": "ally",
+          "note": "captain"
+        },
+        {
+          "to": "adam-warlock",
+          "type": "ally",
+          "note": "teammate"
+        },
+        {
+          "to": "high-evolutionary",
+          "type": "enemy",
+          "note": "experimented on her"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "odin",
+      "name": "Odin",
+      "real_name": "Odin Borson",
+      "actor": "Anthony Hopkins",
+      "home_universe": "earth-616",
+      "species": "Asgardian",
+      "teams": [
+        "asgard"
+      ],
+      "category": "ally",
+      "status_pre_doomsday": "dead",
+      "status_note": "Faded into light on a Norwegian cliff, releasing Hela (Thor: Ragnarok).",
+      "first_title": "thor",
+      "titles": [
+        "thor",
+        "thor-the-dark-world",
+        "thor-ragnarok"
+      ],
+      "powers": [
+        "Odinforce",
+        "Allfather's wisdom"
+      ],
+      "bio": "Asgard's king who banished Thor to teach him humility and hid his brutal conquering past with Hela.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "thor",
+          "type": "family",
+          "note": "son"
+        },
+        {
+          "to": "loki-616",
+          "type": "family",
+          "note": "adopted son"
+        },
+        {
+          "to": "hela",
+          "type": "family",
+          "note": "daughter"
+        },
+        {
+          "to": "frigga",
+          "type": "romance",
+          "note": "wife"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "frigga",
+      "name": "Frigga",
+      "real_name": "Frigga",
+      "actor": "Rene Russo",
+      "home_universe": "earth-616",
+      "species": "Asgardian",
+      "teams": [
+        "asgard"
+      ],
+      "category": "ally",
+      "status_pre_doomsday": "dead",
+      "status_note": "Killed defending Jane from the Dark Elves (The Dark World).",
+      "first_title": "thor",
+      "titles": [
+        "thor",
+        "thor-the-dark-world",
+        "avengers-endgame"
+      ],
+      "powers": [
+        "Sorcery",
+        "Combat skill"
+      ],
+      "bio": "Asgard's queen, who taught Loki magic and counselled Thor during his 2013 time-heist visit.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "odin",
+          "type": "romance",
+          "note": "husband"
+        },
+        {
+          "to": "thor",
+          "type": "family",
+          "note": "son"
+        },
+        {
+          "to": "loki-616",
+          "type": "family",
+          "note": "son"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "valkyrie",
+      "name": "Valkyrie",
+      "real_name": "Brunnhilde (not named on screen)",
+      "actor": "Tessa Thompson",
+      "home_universe": "earth-616",
+      "species": "Asgardian",
+      "teams": [
+        "asgard",
+        "revengers",
+        "avengers"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "King of New Asgard in Norway (Love and Thunder).",
+      "first_title": "thor-ragnarok",
+      "titles": [
+        "thor-ragnarok",
+        "avengers-endgame",
+        "thor-love-and-thunder"
+      ],
+      "powers": [
+        "Valkyrie combat",
+        "Pegasus rider",
+        "Longevity"
+      ],
+      "bio": "Last of Asgard's Valkyries, a hard-drinking scavenger on Sakaar who rejoined the fight and became king of the Asgardian refugees.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "thor",
+          "type": "ally",
+          "note": "friend"
+        },
+        {
+          "to": "korg",
+          "type": "ally",
+          "note": "Revenger"
+        },
+        {
+          "to": "jane-foster",
+          "type": "ally",
+          "note": "friend"
+        },
+        {
+          "to": "hela",
+          "type": "enemy",
+          "note": "killed her sisters"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "heimdall",
+      "name": "Heimdall",
+      "real_name": "Heimdall",
+      "actor": "Idris Elba",
+      "home_universe": "earth-616",
+      "species": "Asgardian",
+      "teams": [
+        "asgard"
+      ],
+      "category": "ally",
+      "status_pre_doomsday": "dead",
+      "status_note": "Killed by Thanos aboard the Asgardian ship (Infinity War); later seen welcoming Jane in Valhalla.",
+      "first_title": "thor",
+      "titles": [
+        "thor",
+        "thor-the-dark-world",
+        "avengers-age-of-ultron",
+        "thor-ragnarok",
+        "avengers-infinity-war",
+        "thor-love-and-thunder"
+      ],
+      "powers": [
+        "All-seeing sight",
+        "Bifrost guardian"
+      ],
+      "bio": "Asgard's all-seeing gatekeeper, who sent Hulk to Earth with his last strength.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "thor",
+          "type": "ally",
+          "note": "friend"
+        },
+        {
+          "to": "thanos",
+          "type": "killed",
+          "note": "killed him"
+        },
+        {
+          "to": "jane-foster",
+          "type": "ally",
+          "note": "Valhalla"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "other",
+          "title": "thor-love-and-thunder",
+          "note": "Appeared at Valhalla’s gates to welcome Jane after death."
+        }
+      ]
+    },
+    {
+      "id": "sif",
+      "name": "Sif",
+      "real_name": "Sif",
+      "actor": "Jaimie Alexander",
+      "home_universe": "earth-616",
+      "species": "Asgardian",
+      "teams": [
+        "asgard"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Survived Gorr’s attack and now helps Valkyrie train New Asgard’s children.",
+      "first_title": "thor",
+      "titles": [
+        "thor",
+        "thor-the-dark-world",
+        "loki-s1",
+        "thor-love-and-thunder"
+      ],
+      "powers": [
+        "Warrior",
+        "Glaive mastery"
+      ],
+      "bio": "Asgard's finest shieldmaiden and Thor's longtime comrade.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "thor",
+          "type": "ally",
+          "note": "comrade"
+        },
+        {
+          "to": "loki-616",
+          "type": "enemy",
+          "note": "old foe"
+        },
+        {
+          "to": "gorr",
+          "type": "enemy",
+          "note": "wounded her"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "jane-foster",
+      "name": "Mighty Thor",
+      "real_name": "Jane Foster",
+      "actor": "Natalie Portman",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "asgard"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "dead",
+      "status_note": "Died of cancer after the final battle with Gorr; welcomed into Valhalla (Love and Thunder).",
+      "first_title": "thor",
+      "titles": [
+        "thor",
+        "thor-the-dark-world",
+        "avengers-endgame",
+        "thor-love-and-thunder"
+      ],
+      "powers": [
+        "Astrophysicist",
+        "Wielded reforged Mjolnir"
+      ],
+      "bio": "An astrophysicist who fell for Thor, hosted the Aether, and wielded Mjolnir as the Mighty Thor while fighting cancer.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "thor",
+          "type": "romance",
+          "note": "great love"
+        },
+        {
+          "to": "darcy-lewis",
+          "type": "ally",
+          "note": "intern"
+        },
+        {
+          "to": "erik-selvig",
+          "type": "mentor",
+          "note": "colleague"
+        },
+        {
+          "to": "gorr",
+          "type": "enemy",
+          "note": "God Butcher"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "other",
+          "title": "thor-love-and-thunder",
+          "note": "Died in Eternity’s realm and was welcomed into Valhalla."
+        }
+      ]
+    },
+    {
+      "id": "korg",
+      "name": "Korg",
+      "real_name": "Korg",
+      "actor": "Taika Waititi",
+      "home_universe": "earth-616",
+      "species": "Kronan",
+      "teams": [
+        "revengers",
+        "asgard"
+      ],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Living with a new partner on New Asgard (Love and Thunder).",
+      "first_title": "thor-ragnarok",
+      "titles": [
+        "thor-ragnarok",
+        "avengers-endgame",
+        "thor-love-and-thunder"
+      ],
+      "powers": [
+        "Rock body"
+      ],
+      "bio": "A soft-spoken rock gladiator who joined Thor's Revengers.",
+      "importance": 1,
+      "links": [
+        {
+          "to": "thor",
+          "type": "ally",
+          "note": "friend"
+        },
+        {
+          "to": "valkyrie",
+          "type": "ally",
+          "note": "Revenger"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "love",
+      "name": "Love",
+      "real_name": "Love",
+      "actor": "India Rose Hemsworth",
+      "home_universe": "earth-616",
+      "species": "Revived child (Eternity-blessed)",
+      "teams": [
+        "asgard"
+      ],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Traveling the cosmos with Thor as his adopted daughter.",
+      "first_title": "thor-love-and-thunder",
+      "titles": [
+        "thor-love-and-thunder"
+      ],
+      "powers": [
+        "Powers granted by Eternity",
+        "Wields Stormbreaker"
+      ],
+      "bio": "Gorr's daughter, resurrected by Eternity and adopted by Thor.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "thor",
+          "type": "family",
+          "note": "adoptive father"
+        },
+        {
+          "to": "gorr",
+          "type": "family",
+          "note": "father"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "other",
+          "title": "thor-love-and-thunder",
+          "note": "Restored to life in Eternity’s realm by her father’s wish."
+        }
+      ]
+    },
+    {
+      "id": "loki-616",
+      "name": "Loki (Sacred Timeline original)",
+      "real_name": "Loki Laufeyson",
+      "actor": "Tom Hiddleston",
+      "home_universe": "earth-616",
+      "species": "Frost Giant",
+      "teams": [
+        "asgard",
+        "revengers"
+      ],
+      "category": "antihero",
+      "status_pre_doomsday": "dead",
+      "status_note": "Thanos killed him in 2018. The Loki who escaped with the Tesseract in 2012 is a different version.",
+      "first_title": "thor",
+      "titles": [
+        "thor",
+        "the-avengers",
+        "thor-the-dark-world",
+        "thor-ragnarok",
+        "avengers-infinity-war"
+      ],
+      "powers": [
+        "Illusions and sorcery",
+        "Shapeshifting",
+        "Frost Giant strength"
+      ],
+      "bio": "Thor's adopted brother, who invaded New York in 2012 and slowly turned ally by Ragnarok. He died defying Thanos. His escaped 2012 self became the TVA's Loki.",
+      "importance": 4,
+      "links": [
+        {
+          "to": "thor",
+          "type": "family",
+          "note": "brother"
+        },
+        {
+          "to": "odin",
+          "type": "family",
+          "note": "adoptive father"
+        },
+        {
+          "to": "frigga",
+          "type": "family",
+          "note": "mother"
+        },
+        {
+          "to": "thanos",
+          "type": "killed",
+          "note": "killed him"
+        },
+        {
+          "to": "loki",
+          "type": "variant",
+          "note": "2012 variant"
+        },
+        {
+          "to": "clint-barton",
+          "type": "enemy",
+          "note": "mind control"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "other",
+          "title": "thor-ragnarok",
+          "note": "Strange dropped Loki into a dimension of endless free fall for thirty minutes. This was not the TVA’s Void."
+        }
+      ]
+    },
+    {
+      "id": "sersi",
+      "name": "Sersi",
+      "real_name": "Sersi",
+      "actor": "Gemma Chan",
+      "home_universe": "earth-616",
+      "species": "Eternal",
+      "teams": [
+        "eternals"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "displaced",
+      "status_note": "Pulled into space by Arishem along with Kingo and Phastos to be judged (Eternals).",
+      "first_title": "eternals",
+      "titles": [
+        "eternals"
+      ],
+      "powers": [
+        "Matter transmutation"
+      ],
+      "bio": "Earth-loving Eternal who stopped Tiamut's emergence by turning the Celestial to stone, defying Arishem.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "dane-whitman",
+          "type": "romance",
+          "note": "boyfriend"
+        },
+        {
+          "to": "ikaris",
+          "type": "romance",
+          "note": "ex"
+        },
+        {
+          "to": "arishem",
+          "type": "enemy",
+          "note": "taken by him"
+        },
+        {
+          "to": "sprite",
+          "type": "ally",
+          "note": "made her human"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "thena",
+      "name": "Thena",
+      "real_name": "Thena",
+      "actor": "Angelina Jolie",
+      "home_universe": "earth-616",
+      "species": "Eternal",
+      "teams": [
+        "eternals"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Aboard the Domo with Makkari and Druig, where they met Eros (Eternals mid-credits).",
+      "first_title": "eternals",
+      "titles": [
+        "eternals"
+      ],
+      "powers": [
+        "Cosmic weapon forging",
+        "Warrior"
+      ],
+      "bio": "The Eternals' fiercest warrior, battling Mahd Wy'ry memory sickness.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "gilgamesh",
+          "type": "ally",
+          "note": "caretaker"
+        },
+        {
+          "to": "makkari",
+          "type": "ally",
+          "note": "shipmate"
+        },
+        {
+          "to": "eros",
+          "type": "ally",
+          "note": "met him"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "kingo",
+      "name": "Kingo",
+      "real_name": "Kingo",
+      "actor": "Kumail Nanjiani",
+      "home_universe": "earth-616",
+      "species": "Eternal",
+      "teams": [
+        "eternals"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "displaced",
+      "status_note": "Taken by Arishem with Sersi and Phastos.",
+      "first_title": "eternals",
+      "titles": [
+        "eternals"
+      ],
+      "powers": [
+        "Cosmic energy projectiles"
+      ],
+      "bio": "An Eternal who spent a century as a Bollywood star.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "sersi",
+          "type": "ally",
+          "note": "team"
+        },
+        {
+          "to": "phastos",
+          "type": "ally",
+          "note": "team"
+        },
+        {
+          "to": "arishem",
+          "type": "enemy",
+          "note": "taken"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "phastos",
+      "name": "Phastos",
+      "real_name": "Phastos",
+      "actor": "Brian Tyree Henry",
+      "home_universe": "earth-616",
+      "species": "Eternal",
+      "teams": [
+        "eternals"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "displaced",
+      "status_note": "Taken by Arishem with Sersi and Kingo, leaving his husband and son on Earth.",
+      "first_title": "eternals",
+      "titles": [
+        "eternals"
+      ],
+      "powers": [
+        "Technopathic invention"
+      ],
+      "bio": "The Eternals' inventor, who regretted nudging humanity toward the atomic bomb.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "sersi",
+          "type": "ally",
+          "note": "team"
+        },
+        {
+          "to": "kingo",
+          "type": "ally",
+          "note": "team"
+        },
+        {
+          "to": "arishem",
+          "type": "enemy",
+          "note": "taken"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "makkari",
+      "name": "Makkari",
+      "real_name": "Makkari",
+      "actor": "Lauren Ridloff",
+      "home_universe": "earth-616",
+      "species": "Eternal",
+      "teams": [
+        "eternals"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Aboard the Domo with Thena and Druig.",
+      "first_title": "eternals",
+      "titles": [
+        "eternals"
+      ],
+      "powers": [
+        "Super-speed"
+      ],
+      "bio": "A deaf speedster Eternal who helped stop Ikaris.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "druig",
+          "type": "romance",
+          "note": "partner"
+        },
+        {
+          "to": "thena",
+          "type": "ally",
+          "note": "shipmate"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "druig",
+      "name": "Druig",
+      "real_name": "Druig",
+      "actor": "Barry Keoghan",
+      "home_universe": "earth-616",
+      "species": "Eternal",
+      "teams": [
+        "eternals"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Aboard the Domo with Thena and Makkari.",
+      "first_title": "eternals",
+      "titles": [
+        "eternals"
+      ],
+      "powers": [
+        "Mind control"
+      ],
+      "bio": "A mind-controlling Eternal who walked away to shelter an Amazon tribe.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "makkari",
+          "type": "romance",
+          "note": "partner"
+        },
+        {
+          "to": "sersi",
+          "type": "ally",
+          "note": "team"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "sprite",
+      "name": "Sprite",
+      "real_name": "Sprite",
+      "actor": "Lia McHugh",
+      "home_universe": "earth-616",
+      "species": "Human (former Eternal)",
+      "teams": [
+        "eternals"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Made mortal by Sersi; now aging as a human.",
+      "first_title": "eternals",
+      "titles": [
+        "eternals"
+      ],
+      "powers": [
+        "Illusions (former)"
+      ],
+      "bio": "An Eternal stuck in a child's body who sided with Ikaris and asked to become human.",
+      "importance": 1,
+      "links": [
+        {
+          "to": "sersi",
+          "type": "ally",
+          "note": "made her human"
+        },
+        {
+          "to": "ikaris",
+          "type": "ally",
+          "note": "sided with him"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "gilgamesh",
+      "name": "Gilgamesh",
+      "real_name": "Gilgamesh",
+      "actor": "Ma Dong-seok (Don Lee)",
+      "home_universe": "earth-616",
+      "species": "Eternal",
+      "teams": [
+        "eternals"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "dead",
+      "status_note": "Killed by Kro the Deviant (Eternals).",
+      "first_title": "eternals",
+      "titles": [
+        "eternals"
+      ],
+      "powers": [
+        "Super strength"
+      ],
+      "bio": "A gentle powerhouse who cared for Thena.",
+      "importance": 1,
+      "links": [
+        {
+          "to": "thena",
+          "type": "ally",
+          "note": "protector"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "ajak",
+      "name": "Ajak",
+      "real_name": "Ajak",
+      "actor": "Salma Hayek",
+      "home_universe": "earth-616",
+      "species": "Eternal",
+      "teams": [
+        "eternals"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "dead",
+      "status_note": "Ikaris abandoned her to the Deviants. Kro killed her and absorbed her healing power.",
+      "first_title": "eternals",
+      "titles": [
+        "eternals"
+      ],
+      "powers": [
+        "Healing",
+        "Celestial communication"
+      ],
+      "bio": "The Eternals' leader, who learned the truth of their mission and turned against Arishem.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "ikaris",
+          "type": "killed",
+          "note": "killed her"
+        },
+        {
+          "to": "arishem",
+          "type": "creator",
+          "note": "her master"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "eros",
+      "name": "Starfox",
+      "real_name": "Eros",
+      "actor": "Harry Styles",
+      "home_universe": "earth-616",
+      "species": "Eternal",
+      "teams": [
+        "eternals"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Thanos's brother, who found Thena, Makkari and Druig and offered to help rescue their friends (Eternals mid-credits).",
+      "first_title": "eternals",
+      "titles": [
+        "eternals"
+      ],
+      "powers": [
+        "Charm and persuasion"
+      ],
+      "bio": "Prince of Titan, introduced with his sidekick Pip the Troll.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "thanos",
+          "type": "family",
+          "note": "brother"
+        },
+        {
+          "to": "thena",
+          "type": "ally",
+          "note": "recruit"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "dane-whitman",
+      "name": "Black Knight",
+      "real_name": "Dane Whitman",
+      "actor": "Kit Harington",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "About to grab the cursed Ebony Blade when an unseen Blade spoke to him (Eternals post-credits).",
+      "first_title": "eternals",
+      "titles": [
+        "eternals"
+      ],
+      "powers": [
+        "Heir to the Ebony Blade"
+      ],
+      "bio": "A museum historian and Sersi's boyfriend with a cursed family sword.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "sersi",
+          "type": "romance",
+          "note": "girlfriend"
+        },
+        {
+          "to": "eric-brooks",
+          "type": "ally",
+          "note": "Blade's voice"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "eric-brooks",
+      "name": "Blade",
+      "real_name": "Eric Brooks",
+      "actor": "Mahershala Ali (voice)",
+      "home_universe": "earth-616",
+      "species": "Human-vampire hybrid",
+      "teams": [
+        "midnight-sons"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "unknown",
+      "status_note": "Only heard so far, speaking to Dane Whitman in Eternals' post-credits; his solo film remains unreleased.",
+      "first_title": "eternals",
+      "titles": [
+        "eternals"
+      ],
+      "powers": [
+        "Vampire hunter"
+      ],
+      "bio": "The MCU's vampire hunter has so far appeared only as a voice.",
+      "importance": 1,
+      "links": [
+        {
+          "to": "dane-whitman",
+          "type": "ally",
+          "note": "Ebony Blade"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "matt-murdock",
+      "name": "Daredevil",
+      "real_name": "Matthew Murdock",
+      "actor": "Charlie Cox",
+      "home_universe": "earth-616",
+      "species": "Human (enhanced senses)",
+      "teams": [
+        "defenders"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "imprisoned",
+      "status_note": "Unmasked himself in court to bring down Mayor Fisk; Fisk went into exile and Matt was jailed (Daredevil: Born Again S2).",
+      "first_title": "spider-man-no-way-home",
+      "titles": [
+        "spider-man-no-way-home",
+        "she-hulk",
+        "echo",
+        "daredevil-born-again-s1",
+        "daredevil-born-again-s2"
+      ],
+      "powers": [
+        "Radar sense",
+        "Martial arts",
+        "Billy clubs",
+        "Lawyer"
+      ],
+      "bio": "A blind Hell's Kitchen lawyer whose other senses became superhuman. After Bullseye killed Foggy he hung up the mask, then returned to fight Fisk's anti-vigilante task force and gave up his secret identity to win.",
+      "importance": 4,
+      "links": [
+        {
+          "to": "wilson-fisk",
+          "type": "enemy",
+          "note": "nemesis"
+        },
+        {
+          "to": "foggy-nelson",
+          "type": "ally",
+          "note": "best friend"
+        },
+        {
+          "to": "karen-page",
+          "type": "romance",
+          "note": "partner"
+        },
+        {
+          "to": "frank-castle",
+          "type": "ally",
+          "note": "uneasy ally"
+        },
+        {
+          "to": "jessica-jones",
+          "type": "ally",
+          "note": "Defenders"
+        },
+        {
+          "to": "jennifer-walters",
+          "type": "romance",
+          "note": "fling"
+        },
+        {
+          "to": "maya-lopez",
+          "type": "ally",
+          "note": "Echo"
+        },
+        {
+          "to": "peter-parker",
+          "type": "ally",
+          "note": "his lawyer"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "frank-castle",
+      "name": "Punisher",
+      "real_name": "Frank Castle",
+      "actor": "Jon Bernthal",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "antihero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Tried to shoot Jean Grey but struck Peter when he intervened. Frank visits the recovering Peter in the hospital.",
+      "first_title": "daredevil-born-again-s1",
+      "titles": [
+        "daredevil-born-again-s1",
+        "the-punisher-one-last-kill",
+        "spider-man-brand-new-day"
+      ],
+      "powers": [
+        "Marine combat expert",
+        "Firearms",
+        "Relentless"
+      ],
+      "bio": "A grieving ex-Marine waging a one-man war on crime. Fisk's corrupt cops stole his skull logo; he broke out of their prison and kept hunting.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "matt-murdock",
+          "type": "ally",
+          "note": "uneasy ally"
+        },
+        {
+          "to": "peter-parker",
+          "type": "enemy",
+          "note": "shot him in BND"
+        },
+        {
+          "to": "wilson-fisk",
+          "type": "enemy",
+          "note": "Born Again"
+        },
+        {
+          "to": "karen-page",
+          "type": "ally",
+          "note": "friend"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "jessica-jones",
+      "name": "Jessica Jones",
+      "real_name": "Jessica Jones",
+      "actor": "Krysten Ritter",
+      "home_universe": "earth-616",
+      "species": "Human (enhanced)",
+      "teams": [
+        "defenders"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Back at Alias Investigations with Luke Cage and their daughter Danielle after helping defeat Fisk’s regime.",
+      "first_title": "daredevil-born-again-s2",
+      "titles": [
+        "daredevil-born-again-s2"
+      ],
+      "powers": [
+        "Superhuman strength",
+        "Limited flight",
+        "Private investigator"
+      ],
+      "bio": "A hard-drinking P.I. with super-strength and a Defenders past, back in Hell's Kitchen.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "matt-murdock",
+          "type": "ally",
+          "note": "Defenders"
+        },
+        {
+          "to": "luke-cage",
+          "type": "romance",
+          "note": "ex"
+        },
+        {
+          "to": "wilson-fisk",
+          "type": "enemy",
+          "note": "Born Again"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "luke-cage",
+      "name": "Luke Cage",
+      "real_name": "Luke Cage",
+      "actor": "Mike Colter",
+      "home_universe": "earth-616",
+      "species": "Human (enhanced)",
+      "teams": [
+        "defenders"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Returned to Jessica and Danielle after finishing his work abroad. Bullseye takes his place with Mr. Charles.",
+      "first_title": "daredevil-born-again-s2",
+      "titles": [
+        "daredevil-born-again-s2"
+      ],
+      "powers": [
+        "Unbreakable skin",
+        "Superhuman strength"
+      ],
+      "bio": "Harlem's bulletproof hero, newly back in the picture alongside the Defenders.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "jessica-jones",
+          "type": "romance",
+          "note": "ex"
+        },
+        {
+          "to": "matt-murdock",
+          "type": "ally",
+          "note": "Defenders"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "karen-page",
+      "name": "Karen Page",
+      "real_name": "Karen Page",
+      "actor": "Deborah Ann Woll",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Acquitted at her trial. She was with Matt when the police arrested him after Fisk’s departure.",
+      "first_title": "daredevil-born-again-s1",
+      "titles": [
+        "daredevil-born-again-s1",
+        "daredevil-born-again-s2"
+      ],
+      "powers": [
+        "Investigative journalist",
+        "Marksman"
+      ],
+      "bio": "Matt and Foggy's fierce friend and Matt's love, who never backs down from a story.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "matt-murdock",
+          "type": "romance",
+          "note": "partner"
+        },
+        {
+          "to": "foggy-nelson",
+          "type": "ally",
+          "note": "friend"
+        },
+        {
+          "to": "frank-castle",
+          "type": "ally",
+          "note": "friend"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "foggy-nelson",
+      "name": "Foggy Nelson",
+      "real_name": "Franklin Nelson",
+      "actor": "Elden Henson",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "dead",
+      "status_note": "Shot dead by Bullseye at the start of Born Again S1.",
+      "first_title": "daredevil-born-again-s1",
+      "titles": [
+        "daredevil-born-again-s1",
+        "daredevil-born-again-s2"
+      ],
+      "powers": [
+        "Lawyer"
+      ],
+      "bio": "Matt's best friend and law partner, whose murder sent Matt into crisis.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "matt-murdock",
+          "type": "ally",
+          "note": "best friend"
+        },
+        {
+          "to": "karen-page",
+          "type": "ally",
+          "note": "friend"
+        },
+        {
+          "to": "benjamin-poindexter",
+          "type": "killed",
+          "note": "killed him"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "angela-del-toro",
+      "name": "White Tiger",
+      "real_name": "Angela del Toro",
+      "actor": "Camila Rodriguez",
+      "home_universe": "earth-616",
+      "species": "Human (amulet-powered)",
+      "teams": [],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Took up her uncle Hector's White Tiger mantle in Born Again S2.",
+      "first_title": "daredevil-born-again-s1",
+      "titles": [
+        "daredevil-born-again-s1",
+        "daredevil-born-again-s2"
+      ],
+      "powers": [
+        "Tiger amulet: enhanced agility and strength"
+      ],
+      "bio": "Niece of murdered vigilante Hector Ayala, who stepped up as the new White Tiger.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "matt-murdock",
+          "type": "ally",
+          "note": "defended her uncle"
+        },
+        {
+          "to": "wilson-fisk",
+          "type": "enemy",
+          "note": "Born Again"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "jack-duquesne",
+      "name": "Swordsman",
+      "real_name": "Jacques Duquesne",
+      "actor": "Tony Dalton",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Escaped Red Hook with Daredevil’s help and drove other prisoners to safety.",
+      "first_title": "hawkeye",
+      "titles": [
+        "hawkeye",
+        "daredevil-born-again-s1",
+        "daredevil-born-again-s2"
+      ],
+      "powers": [
+        "Master swordsman"
+      ],
+      "bio": "Kate Bishop's dashing would-be stepfather, a nobleman fencer with a vigilante streak.",
+      "importance": 1,
+      "links": [
+        {
+          "to": "kate-bishop",
+          "type": "ally",
+          "note": "stepfather-to-be"
+        },
+        {
+          "to": "matt-murdock",
+          "type": "ally",
+          "note": "Born Again"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "maya-lopez",
+      "name": "Echo",
+      "real_name": "Maya Lopez",
+      "actor": "Alaqua Cox",
+      "home_universe": "earth-616",
+      "species": "Human (Choctaw)",
+      "teams": [],
+      "category": "antihero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Back home in Oklahoma, having broken free of Fisk with her ancestors' power (Echo).",
+      "first_title": "hawkeye",
+      "titles": [
+        "hawkeye",
+        "echo"
+      ],
+      "powers": [
+        "Photographic reflexes",
+        "Inherited Choctaw healing and ancestral power"
+      ],
+      "bio": "A deaf Tracksuit Mafia leader raised by Fisk, who shot him after learning he ordered her father's death.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "wilson-fisk",
+          "type": "enemy",
+          "note": "'uncle'"
+        },
+        {
+          "to": "clint-barton",
+          "type": "enemy",
+          "note": "Hawkeye"
+        },
+        {
+          "to": "matt-murdock",
+          "type": "ally",
+          "note": "Echo"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "marc-spector",
+      "name": "Moon Knight",
+      "real_name": "Marc Spector / Steven Grant",
+      "actor": "Oscar Isaac",
+      "home_universe": "earth-616",
+      "species": "Human (DID, Khonshu avatar)",
+      "teams": [],
+      "category": "antihero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Freed from Khonshu after Moon Knight, though Jake Lockley still serves the god in secret.",
+      "first_title": "moon-knight",
+      "titles": [
+        "moon-knight"
+      ],
+      "powers": [
+        "Khonshu suits",
+        "Enhanced strength and healing",
+        "Multiple identities"
+      ],
+      "bio": "A mercenary with dissociative identity disorder who became Khonshu's avatar and stopped Arthur Harrow.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "khonshu",
+          "type": "creator",
+          "note": "patron god"
+        },
+        {
+          "to": "layla-el-faouly",
+          "type": "romance",
+          "note": "wife"
+        },
+        {
+          "to": "arthur-harrow",
+          "type": "enemy",
+          "note": "Ammit's avatar"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "other",
+          "title": "moon-knight",
+          "note": "Crossed the Duat, reached the Field of Reeds and returned for Steven."
+        }
+      ]
+    },
+    {
+      "id": "layla-el-faouly",
+      "name": "Scarlet Scarab",
+      "real_name": "Layla El-Faouly",
+      "actor": "May Calamawy",
+      "home_universe": "earth-616",
+      "species": "Human (Taweret avatar)",
+      "teams": [],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Temporary avatar of Taweret at the end of Moon Knight.",
+      "first_title": "moon-knight",
+      "titles": [
+        "moon-knight"
+      ],
+      "powers": [
+        "Flight",
+        "Scarab wings"
+      ],
+      "bio": "Marc's wife, an archaeologist who became Egypt's first superhero.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "marc-spector",
+          "type": "romance",
+          "note": "husband"
+        },
+        {
+          "to": "arthur-harrow",
+          "type": "enemy",
+          "note": "Moon Knight"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "jennifer-walters",
+      "name": "She-Hulk",
+      "real_name": "Jennifer Walters",
+      "actor": "Tatiana Maslany",
+      "home_universe": "earth-616",
+      "species": "Human (gamma mutate)",
+      "teams": [],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Practicing superhuman law at GLK&H after She-Hulk.",
+      "first_title": "she-hulk",
+      "titles": [
+        "she-hulk"
+      ],
+      "powers": [
+        "Hulk strength while keeping her mind",
+        "Lawyer",
+        "Breaks the fourth wall"
+      ],
+      "bio": "Bruce's cousin, who gained Hulk powers from his blood and a talent for rewriting her own show.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "bruce-banner",
+          "type": "family",
+          "note": "cousin"
+        },
+        {
+          "to": "matt-murdock",
+          "type": "romance",
+          "note": "fling"
+        },
+        {
+          "to": "skaar",
+          "type": "family",
+          "note": "cousin"
+        },
+        {
+          "to": "wong",
+          "type": "ally",
+          "note": "client"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "other",
+          "title": "she-hulk",
+          "note": "Stepped outside her own show to confront K.E.V.I.N., a fourth-wall gag rather than a numbered Earth."
+        }
+      ]
+    },
+    {
+      "id": "skaar",
+      "name": "Skaar",
+      "real_name": "Skaar",
+      "actor": "Wil Deusner",
+      "home_universe": "earth-616",
+      "species": "Human-Sakaaran hybrid",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Introduced as Bruce's son at the end of She-Hulk.",
+      "first_title": "she-hulk",
+      "titles": [
+        "she-hulk"
+      ],
+      "powers": [
+        "Hulk-like strength"
+      ],
+      "bio": "Bruce's son from Sakaar, who just arrived on Earth.",
+      "importance": 1,
+      "links": [
+        {
+          "to": "bruce-banner",
+          "type": "family",
+          "note": "father"
+        },
+        {
+          "to": "jennifer-walters",
+          "type": "family",
+          "note": "cousin"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "simon-williams",
+      "name": "Wonder Man",
+      "real_name": "Simon Williams",
+      "actor": "Yahya Abdul-Mateen II",
+      "home_universe": "earth-616",
+      "species": "Human (ionic powers)",
+      "teams": [],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Used his powers to break Trevor out of Damage Control custody. They were last seen flying away together.",
+      "first_title": "wonder-man",
+      "titles": [
+        "wonder-man"
+      ],
+      "powers": [
+        "Ionic energy",
+        "Superhuman strength",
+        "Flight"
+      ],
+      "bio": "A struggling actor hiding superpowers while chasing the lead in a Wonder Man reboot. Trevor took the blame for him as 'the Mandarin', so Simon busted him out.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "trevor-slattery",
+          "type": "ally",
+          "note": "friend and co-star"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "trevor-slattery",
+      "name": "Trevor Slattery",
+      "real_name": "Trevor Slattery",
+      "actor": "Ben Kingsley",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "On the run with Simon Williams after being sprung from Damage Control custody (Wonder Man).",
+      "first_title": "iron-man-3",
+      "titles": [
+        "iron-man-3",
+        "shang-chi",
+        "wonder-man"
+      ],
+      "powers": [
+        "Acting"
+      ],
+      "bio": "The actor hired to play the fake Mandarin, later Wenwu's prisoner and Shang-Chi's guide, and finally Simon's loyal friend.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "simon-williams",
+          "type": "ally",
+          "note": "friend"
+        },
+        {
+          "to": "shang-chi",
+          "type": "ally",
+          "note": "guide"
+        },
+        {
+          "to": "wenwu",
+          "type": "enemy",
+          "note": "captor"
+        },
+        {
+          "to": "tony-stark",
+          "type": "enemy",
+          "note": "Iron Man 3"
+        }
+      ],
+      "universe_crossings": [
+        {
+          "to": "ta-lo",
+          "title": "shang-chi",
+          "note": "Interpreted Morris’s directions through the moving forest."
+        }
+      ]
+    },
+    {
+      "id": "jack-russell",
+      "name": "Werewolf by Night",
+      "real_name": "Jack Russell",
+      "actor": "Gael García Bernal",
+      "home_universe": "earth-616",
+      "species": "Human (werewolf)",
+      "teams": [
+        "midnight-sons"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Ally of Elsa Bloodstone after Werewolf by Night.",
+      "first_title": "werewolf-by-night",
+      "titles": [
+        "werewolf-by-night"
+      ],
+      "powers": [
+        "Werewolf transformation"
+      ],
+      "bio": "A monster hunter secretly cursed with lycanthropy.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "elsa-bloodstone",
+          "type": "ally",
+          "note": "friend"
+        },
+        {
+          "to": "ted-man-thing",
+          "type": "ally",
+          "note": "friend"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "elsa-bloodstone",
+      "name": "Elsa Bloodstone",
+      "real_name": "Elsa Bloodstone",
+      "actor": "Laura Donnelly",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "midnight-sons"
+      ],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Heir to the Bloodstone estate and gem.",
+      "first_title": "werewolf-by-night",
+      "titles": [
+        "werewolf-by-night"
+      ],
+      "powers": [
+        "Monster hunter",
+        "Bloodstone"
+      ],
+      "bio": "An estranged monster-hunter who claimed her family's legacy.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "jack-russell",
+          "type": "ally",
+          "note": "friend"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "jean-grey",
+      "name": "Jean Grey",
+      "real_name": "Jean Grey",
+      "actor": "Sadie Sink",
+      "home_universe": "earth-616",
+      "species": "Human (mutant)",
+      "teams": [],
+      "category": "antihero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Learned that Sara died in Damage Control custody. Jean helped keep Peter alive after he shielded her and then left New York.",
+      "first_title": "spider-man-brand-new-day",
+      "titles": [
+        "spider-man-brand-new-day"
+      ],
+      "powers": [
+        "Telepathy",
+        "Telekinesis",
+        "Mind possession"
+      ],
+      "bio": "An Earth-616 mutant (not the 20th Century Fox Jean) whose search for her sister Sara led her to Damage Control experiments.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "peter-parker",
+          "type": "ally",
+          "note": "BND"
+        },
+        {
+          "to": "bruce-banner",
+          "type": "enemy",
+          "note": "possessed him"
+        },
+        {
+          "to": "yelena-belova",
+          "type": "ally",
+          "note": "intel"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "nick-fury",
+      "name": "Nick Fury",
+      "real_name": "Nicholas Joseph Fury",
+      "actor": "Samuel L. Jackson",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "shield",
+        "the-marvels"
+      ],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Oversaw the evacuation of the S.A.B.E.R. space station during Dar-Benn’s attack in The Marvels.",
+      "first_title": "iron-man",
+      "titles": [
+        "iron-man",
+        "iron-man-2",
+        "thor",
+        "captain-america-the-first-avenger",
+        "the-avengers",
+        "captain-america-the-winter-soldier",
+        "avengers-age-of-ultron",
+        "avengers-infinity-war",
+        "captain-marvel",
+        "avengers-endgame",
+        "spider-man-far-from-home",
+        "secret-invasion",
+        "the-marvels"
+      ],
+      "powers": [
+        "Spymaster",
+        "Tactician"
+      ],
+      "bio": "The S.H.I.E.L.D. director who assembled the Avengers, now haunted by broken promises to the Skrulls.",
+      "importance": 4,
+      "links": [
+        {
+          "to": "carol-danvers",
+          "type": "ally",
+          "note": "friend"
+        },
+        {
+          "to": "maria-hill",
+          "type": "ally",
+          "note": "right hand"
+        },
+        {
+          "to": "phil-coulson",
+          "type": "ally",
+          "note": "agent"
+        },
+        {
+          "to": "talos",
+          "type": "ally",
+          "note": "friend"
+        },
+        {
+          "to": "monica-rambeau",
+          "type": "ally",
+          "note": "S.A.B.E.R."
+        },
+        {
+          "to": "tony-stark",
+          "type": "ally",
+          "note": "recruited him"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "maria-hill",
+      "name": "Maria Hill",
+      "real_name": "Maria Hill",
+      "actor": "Cobie Smulders",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "shield"
+      ],
+      "category": "ally",
+      "status_pre_doomsday": "dead",
+      "status_note": "Shot dead by Gravik disguised as Fury (Secret Invasion).",
+      "first_title": "the-avengers",
+      "titles": [
+        "the-avengers",
+        "captain-america-the-winter-soldier",
+        "avengers-age-of-ultron",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "spider-man-far-from-home",
+        "secret-invasion"
+      ],
+      "powers": [
+        "Agent"
+      ],
+      "bio": "Fury's loyal deputy.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "nick-fury",
+          "type": "ally",
+          "note": "boss"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "phil-coulson",
+      "name": "Phil Coulson",
+      "real_name": "Phillip Coulson",
+      "actor": "Clark Gregg",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "shield"
+      ],
+      "category": "ally",
+      "status_pre_doomsday": "unknown",
+      "status_note": "Killed by Loki in 2012 and revived (per Agents of S.H.I.E.L.D., whose canon is unclear); seen in 1995 in Captain Marvel.",
+      "first_title": "iron-man",
+      "titles": [
+        "iron-man",
+        "iron-man-2",
+        "thor",
+        "the-avengers",
+        "captain-marvel"
+      ],
+      "powers": [
+        "Agent"
+      ],
+      "bio": "Fury's devoted agent, whose death unified the Avengers.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "nick-fury",
+          "type": "ally",
+          "note": "boss"
+        },
+        {
+          "to": "loki-616",
+          "type": "killed",
+          "note": "stabbed him"
+        },
+        {
+          "to": "steve-rogers",
+          "type": "ally",
+          "note": "fanboy"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "peggy-carter",
+      "name": "Peggy Carter",
+      "real_name": "Margaret Carter",
+      "actor": "Hayley Atwell",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "shield"
+      ],
+      "category": "ally",
+      "status_pre_doomsday": "dead",
+      "status_note": "Died in 2016 on the main timeline. It is Steve, not this Peggy, who makes the trip into the past.",
+      "first_title": "captain-america-the-first-avenger",
+      "titles": [
+        "captain-america-the-first-avenger",
+        "captain-america-the-winter-soldier",
+        "ant-man",
+        "captain-america-civil-war",
+        "avengers-endgame"
+      ],
+      "powers": [
+        "Agent"
+      ],
+      "bio": "A WWII agent and S.H.I.E.L.D. co-founder, Steve's great love. Captain Carter is a separate What If variant.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "steve-rogers",
+          "type": "romance",
+          "note": "love"
+        },
+        {
+          "to": "howard-stark",
+          "type": "ally",
+          "note": "S.H.I.E.L.D."
+        },
+        {
+          "to": "hank-pym",
+          "type": "ally",
+          "note": "colleague"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "pepper-potts",
+      "name": "Rescue",
+      "real_name": "Virginia Potts",
+      "actor": "Gwyneth Paltrow",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Widowed CEO raising Morgan after Endgame.",
+      "first_title": "iron-man",
+      "titles": [
+        "iron-man",
+        "iron-man-2",
+        "the-avengers",
+        "iron-man-3",
+        "spider-man-homecoming",
+        "avengers-infinity-war",
+        "avengers-endgame"
+      ],
+      "powers": [
+        "Rescue armor",
+        "CEO"
+      ],
+      "bio": "Tony's partner and Stark Industries CEO who fought as Rescue.",
+      "importance": 3,
+      "links": [
+        {
+          "to": "tony-stark",
+          "type": "romance",
+          "note": "husband"
+        },
+        {
+          "to": "morgan-stark",
+          "type": "family",
+          "note": "daughter"
+        },
+        {
+          "to": "happy-hogan",
+          "type": "ally",
+          "note": "friend"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "morgan-stark",
+      "name": "Morgan Stark",
+      "real_name": "Morgan Stark",
+      "actor": "Lexi Rabe",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Tony's daughter, raised by Pepper.",
+      "first_title": "avengers-endgame",
+      "titles": [
+        "avengers-endgame"
+      ],
+      "powers": [],
+      "bio": "Tony and Pepper's daughter.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "tony-stark",
+          "type": "family",
+          "note": "father"
+        },
+        {
+          "to": "pepper-potts",
+          "type": "family",
+          "note": "mother"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "happy-hogan",
+      "name": "Happy Hogan",
+      "real_name": "Harold Hogan",
+      "actor": "Jon Favreau",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Doesn't remember Peter after the No Way Home spell.",
+      "first_title": "iron-man",
+      "titles": [
+        "iron-man",
+        "iron-man-2",
+        "iron-man-3",
+        "spider-man-homecoming",
+        "avengers-endgame",
+        "spider-man-far-from-home",
+        "spider-man-no-way-home"
+      ],
+      "powers": [
+        "Bodyguard"
+      ],
+      "bio": "Tony's driver and Peter's handler.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "tony-stark",
+          "type": "ally",
+          "note": "boss"
+        },
+        {
+          "to": "peter-parker",
+          "type": "ally",
+          "note": "handler"
+        },
+        {
+          "to": "may-parker",
+          "type": "romance",
+          "note": "dated"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "howard-stark",
+      "name": "Howard Stark",
+      "real_name": "Howard Stark",
+      "actor": "John Slattery / Dominic Cooper",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [
+        "shield"
+      ],
+      "category": "ally",
+      "status_pre_doomsday": "dead",
+      "status_note": "Killed with his wife in 1991 by the Winter Soldier.",
+      "first_title": "iron-man-2",
+      "titles": [
+        "iron-man-2",
+        "captain-america-the-first-avenger",
+        "ant-man",
+        "captain-america-civil-war",
+        "avengers-endgame"
+      ],
+      "powers": [
+        "Inventor"
+      ],
+      "bio": "Tony's genius father and S.H.I.E.L.D. co-founder.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "tony-stark",
+          "type": "family",
+          "note": "son"
+        },
+        {
+          "to": "bucky-barnes",
+          "type": "killed",
+          "note": "killed him"
+        },
+        {
+          "to": "peggy-carter",
+          "type": "ally",
+          "note": "S.H.I.E.L.D."
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "ned-leeds",
+      "name": "Ned Leeds",
+      "real_name": "Ned Leeds",
+      "actor": "Jacob Batalon",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Forgot Peter after No Way Home, but sensed a connection from a familiar handshake at the end of Brand New Day.",
+      "first_title": "spider-man-homecoming",
+      "titles": [
+        "spider-man-homecoming",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "spider-man-far-from-home",
+        "spider-man-no-way-home",
+        "spider-man-brand-new-day"
+      ],
+      "powers": [
+        "Hacker",
+        "Sorcery talent"
+      ],
+      "bio": "Peter's best friend and 'guy in the chair'.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "peter-parker",
+          "type": "ally",
+          "note": "best friend"
+        },
+        {
+          "to": "michelle-jones",
+          "type": "ally",
+          "note": "friend"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "michelle-jones",
+      "name": "MJ",
+      "real_name": "Michelle Jones-Watson",
+      "actor": "Zendaya",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "The note reveals what Peter gave up. MJ understands why she forgot him, but does not regain those memories or resume their relationship.",
+      "first_title": "spider-man-homecoming",
+      "titles": [
+        "spider-man-homecoming",
+        "spider-man-far-from-home",
+        "spider-man-no-way-home",
+        "spider-man-brand-new-day"
+      ],
+      "powers": [],
+      "bio": "Peter's sardonic love, lost to the world-wide memory spell.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "peter-parker",
+          "type": "romance",
+          "note": "forgotten love"
+        },
+        {
+          "to": "ned-leeds",
+          "type": "ally",
+          "note": "friend"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "may-parker",
+      "name": "May Parker",
+      "real_name": "May Parker",
+      "actor": "Marisa Tomei",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "dead",
+      "status_note": "Killed by the Green Goblin (No Way Home).",
+      "first_title": "captain-america-civil-war",
+      "titles": [
+        "captain-america-civil-war",
+        "spider-man-homecoming",
+        "avengers-endgame",
+        "spider-man-far-from-home",
+        "spider-man-no-way-home"
+      ],
+      "powers": [],
+      "bio": "Peter's aunt, whose last words taught him responsibility.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "peter-parker",
+          "type": "family",
+          "note": "nephew"
+        },
+        {
+          "to": "norman-osborn-raimi",
+          "type": "killed",
+          "note": "killed her"
+        },
+        {
+          "to": "happy-hogan",
+          "type": "romance",
+          "note": "dated"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "erik-selvig",
+      "name": "Erik Selvig",
+      "real_name": "Erik Selvig",
+      "actor": "Stellan Skarsgård",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Advised Jane Foster by video call during her search for a cancer treatment in Love and Thunder.",
+      "first_title": "thor",
+      "titles": [
+        "thor",
+        "the-avengers",
+        "thor-the-dark-world",
+        "avengers-age-of-ultron",
+        "thor-love-and-thunder"
+      ],
+      "powers": [
+        "Astrophysicist"
+      ],
+      "bio": "Jane's mentor, once mind-controlled by Loki.",
+      "importance": 1,
+      "links": [
+        {
+          "to": "jane-foster",
+          "type": "ally",
+          "note": "colleague"
+        },
+        {
+          "to": "loki-616",
+          "type": "enemy",
+          "note": "controlled him"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "darcy-lewis",
+      "name": "Darcy Lewis",
+      "real_name": "Darcy Lewis",
+      "actor": "Kat Dennings",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "After investigating Westview, Darcy supported Jane through cancer treatment in Love and Thunder.",
+      "first_title": "thor",
+      "titles": [
+        "thor",
+        "thor-the-dark-world",
+        "wandavision",
+        "thor-love-and-thunder"
+      ],
+      "powers": [
+        "Astrophysicist"
+      ],
+      "bio": "Jane's wisecracking intern turned Ph.D.",
+      "importance": 1,
+      "links": [
+        {
+          "to": "jane-foster",
+          "type": "ally",
+          "note": "friend"
+        },
+        {
+          "to": "jimmy-woo",
+          "type": "ally",
+          "note": "WandaVision"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "jimmy-woo",
+      "name": "Jimmy Woo",
+      "real_name": "Jimmy Woo",
+      "actor": "Randall Park",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Still friendly with Scott after the house-arrest assignment. They meet for lunch in Quantumania.",
+      "first_title": "ant-man-and-the-wasp",
+      "titles": [
+        "ant-man-and-the-wasp",
+        "wandavision",
+        "ant-man-and-the-wasp-quantumania"
+      ],
+      "powers": [
+        "FBI agent",
+        "Card magic"
+      ],
+      "bio": "Scott Lang's parole officer, then Westview investigator.",
+      "importance": 1,
+      "links": [
+        {
+          "to": "scott-lang",
+          "type": "ally",
+          "note": "parole"
+        },
+        {
+          "to": "darcy-lewis",
+          "type": "ally",
+          "note": "WandaVision"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "maria-rambeau",
+      "name": "Maria Rambeau",
+      "real_name": "Maria Rambeau",
+      "actor": "Lashana Lynch",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "dead",
+      "status_note": "Died of cancer during the Blip.",
+      "first_title": "captain-marvel",
+      "titles": [
+        "captain-marvel"
+      ],
+      "powers": [
+        "Pilot"
+      ],
+      "bio": "Carol's best friend and Monica's mother; a variant of her is Binary in another universe.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "carol-danvers",
+          "type": "ally",
+          "note": "best friend"
+        },
+        {
+          "to": "monica-rambeau",
+          "type": "family",
+          "note": "daughter"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "talos",
+      "name": "Talos",
+      "real_name": "Talos",
+      "actor": "Ben Mendelsohn",
+      "home_universe": "earth-616",
+      "species": "Skrull",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "dead",
+      "status_note": "Killed by Gravik (Secret Invasion).",
+      "first_title": "captain-marvel",
+      "titles": [
+        "captain-marvel",
+        "avengers-endgame",
+        "spider-man-far-from-home",
+        "secret-invasion"
+      ],
+      "powers": [
+        "Shapeshifting"
+      ],
+      "bio": "A Skrull general and Fury's friend.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "nick-fury",
+          "type": "ally",
+          "note": "friend"
+        },
+        {
+          "to": "giah",
+          "type": "family",
+          "note": "daughter"
+        },
+        {
+          "to": "carol-danvers",
+          "type": "ally",
+          "note": "Captain Marvel"
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "giah",
+      "name": "G'iah",
+      "real_name": "G'iah",
+      "actor": "Emilia Clarke",
+      "home_universe": "earth-616",
+      "species": "Skrull (Extremis-enhanced)",
+      "teams": [],
+      "category": "hero",
+      "status_pre_doomsday": "alive",
+      "status_note": "Has the powers of many heroes after Secret Invasion.",
+      "first_title": "secret-invasion",
+      "titles": [
+        "secret-invasion"
+      ],
+      "powers": [
+        "Shapeshifting",
+        "Harvest-derived superpowers"
+      ],
+      "bio": "Talos's daughter, who used Harvest powers against Gravik.",
+      "importance": 2,
+      "links": [
+        {
+          "to": "talos",
+          "type": "family",
+          "note": "father"
+        },
+        {
+          "to": "nick-fury",
+          "type": "ally",
+          "note": "S.A.B.E.R."
+        }
+      ],
+      "universe_crossings": []
+    },
+    {
+      "id": "betty-ross",
+      "name": "Betty Ross",
+      "real_name": "Elizabeth Ross",
+      "actor": "Liv Tyler",
+      "home_universe": "earth-616",
+      "species": "Human",
+      "teams": [],
+      "category": "ally",
+      "status_pre_doomsday": "alive",
+      "status_note": "Reconciled with her father Thaddeus after Brave New World.",
+      "first_title": "the-incredible-hulk",
+      "titles": [
+        "the-incredible-hulk",
+        "captain-america-brave-new-world"
+      ],
+      "powers": [
+        "Scientist"
+      ],
+      "bio": "Bruce's first love.",
+      "importance": 1,
+      "links": [
+        {
+          "to": "bruce-banner",
+          "type": "romance",
+          "note": "first love"
+        },
+        {
+          "to": "thaddeus-ross",
+          "type": "family",
+          "note": "father"
+        }
+      ],
+      "universe_crossings": []
+    }
+  ],
+  "sources": [
+    {
+      "title": "Spider-Man: Brand New Day",
+      "url": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day"
+    },
+    {
+      "title": "Brand New Day ending explained",
+      "url": "https://people.com/spider-man-brand-new-day-ending-explained-12031391"
+    },
+    {
+      "title": "VisionQuest",
+      "url": "https://en.wikipedia.org/wiki/VisionQuest"
+    },
+    {
+      "title": "Daredevil: Born Again S2 ending",
+      "url": "https://www.techradar.com/streaming/disney-plus/daredevil-born-again-season-2-ending-explained"
+    },
+    {
+      "title": "Daredevil: Born Again S2 recap",
+      "url": "https://www.yahoo.com/entertainment/tv/articles/daredevil-born-again-season-2-025725925.html"
+    },
+    {
+      "title": "Daredevil: Born Again season 2",
+      "url": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_2"
+    },
+    {
+      "title": "Wonder Man ending explained",
+      "url": "https://www.techradar.com/streaming/disney-plus/wonder-man-ending-explained"
+    },
+    {
+      "title": "Ironheart finale breakdown",
+      "url": "https://www.marvel.com/articles/tv-shows/ironheart-chinaka-hodge-mephisto-finale-breakdown"
+    },
+    {
+      "title": "Thunderbolts*",
+      "url": "https://en.wikipedia.org/wiki/Thunderbolts*"
+    },
+    {
+      "title": "Captain America: Brave New World",
+      "url": "https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
+    },
+    {
+      "title": "The Marvels",
+      "url": "https://en.wikipedia.org/wiki/The_Marvels"
+    },
+    {
+      "title": "Punisher: One Last Kill ending",
+      "url": "https://www.gamesradar.com/entertainment/marvel-tv-shows/punisher-one-last-kill-ending-explained-who-dies/"
+    },
+    {
+      "title": "MCU Phase Six",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six"
+    },
+    {
+      "title": "Avengers: Doomsday cast",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters"
+    },
+    {
+      "title": "MCU Wiki",
+      "url": "https://marvelcinematicuniverse.fandom.com/wiki/Marvel_Cinematic_Universe_Wiki"
+    },
+    {
+      "title": "Variety: Endgame Encore new scenes",
+      "url": "https://variety.com/2026/film/news/avengers-endgame-encore-new-scenes-doctor-doom-hulk-loki-1236873843/"
+    },
+    {
+      "title": "EW: Brand New Day extended cut scenes",
+      "url": "https://ew.com/avengers-doomsday-x-men-post-credits-scenes-spider-man-brand-new-day-extended-cut-12295922"
+    },
+    {
+      "title": "How The New ‘Avengers Endgame: Encore’ Post-Credit Scenes Tease ‘Avengers: Doomsday’",
+      "url": "https://deadline.com/lists/new-scenes-avengers-endgame-encore-post-credit-doomsday/"
+    },
+    {
+      "title": "VisionQuest episode 8 ending explained: [SPOILER] returns in an MCU game-changer",
+      "url": "https://bamsmackpow.com/visionquest-episode-8-finale-recap-ending-client-billy-explained"
+    },
+    {
+      "title": "VisionQuest's Finale Brings Back More Than One Familiar MCU Face — Grade The Episode (And That Mid-Credits Surprise!)",
+      "url": "https://www.tvline.com/2313041/visionquest-finale-recap-elizabeth-olsen-return-wanda-scarlet-witch/"
+    },
+    {
+      "title": "12 new details from The Marvels' audio commentary track",
+      "url": "https://culturess.com/posts/12-new-details-from-the-marvels-audio-commentary-track-01hmmphvg1sh"
+    },
+    {
+      "title": "Mirror Dimension | Marvel Cinematic Universe Wiki - Fandom",
+      "url": "https://marvelcinematicuniverse.fandom.com/wiki/Mirror_Dimension"
+    },
+    {
+      "title": "Inter-Dimensional Portal | Marvel Cinematic Universe Wiki | Fandom",
+      "url": "https://marvelcinematicuniverse.fandom.com/wiki/Inter-Dimensional_Portal"
+    },
+    {
+      "title": "Winston Duke confirms M'Baku is the new king of Wakanda",
+      "url": "https://www.looper.com/1101920/winston-duke-confirms-mbaku-is-the-new-king-of-wakanda/"
+    },
+    {
+      "title": "Secret Invasion Finale Ending Explained: Peace Talks Between Fury & Skrulls",
+      "url": "https://www.epicdope.com/marvels-secret-invasion-episode-6-ending-explained/"
+    },
+    {
+      "title": "Every Cameo In Ant-Man And The Wasp: Quantumania ...",
+      "url": "https://www.looper.com/1206749/every-cameo-in-ant-man-and-the-wasp-quantumania-ranked/"
+    },
+    {
+      "title": "New Avengers: Endgame Theory Says Steve Rogers Forgot To Fix ...",
+      "url": "https://wegotthiscovered.com/movies/new-avengers-endgame-theory-says-steve-rogers-forgot-to-fix-a-branched-timeline/"
+    },
+    {
+      "title": "Eternity's Realm",
+      "url": "https://marvelcinematicuniverse.fandom.com/wiki/Eternity's_Realm"
+    },
+    {
+      "title": "'Moon Knight': Episode 6 Details Log",
+      "url": "https://www.marvel.com/articles/tv-shows/moon-knight-episode-6-details-log-recap"
+    },
+    {
+      "title": "Ms. Marvel (Kamala Khan) On Screen Powers, Enemies ...",
+      "url": "https://www.marvel.com/characters/ms-marvel-kamala-khan/on-screen"
+    },
+    {
+      "title": "DAREDEVIL: BORN AGAIN Season 2: How Everyone’s Story Ends",
+      "url": "https://nerdist.com/article/daredevil-born-again-season-2-character-fates-ending/"
+    },
+    {
+      "title": "Wonder Man stars and creators reveal alternate finale ending and season 2 wishes",
+      "url": "https://ew.com/wonder-man-creators-reveal-alternate-finale-ending-season-2-wishes-11894860"
+    },
+    {
+      "title": "‘She-Hulk’ Episode 4 — Jennifer Walters vs. Donny Blaze",
+      "url": "https://www.marvel.com/articles/tv-shows/she-hulk-episode-4-recap"
+    },
+    {
+      "title": "Ant-Man (film) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ant-Man_(film)"
+    },
+    {
+      "title": "Doctor Strange (2016 film) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
+    },
+    {
+      "title": "Ant-Man and the Wasp - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp"
+    },
+    {
+      "title": "Avengers: Endgame - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+    },
+    {
+      "title": "Shang-Chi and the Legend of the Ten Rings - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings"
+    },
+    {
+      "title": "Spider-Man: No Way Home - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home"
+    },
+    {
+      "title": "Doctor Strange in the Multiverse of Madness - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
+    },
+    {
+      "title": "Ant-Man and the Wasp: Quantumania - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp:_Quantumania"
+    },
+    {
+      "title": "Black Panther: Wakanda Forever - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Black_Panther:_Wakanda_Forever"
+    },
+    {
+      "title": "Eternals (film) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Eternals_(film)"
+    },
+    {
+      "title": "Moon Knight (miniseries) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)"
+    },
+    {
+      "title": "Werewolf by Night (TV special) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Werewolf_by_Night_(TV_special)"
+    },
+    {
+      "title": "Thor: Love and Thunder - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder"
+    },
+    {
+      "title": "Secret Invasion (miniseries) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Secret_Invasion_(miniseries)"
+    },
+    {
+      "title": "Ironheart (miniseries) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)"
+    },
+    {
+      "title": "Wonder Man (TV series) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wonder_Man_(miniseries)"
+    },
+    {
+      "title": "Guardians of the Galaxy Vol. 3 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
+    },
+    {
+      "title": "She-Hulk: Attorney at Law - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law"
+    },
+    {
+      "title": "Black Panther (film) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)"
+    },
+    {
+      "title": "Echo (miniseries) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Echo_(miniseries)"
+    },
+    {
+      "title": "The Falcon and the Winter Soldier - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier"
+    },
+    {
+      "title": "Hawkeye (miniseries) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)"
+    },
+    {
+      "title": "Iron Man (2008 film) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)"
+    },
+    {
+      "title": "Avengers: Age of Ultron - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Avengers:_Age_of_Ultron"
+    },
+    {
+      "title": "Thor (film) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Thor_(film)"
+    },
+    {
+      "title": "Black Widow (2021 film) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Black_Widow_(2021_film)"
+    },
+    {
+      "title": "Spider-Man: Homecoming - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Spider-Man:_Homecoming"
+    },
+    {
+      "title": "Captain America: Civil War - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
+    }
+  ]
+}

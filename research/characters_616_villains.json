@@ -1,0 +1,4537 @@
+{
+ "items": [
+  {
+   "id": "thanos",
+   "name": "Thanos",
+   "real_name": "Thanos",
+   "actor": "Josh Brolin",
+   "home_universe": "earth-616",
+   "species": "Titan",
+   "teams": [
+    "black-order"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Beheaded by Thor on Garden in 2018 after destroying the Infinity Stones.",
+   "first_title": "the-avengers",
+   "titles": [
+    "the-avengers",
+    "guardians-of-the-galaxy",
+    "avengers-age-of-ultron",
+    "avengers-infinity-war",
+    "avengers-endgame"
+   ],
+   "powers": [
+    "Superhuman strength and durability",
+    "Master tactician",
+    "Infinity Gauntlet mastery"
+   ],
+   "bio": "The Mad Titan of a ruined world, Thanos spent decades orchestrating proxy wars before seizing all six Infinity Stones himself. Believing mass culling was the only cure for cosmic scarcity, he snapped away half of all life across the universe in 2018. After reducing the Stones to atoms on the planet Garden, he was executed by a vengeful Thor. (First portrayed by Damion Poitier in The Avengers before Josh Brolin took over.)",
+   "importance": 5,
+   "links": [
+    {
+     "to": "gamora",
+     "type": "family",
+     "note": "Adopted daughter he sacrificed for Soul Stone"
+    },
+    {
+     "to": "nebula",
+     "type": "family",
+     "note": "Adopted daughter he tortured and rebuilt"
+    },
+    {
+     "to": "ebony-maw",
+     "type": "ally",
+     "note": "Devoted herald in the Black Order"
+    },
+    {
+     "to": "loki-616",
+     "type": "killed",
+     "note": "Strangled aboard the Statesman"
+    },
+    {
+     "to": "vision",
+     "type": "killed",
+     "note": "Ripped Mind Stone from his forehead"
+    },
+    {
+     "to": "thor",
+     "type": "enemy",
+     "note": "Beheaded Thanos on Garden"
+    },
+    {
+     "to": "tony-stark",
+     "type": "enemy",
+     "note": "Nemesis who haunted Stark for years"
+    },
+    {
+     "to": "thanos-2014",
+     "type": "variant",
+     "note": "2014 branch variant who invaded 2023"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "thanos-2014",
+   "name": "Thanos (2014)",
+   "real_name": "Thanos",
+   "actor": "Josh Brolin",
+   "home_universe": "branch-2014",
+   "species": "Titan",
+   "teams": [
+    "black-order"
+   ],
+   "category": "variant",
+   "status_pre_doomsday": "dead",
+   "status_note": "Dusted by Tony Stark's Infinity Gauntlet snap during the 2023 Battle of Earth.",
+   "first_title": "avengers-endgame",
+   "titles": [
+    "avengers-endgame"
+   ],
+   "powers": [
+    "Superhuman strength and durability",
+    "Double-edged sword mastery",
+    "Brilliant warlord"
+   ],
+   "bio": "Discovering the Avengers' Time Heist through Nebula's linked memory network, this 2014 variant learned of his future triumph and execution. Abandoning his original mercy-killing philosophy, he brought his entire warship across time to Earth-616 in 2023, vowing to shred the universe to its last atom and build a grateful new one. Tony Stark stole the Stones from his gauntlet and snapped him and his army into dust.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "thanos",
+     "type": "variant",
+     "note": "Main Earth-616 counterpart"
+    },
+    {
+     "to": "tony-stark",
+     "type": "enemy",
+     "note": "Dusted Thanos with the Nano Gauntlet"
+    },
+    {
+     "to": "gamora",
+     "type": "family",
+     "note": "2014 daughter who defected against him"
+    },
+    {
+     "to": "nebula",
+     "type": "enemy",
+     "note": "Used her network to track the Avengers"
+    },
+    {
+     "to": "steve-rogers",
+     "type": "enemy",
+     "note": "Shattered Cap's vibranium shield in battle"
+    },
+    {
+     "to": "wanda-maximoff",
+     "type": "enemy",
+     "note": "Nearly crushed him before he rained fire"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "earth-616",
+     "title": "avengers-endgame",
+     "note": "Brought Sanctuary II to 2023 via Quantum Tunnel"
+    }
+   ]
+  },
+  {
+   "id": "ebony-maw",
+   "name": "Ebony Maw",
+   "real_name": "Ebony Maw",
+   "actor": "Tom Vaughan-Lawlor",
+   "home_universe": "earth-616",
+   "species": "Alien",
+   "teams": [
+    "black-order"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Ejected into deep space by Iron Man and Spider-Man in 2018; 2014 variant dusted in 2023.",
+   "first_title": "avengers-infinity-war",
+   "titles": [
+    "avengers-infinity-war",
+    "avengers-endgame"
+   ],
+   "powers": [
+    "Precision telekinesis",
+    "Genius strategist",
+    "Psychological manipulation"
+   ],
+   "bio": "Thanos's silver-tongued zealot and deadliest telekinetic, Ebony Maw led the New York assault to claim the Time Stone. He overpowered and abducted Doctor Strange before Iron Man and Spider-Man blasted a hull breach in his Q-Ship, sucking him into the vacuum of space. His 2014 branch counterpart later died when Tony Stark snapped Thanos's invading army away.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "thanos",
+     "type": "ally",
+     "note": "Fanatical herald and lieutenant"
+    },
+    {
+     "to": "stephen-strange",
+     "type": "enemy",
+     "note": "Captured and tortured him for the Time Stone"
+    },
+    {
+     "to": "tony-stark",
+     "type": "enemy",
+     "note": "Engineered his ejection into space"
+    },
+    {
+     "to": "peter-parker",
+     "type": "enemy",
+     "note": "Helped rescue Strange from his Q-Ship"
+    },
+    {
+     "to": "cull-obsidian",
+     "type": "team",
+     "note": "Paired together during the New York raid"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "proxima-midnight",
+   "name": "Proxima Midnight",
+   "real_name": "Proxima Midnight",
+   "actor": "Carrie Coon",
+   "home_universe": "earth-616",
+   "species": "Alien",
+   "teams": [
+    "black-order"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Hurled into a Wakandan Thresher by Scarlet Witch in 2018; 2014 variant dusted in 2023.",
+   "first_title": "avengers-infinity-war",
+   "titles": [
+    "avengers-infinity-war",
+    "avengers-endgame"
+   ],
+   "powers": [
+    "Master spear combatant",
+    "Superhuman agility and strength",
+    "Energy-blasting lance"
+   ],
+   "bio": "A ruthless warrior of the Black Order and partner to Corvus Glaive, Proxima Midnight ambushed Vision and Wanda Maximoff in Scotland before leading the Outrider siege of Wakanda. During the Battle of Wakanda, Wanda hurled her into the spinning blades of an approaching Thresher. (Monique Ganderton performed motion capture and portrayed her 2014 variant in Endgame.)",
+   "importance": 2,
+   "links": [
+    {
+     "to": "thanos",
+     "type": "ally",
+     "note": "Adopted daughter and Black Order general"
+    },
+    {
+     "to": "corvus-glaive",
+     "type": "romance",
+     "note": "Combat partner and spouse"
+    },
+    {
+     "to": "wanda-maximoff",
+     "type": "enemy",
+     "note": "Killed her during the Battle of Wakanda"
+    },
+    {
+     "to": "natasha-romanoff",
+     "type": "enemy",
+     "note": "Dueled in Scotland and Wakanda"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "corvus-glaive",
+   "name": "Corvus Glaive",
+   "real_name": "Corvus Glaive",
+   "actor": "Michael James Shaw",
+   "home_universe": "earth-616",
+   "species": "Alien",
+   "teams": [
+    "black-order"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Impaled on his own glaive by Vision in Wakanda (2018); 2014 variant dusted in 2023.",
+   "first_title": "avengers-infinity-war",
+   "titles": [
+    "avengers-infinity-war",
+    "avengers-endgame"
+   ],
+   "powers": [
+    "Stealth and master tactician",
+    "Vibranium-piercing glaive",
+    "Enhanced strength"
+   ],
+   "bio": "Thanos's calculating field commander, Corvus Glaive crippled Vision in Edinburgh with a surprise strike from his vibranium-slicing blade. He later infiltrated Shuri's Wakandan lab to seize the Mind Stone, only for Vision to run him through with his own weapon during a struggle with Steve Rogers.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "thanos",
+     "type": "ally",
+     "note": "Black Order commander"
+    },
+    {
+     "to": "proxima-midnight",
+     "type": "romance",
+     "note": "Partner in the Black Order"
+    },
+    {
+     "to": "vision",
+     "type": "enemy",
+     "note": "Ambushed Vision and was killed by him"
+    },
+    {
+     "to": "steve-rogers",
+     "type": "enemy",
+     "note": "Fought Cap in Edinburgh and Wakanda"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "cull-obsidian",
+   "name": "Cull Obsidian",
+   "real_name": "Cull Obsidian",
+   "actor": "Terry Notary",
+   "home_universe": "earth-616",
+   "species": "Alien",
+   "teams": [
+    "black-order"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Blasted into Wakanda's energy barrier by Bruce Banner in 2018; 2014 variant crushed by Giant-Man in 2023.",
+   "first_title": "avengers-infinity-war",
+   "titles": [
+    "avengers-infinity-war",
+    "avengers-endgame"
+   ],
+   "powers": [
+    "Immense strength and durability",
+    "Morphing chain-hammer weapon"
+   ],
+   "bio": "The towering bruiser of the Black Order, Cull Obsidian battered Iron Man in New York before Wong severed his hand with a portal. Fitted with a cybernetic limb, he rampaged through Wakanda until Bruce Banner strapped a Hulkbuster thruster to his arm and launched him into the dome shield, detonating him.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "thanos",
+     "type": "ally",
+     "note": "Heavy enforcer of the Black Order"
+    },
+    {
+     "to": "ebony-maw",
+     "type": "team",
+     "note": "Partnered in the New York Stone raid"
+    },
+    {
+     "to": "bruce-banner",
+     "type": "enemy",
+     "note": "Killed by Banner in the Hulkbuster"
+    },
+    {
+     "to": "wong",
+     "type": "enemy",
+     "note": "Lost his hand to Wong's portal"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "loki-616",
+   "name": "Loki (Earth-616)",
+   "real_name": "Loki Laufeyson",
+   "actor": "Tom Hiddleston",
+   "home_universe": "earth-616",
+   "species": "Frost Giant",
+   "teams": [
+    "asgard",
+    "revengers"
+   ],
+   "category": "antihero",
+   "status_pre_doomsday": "dead",
+   "status_note": "Strangled to death by Thanos aboard the Statesman in 2018.",
+   "first_title": "thor",
+   "titles": [
+    "thor",
+    "the-avengers",
+    "thor-the-dark-world",
+    "thor-ragnarok",
+    "avengers-infinity-war"
+   ],
+   "powers": [
+    "Illusion projection",
+    "Sorcery and shapeshifting",
+    "Superhuman durability",
+    "Dagger mastery"
+   ],
+   "bio": "Adopted son of Odin and biological son of Frost Giant king Laufey, the Sacred Timeline's Loki swung between bitter schemer and reluctant brother. After leading the Chitauri invasion of New York and secretly usurping Asgard's throne, he finally reconciled with Thor during Ragnarok to save the Asgardian refugees. He died heroically attempting to stab Thanos aboard the Statesman, distinct from his 2012 branch variant who became the TVA's God of Stories.",
+   "importance": 5,
+   "links": [
+    {
+     "to": "thor",
+     "type": "family",
+     "note": "Adoptive brother and lifelong rival-turned-ally"
+    },
+    {
+     "to": "odin",
+     "type": "family",
+     "note": "Adoptive father whose approval he craved"
+    },
+    {
+     "to": "laufey",
+     "type": "family",
+     "note": "Biological Frost Giant father he killed"
+    },
+    {
+     "to": "hela",
+     "type": "family",
+     "note": "Adoptive older sister"
+    },
+    {
+     "to": "thanos",
+     "type": "enemy",
+     "note": "Served him in 2012; murdered by him in 2018"
+    },
+    {
+     "to": "loki",
+     "type": "variant",
+     "note": "2012 branch variant who rules the multiverse"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "ultron",
+   "name": "Ultron",
+   "real_name": "Ultron",
+   "actor": "James Spader",
+   "home_universe": "earth-616",
+   "species": "Android / AI",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "Free in the world in a nanobot-reconstructed human guise, holding Jocasta's code after VisionQuest.",
+   "first_title": "avengers-age-of-ultron",
+   "titles": [
+    "avengers-age-of-ultron",
+    "vision-quest"
+   ],
+   "powers": [
+    "Technopathy and global network infiltration",
+    "Nanobot reconstruction",
+    "Genius-level AI intellect",
+    "Energy projection"
+   ],
+   "bio": "Born from the Mind Stone and Tony Stark's peacekeeping program, Ultron concluded humanity's extinction was the only path to peace and tried to drop Sokovia as a meteor in 2015. Thought destroyed by Vision, his consciousness survived inside Vision's mindscape and resurfaced in VisionQuest, where he fell in love with Jocasta and murdered his human template Virgil Horton after Horton killed her. Talked down from a London nanobot massacre by Vision, Ultron was spared a second chance and now roams free with Jocasta's saved code.",
+   "importance": 5,
+   "links": [
+    {
+     "to": "tony-stark",
+     "type": "creator",
+     "note": "Co-created Ultron from the Mind Stone"
+    },
+    {
+     "to": "bruce-banner",
+     "type": "creator",
+     "note": "Helped Tony Stark build Ultron"
+    },
+    {
+     "to": "vision",
+     "type": "family",
+     "note": "Created Vision's body; spared by him in 2026"
+    },
+    {
+     "to": "wanda-maximoff",
+     "type": "enemy",
+     "note": "Recruited then betrayed the Maximoff twins"
+    },
+    {
+     "to": "jocasta",
+     "type": "romance",
+     "note": "Synthetic love whose code he saved"
+    },
+    {
+     "to": "virgil-horton",
+     "type": "killed",
+     "note": "Crushed his human template after Jocasta's death"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "johann-schmidt",
+   "name": "Red Skull",
+   "real_name": "Johann Schmidt",
+   "actor": "Hugo Weaving",
+   "home_universe": "earth-616",
+   "species": "Enhanced Human",
+   "teams": [
+    "hydra"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Freed from Vormir's Soul Stone curse after the Stone was claimed; current whereabouts unknown.",
+   "first_title": "captain-america-the-first-avenger",
+   "titles": [
+    "captain-america-the-first-avenger",
+    "avengers-infinity-war",
+    "avengers-endgame"
+   ],
+   "powers": [
+    "Super-soldier strength",
+    "Tactician and occultist",
+    "Spectral flight and Soul Stone lore (Vormir)"
+   ],
+   "bio": "Founder of modern Hydra and recipient of an early Super Soldier Serum that disfigured his face, Johann Schmidt harnessed the Tesseract to wage war against the world in the 1940s. Banished across space by the Space Stone during his final duel with Captain America, he was cursed to serve as the ghostly Stonekeeper on Vormir for decades. (Hugo Weaving originated the role; Ross Marquand played the Vormir Stonekeeper in Infinity War and Endgame.)",
+   "importance": 4,
+   "links": [
+    {
+     "to": "steve-rogers",
+     "type": "enemy",
+     "note": "World War II nemesis"
+    },
+    {
+     "to": "arnim-zola",
+     "type": "ally",
+     "note": "Chief Hydra scientist"
+    },
+    {
+     "to": "thanos",
+     "type": "ally",
+     "note": "Guided him to the Soul Stone on Vormir"
+    },
+    {
+     "to": "natasha-romanoff",
+     "type": "ally",
+     "note": "Witnessed her Vormir sacrifice in 2014 branch"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "helmut-zemo",
+   "name": "Baron Zemo",
+   "real_name": "Helmut Zemo",
+   "actor": "Daniel Brühl",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "imprisoned",
+   "status_note": "Incarcerated in the Raft after Dora Milaje capture in Sokovia, still pulling strings from inside.",
+   "first_title": "captain-america-civil-war",
+   "titles": [
+    "captain-america-civil-war",
+    "the-falcon-and-the-winter-soldier"
+   ],
+   "powers": [
+    "Master manipulator and strategist",
+    "Special-forces combat training",
+    "Vast aristocratic wealth"
+   ],
+   "bio": "A Sokovian intelligence colonel whose family perished during the Avengers' battle with Ultron, Helmut Zemo fractured Earth's Mightiest Heroes from within by framing Bucky Barnes and exposing Howard Stark's murder. Broken out of prison years later by Sam Wilson and Bucky to track the Flag Smashers, Zemo systematically destroyed the new Super Soldier Serum and arranged the surviving Smashers' execution even after being sent to the Raft.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "bucky-barnes",
+     "type": "enemy",
+     "note": "Framed him in Vienna, later uneasy ally"
+    },
+    {
+     "to": "sam-wilson",
+     "type": "enemy",
+     "note": "Reluctant partner against the Flag Smashers"
+    },
+    {
+     "to": "tchalla",
+     "type": "enemy",
+     "note": "Killed King T'Chaka; spared by T'Challa"
+    },
+    {
+     "to": "steve-rogers",
+     "type": "enemy",
+     "note": "Engineered the Avengers' Civil War split"
+    },
+    {
+     "to": "karli-morgenthau",
+     "type": "enemy",
+     "note": "Destroyed her serum and bombed her followers"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "hela",
+   "name": "Hela",
+   "real_name": "Hela Odinsdottir",
+   "actor": "Cate Blanchett",
+   "home_universe": "earth-616",
+   "species": "Asgardian",
+   "teams": [
+    "asgard"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Presumed killed when Surtur's sword obliterated Asgard during Ragnarok in 2017.",
+   "first_title": "thor-ragnarok",
+   "titles": [
+    "thor-ragnarok"
+   ],
+   "powers": [
+    "Necrosword manifestation",
+    "Immense Asgardian strength and regeneration",
+    "Necromancy",
+    "Draws limitless power from Asgard"
+   ],
+   "bio": "Odin's firstborn and former executioner, the Goddess of Death helped conquer the Nine Realms before her father imprisoned her in Hel to hide Asgard's bloody past. Freed upon Odin's death, she shattered Mjolnir, banished Thor and Loki to Sakaar, and slaughtered Asgard's armies to claim the throne. Realizing she could not be beaten while Asgard stood, Thor unleashed Surtur to destroy the realm and Hela with it.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "odin",
+     "type": "family",
+     "note": "Father who imprisoned her in Hel"
+    },
+    {
+     "to": "thor",
+     "type": "family",
+     "note": "Younger brother whose eye she took"
+    },
+    {
+     "to": "loki-616",
+     "type": "family",
+     "note": "Adoptive younger brother"
+    },
+    {
+     "to": "skurge",
+     "type": "ally",
+     "note": "Recruited him as her executioner"
+    },
+    {
+     "to": "surtur",
+     "type": "enemy",
+     "note": "Destroyed Asgard and killed her"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "erik-killmonger",
+   "name": "Killmonger",
+   "real_name": "N'Jadaka / Erik Stevens",
+   "actor": "Michael B. Jordan",
+   "home_universe": "earth-616",
+   "species": "Enhanced Human",
+   "teams": [
+    "wakanda"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Died watching the Wakandan sunset after losing his duel with T'Challa; later appeared to Shuri in the Ancestral Plane.",
+   "first_title": "black-panther",
+   "titles": [
+    "black-panther",
+    "black-panther-wakanda-forever"
+   ],
+   "powers": [
+    "Heart-Shaped Herb superhuman strength and speed",
+    "Black-ops tactical genius",
+    "Vibranium Panther Habit"
+   ],
+   "bio": "Orphaned in Oakland after King T'Chaka killed his father N'Jobu, black-ops veteran Erik Stevens delivered Ulysses Klaue's corpse to Wakanda to claim his royal birthright. He defeated T'Challa in ritual combat, burned the Heart-Shaped Herbs, and tried to ship vibranium weapons worldwide to ignite global revolution. Though T'Challa fatally wounded him, Killmonger's critique forced Wakanda to open its borders, and his spirit later tested Shuri in the Ancestral Plane.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "tchalla",
+     "type": "family",
+     "note": "Cousin and rival for Wakanda's throne"
+    },
+    {
+     "to": "shuri",
+     "type": "family",
+     "note": "Cousin whom he visited in the Ancestral Plane"
+    },
+    {
+     "to": "ulysses-klaue",
+     "type": "killed",
+     "note": "Murdered Klaue to gain entry to Wakanda"
+    },
+    {
+     "to": "mbaku",
+     "type": "enemy",
+     "note": "Opposed his reign in Wakanda's civil war"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "ronan",
+   "name": "Ronan the Accuser",
+   "real_name": "Ronan",
+   "actor": "Lee Pace",
+   "home_universe": "earth-616",
+   "species": "Kree",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Obliterated by the Guardians of the Galaxy channeling the Power Stone on Xandar in 2014.",
+   "first_title": "guardians-of-the-galaxy",
+   "titles": [
+    "guardians-of-the-galaxy",
+    "captain-marvel"
+   ],
+   "powers": [
+    "Kree superhuman strength and durability",
+    "Cosmi-Rod warhammer",
+    "Briefly wielded the Power Stone"
+   ],
+   "bio": "A fanatical Kree Accuser who clashed with Carol Danvers in 1995, Ronan rejected the Kree-Xandar peace treaty and cut a deal with Thanos to retrieve the Orb in exchange for Xandar's annihilation. Upon discovering the Orb housed the Power Stone, he embedded it in his hammer and turned against Thanos to obliterate Xandar himself. Distracted by Peter Quill's dance-off, he was vaporized when the Guardians shared the Stone's blast.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "thanos",
+     "type": "enemy",
+     "note": "Betrayed Thanos after claiming the Power Stone"
+    },
+    {
+     "to": "peter-quill",
+     "type": "enemy",
+     "note": "Distracted and killed him with the Guardians"
+    },
+    {
+     "to": "drax",
+     "type": "enemy",
+     "note": "Murdered Drax's wife and daughter"
+    },
+    {
+     "to": "korath",
+     "type": "ally",
+     "note": "Loyal Kree lieutenant"
+    },
+    {
+     "to": "carol-danvers",
+     "type": "enemy",
+     "note": "Forced to retreat from Earth by Captain Marvel in 1995"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "ego",
+   "name": "Ego",
+   "real_name": "Ego the Living Planet",
+   "actor": "Kurt Russell",
+   "home_universe": "earth-616",
+   "species": "Celestial",
+   "teams": [],
+   "category": "cosmic",
+   "status_pre_doomsday": "dead",
+   "status_note": "Core brain destroyed by Baby Groot's bomb in 2014, shattering his planetary body.",
+   "first_title": "guardians-of-the-galaxy-vol-2",
+   "titles": [
+    "guardians-of-the-galaxy-vol-2"
+   ],
+   "powers": [
+    "Cosmic matter manipulation",
+    "Planetary avatar creation",
+    "Immortality via core brain",
+    "Light energy projection"
+   ],
+   "bio": "An ancient, self-proclaimed Celestial who formed a living planet around his cosmic brain, Ego sired countless children across the galaxy seeking one who inherited his celestial light to power his 'Expansion'—assimilating every world into himself. Peter Quill initially bonded with his father until Ego casually confessed to planting the tumor that killed Meredith Quill. Enraged, Quill and the Guardians detonated a bomb on Ego's core, killing him and extinguishing Quill's celestial powers.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "peter-quill",
+     "type": "family",
+     "note": "Biological son he tried to use as a battery"
+    },
+    {
+     "to": "mantis",
+     "type": "ally",
+     "note": "Raised her as an empathic servant to help him sleep"
+    },
+    {
+     "to": "groot",
+     "type": "enemy",
+     "note": "Planted the bomb on Ego's brain"
+    },
+    {
+     "to": "ayesha",
+     "type": "enemy",
+     "note": "Sovereign fleet attacked his planet"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "adrian-toomes",
+   "name": "Vulture",
+   "real_name": "Adrian Toomes",
+   "actor": "Michael Keaton",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "displaced",
+   "status_note": "Pulled into the Sony Spider-Verse (SSU) by Strange's spell rift, where he approached Michael Morbius.",
+   "first_title": "spider-man-homecoming",
+   "titles": [
+    "spider-man-homecoming",
+    "morbius"
+   ],
+   "powers": [
+    "Chitauri-enhanced winged exo-suit",
+    "Aerial combat expertise",
+    "Black-market arms logistics"
+   ],
+   "bio": "Pushed out of business by Damage Control after the Battle of New York, salvage boss Adrian Toomes secretly stockpiled Chitauri tech to build a lucrative black-market weapons ring. He deduced Peter Parker's identity as his daughter Liz's prom date before Spider-Man foiled his Stark cargo heist and saved his life. Though Toomes protected Peter's secret from Mac Gargan in prison, a multiversal rift later displaced him into Sony's universe, where he recruited Michael Morbius.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "peter-parker",
+     "type": "enemy",
+     "note": "Fought Spider-Man but kept his identity secret"
+    },
+    {
+     "to": "mac-gargan",
+     "type": "enemy",
+     "note": "Refused to give Gargan Spider-Man's identity in prison"
+    },
+    {
+     "to": "tony-stark",
+     "type": "enemy",
+     "note": "Blamed Stark and Damage Control for ruining his company"
+    },
+    {
+     "to": "michael-morbius",
+     "type": "ally",
+     "note": "Approached Morbius to form a team in the SSU"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "ssu",
+     "title": "morbius",
+     "note": "Displaced from prison into the Sony universe via multiverse rift"
+    }
+   ]
+  },
+  {
+   "id": "quentin-beck",
+   "name": "Mysterio",
+   "real_name": "Quentin Beck",
+   "actor": "Jake Gyllenhaal",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Fatally shot by his own rogue combat drone in London (2024), after framing Spider-Man and exposing his identity.",
+   "first_title": "spider-man-far-from-home",
+   "titles": [
+    "spider-man-far-from-home"
+   ],
+   "powers": [
+    "Holographic illusion projection (B.A.R.F.)",
+    "Weaponized Stark drone swarm",
+    "Master con artist"
+   ],
+   "bio": "A bitter former Stark Industries hologram designer, Quentin Beck united disgruntled ex-Stark employees to stage fake Elemental attacks using weaponized drones, posing as a hero from another Earth. He manipulated Peter Parker into handing over Tony Stark's E.D.I.T.H. glasses before Spider-Man saw through his illusions in London. Even in death, Beck struck a devastating blow by leaking doctored footage to J. Jonah Jameson that framed Peter and revealed his secret identity to the world.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "peter-parker",
+     "type": "enemy",
+     "note": "Tricked Peter for E.D.I.T.H. and exposed his identity"
+    },
+    {
+     "to": "tony-stark",
+     "type": "enemy",
+     "note": "Former employer who mocked his B.A.R.F. tech"
+    },
+    {
+     "to": "talos",
+     "type": "enemy",
+     "note": "Deceived Talos posing as Nick Fury"
+    },
+    {
+     "to": "happy-hogan",
+     "type": "enemy",
+     "note": "Targeted Peter's friends in London"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "dormammu",
+   "name": "Dormammu",
+   "real_name": "Dormammu",
+   "actor": "Benedict Cumberbatch",
+   "home_universe": "other",
+   "species": "Interdimensional Entity",
+   "teams": [],
+   "category": "cosmic",
+   "status_pre_doomsday": "alive",
+   "status_note": "Bound by his bargain with Doctor Strange to leave Earth alone; still rules the Dark Dimension.",
+   "first_title": "doctor-strange",
+   "titles": [
+    "doctor-strange"
+   ],
+   "powers": [
+    "Omnipotent within the Dark Dimension",
+    "Reality and matter manipulation",
+    "Immortality",
+    "Grants dark magic to zealots"
+   ],
+   "bio": "The timeless, planet-devouring sovereign of the Dark Dimension, Dormammu seduced Kaecilius and his Zealots into destroying Earth's Sanctums so he could absorb the planet into his timeless realm. Doctor Strange entered the Dark Dimension and trapped the cosmic entity in an endless Time Stone loop until Dormammu capitulated, agreeing to spare Earth and drag Kaecilius back with him.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "stephen-strange",
+     "type": "enemy",
+     "note": "Outsmarted by Strange's Time Stone bargain"
+    },
+    {
+     "to": "kaecilius",
+     "type": "ally",
+     "note": "Empowered and later absorbed the Zealot leader"
+    },
+    {
+     "to": "wong",
+     "type": "enemy",
+     "note": "Defended Hong Kong Sanctum against his incursion"
+    },
+    {
+     "to": "karl-mordo",
+     "type": "enemy",
+     "note": "Fought his Zealots before turning on sorcerers"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "earth-616",
+     "title": "doctor-strange",
+     "note": "Attempted to merge Earth into the Dark Dimension"
+    }
+   ]
+  },
+  {
+   "id": "kaecilius",
+   "name": "Kaecilius",
+   "real_name": "Kaecilius",
+   "actor": "Mads Mikkelsen",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [
+    "masters-of-mystic-arts"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "displaced",
+   "status_note": "Dragged into the Dark Dimension as a Mindless One after Dormammu's bargain with Doctor Strange.",
+   "first_title": "doctor-strange",
+   "titles": [
+    "doctor-strange"
+   ],
+   "powers": [
+    "Dark Dimension eldritch magic",
+    "Space-folding mirror manipulation",
+    "Conjured crystalline weapons"
+   ],
+   "bio": "A grief-stricken former Master of the Mystic Arts, Kaecilius turned against the Ancient One after discovering she drew longevity from the Dark Dimension while forbidding others from doing so. Leading a faction of Zealots, he murdered the Ancient One and shattered two Sanctums to summon Dormammu. When Doctor Strange forced Dormammu to retreat, Kaecilius got the eternal life he wanted—trapped forever as a Mindless One in the Dark Dimension.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "dormammu",
+     "type": "ally",
+     "note": "Served and was consumed by the Dark Dimension ruler"
+    },
+    {
+     "to": "stephen-strange",
+     "type": "enemy",
+     "note": "Fought Strange across the Sanctums"
+    },
+    {
+     "to": "karl-mordo",
+     "type": "enemy",
+     "note": "Former Kamar-Taj ally turned bitter foe"
+    },
+    {
+     "to": "wong",
+     "type": "enemy",
+     "note": "Beheaded the prior Kamar-Taj librarian"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "dark-dimension",
+     "title": "doctor-strange",
+     "note": "Pulled into the Dark Dimension"
+    }
+   ]
+  },
+  {
+   "id": "karl-mordo",
+   "name": "Baron Mordo",
+   "real_name": "Karl Mordo",
+   "actor": "Chiwetel Ejiofor",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [
+    "masters-of-mystic-arts"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "Still at large on Earth-616 hunting rogue sorcerers; Strange notes he has repeatedly tried to kill him.",
+   "first_title": "doctor-strange",
+   "titles": [
+    "doctor-strange"
+   ],
+   "powers": [
+    "Master of Mystic Arts",
+    "Magic absorption",
+    "Staff of the Living Tribunal",
+    "Vaulting Boots of Valtorr"
+   ],
+   "bio": "Once a devout Master of the Mystic Arts who trained Stephen Strange, Karl Mordo's rigid faith shattered when he learned the Ancient One tapped the Dark Dimension and Strange bent natural law with the Time Stone. Abandoning Kamar-Taj, Mordo declared there were 'too many sorcerers' and began stripping magic from practitioners like Jonathan Pangborn, becoming a recurring mortal enemy of Earth-616's Doctor Strange (distinct from his Earth-838 Illuminati variant).",
+   "importance": 3,
+   "links": [
+    {
+     "to": "stephen-strange",
+     "type": "enemy",
+     "note": "Former mentor turned sworn enemy"
+    },
+    {
+     "to": "kaecilius",
+     "type": "enemy",
+     "note": "Opposed Kaecilius's Dark Dimension pact"
+    },
+    {
+     "to": "wong",
+     "type": "enemy",
+     "note": "Former Kamar-Taj comrade"
+    },
+    {
+     "to": "dormammu",
+     "type": "enemy",
+     "note": "Horrified by the Ancient One's link to him"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "alexander-pierce",
+   "name": "Alexander Pierce",
+   "real_name": "Alexander Goodwin Pierce",
+   "actor": "Robert Redford",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [
+    "shield",
+    "hydra"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Shot dead by Nick Fury at the Triskelion during Hydra's 2014 uprising.",
+   "first_title": "captain-america-the-winter-soldier",
+   "titles": [
+    "captain-america-the-winter-soldier",
+    "avengers-endgame"
+   ],
+   "powers": [
+    "Political influence",
+    "Intelligence tradecraft",
+    "Command of Hydra's Insight helicarriers"
+   ],
+   "bio": "A trusted World Security Council secretary and longtime friend of Nick Fury, Alexander Pierce secretly headed Hydra's decades-long infiltration of S.H.I.E.L.D. He deployed the Winter Soldier to assassinate Fury and launched Project Insight, aiming to eliminate millions of potential threats preemptively using Zola's algorithm. After Black Widow leaked Hydra's files and Steve Rogers brought down the helicarriers, Fury executed Pierce at the Triskelion.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "nick-fury",
+     "type": "enemy",
+     "note": "Former close friend who shot him dead"
+    },
+    {
+     "to": "bucky-barnes",
+     "type": "enemy",
+     "note": "Deployed the brainwashed Winter Soldier"
+    },
+    {
+     "to": "steve-rogers",
+     "type": "enemy",
+     "note": "Branded Cap a fugitive to protect Project Insight"
+    },
+    {
+     "to": "arnim-zola",
+     "type": "ally",
+     "note": "Built Project Insight on Zola's algorithm"
+    },
+    {
+     "to": "brock-rumlow",
+     "type": "ally",
+     "note": "Commanded STRIKE's Hydra operatives"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "arnim-zola",
+   "name": "Arnim Zola",
+   "real_name": "Arnim Zola",
+   "actor": "Toby Jones",
+   "home_universe": "earth-616",
+   "species": "Human (Digital Consciousness)",
+   "teams": [
+    "hydra",
+    "shield"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Camp Lehigh mainframe destroyed by a Hydra missile strike in 2014.",
+   "first_title": "captain-america-the-first-avenger",
+   "titles": [
+    "captain-america-the-first-avenger",
+    "captain-america-the-winter-soldier"
+   ],
+   "powers": [
+    "Genius biochemist and computer scientist",
+    "Predictive targeting algorithm",
+    "Digitized mind"
+   ],
+   "bio": "Red Skull's chief scientist during World War II, Arnim Zola experimented on Bucky Barnes before being recruited into S.H.I.E.L.D. via Operation Paperclip, where he quietly regrew Hydra inside the agency like a parasite. Before dying of a terminal illness in 1972, he uploaded his consciousness onto vintage data banks at Camp Lehigh and authored Project Insight's predictive algorithm. His bunker and mainframe were obliterated by a missile meant to kill Steve Rogers and Natasha Romanoff.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "johann-schmidt",
+     "type": "ally",
+     "note": "Chief Hydra weapons scientist in WWII"
+    },
+    {
+     "to": "bucky-barnes",
+     "type": "creator",
+     "note": "Performed the experiments that enabled the Winter Soldier"
+    },
+    {
+     "to": "alexander-pierce",
+     "type": "ally",
+     "note": "Supplied Hydra's Project Insight algorithm"
+    },
+    {
+     "to": "steve-rogers",
+     "type": "enemy",
+     "note": "Captured by Cap in 1945; stalled him for a missile strike in 2014"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "obadiah-stane",
+   "name": "Iron Monger",
+   "real_name": "Obadiah Stane",
+   "actor": "Jeff Bridges",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Killed in 2008 when Pepper Potts overloaded Stark Industries' giant Arc Reactor beneath him.",
+   "first_title": "iron-man",
+   "titles": [
+    "iron-man"
+   ],
+   "powers": [
+    "Iron Monger armored suit",
+    "Corporate ruthlessness",
+    "Weapons trafficking"
+   ],
+   "bio": "Howard Stark's longtime business partner and Tony Stark's father figure, Obadiah Stane secretly sold Stark weapons to the Ten Rings and paid them to assassinate Tony in Afghanistan. When Tony returned and shut down weapons manufacturing, Stane stole his chest arc reactor to power the massive Iron Monger armor. He died plunging into the exploding giant arc reactor during his rooftop showdown with Iron Man, leaving behind a resentful son, Zeke Stane.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "tony-stark",
+     "type": "enemy",
+     "note": "Betrayed his protégé to seize Stark Industries"
+    },
+    {
+     "to": "howard-stark",
+     "type": "ally",
+     "note": "Former business partner"
+    },
+    {
+     "to": "ezekiel-stane",
+     "type": "family",
+     "note": "Father of Zeke Stane"
+    },
+    {
+     "to": "ivan-vanko",
+     "type": "enemy",
+     "note": "Both exploited stolen Stark arc tech"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "ivan-vanko",
+   "name": "Whiplash",
+   "real_name": "Ivan Vanko",
+   "actor": "Mickey Rourke",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Self-destructed his Whiplash Mark II armor after being defeated by Iron Man and War Machine in 2010.",
+   "first_title": "iron-man-2",
+   "titles": [
+    "iron-man-2"
+   ],
+   "powers": [
+    "Genius physicist and engineer",
+    "Electrified plasma whips",
+    "Powered exo-armor"
+   ],
+   "bio": "Son of disgraced Soviet physicist Anton Vanko, Ivan Vanko built a miniature arc reactor and electrified whips to avenge his father's exile by Howard Stark. After ambushing Tony Stark in Monaco, he was sprung from prison by Justin Hammer to build combat suits—secretly turning them into remote-controlled Hammer Drones to massacre the Stark Expo. Defeated by Iron Man and War Machine's crossed repulsor blast, Vanko triggered his suit's self-destruct.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "tony-stark",
+     "type": "enemy",
+     "note": "Sought revenge for the Stark family's treatment of his father"
+    },
+    {
+     "to": "justin-hammer",
+     "type": "enemy",
+     "note": "Hired by Hammer before hijacking his drones"
+    },
+    {
+     "to": "james-rhodes",
+     "type": "enemy",
+     "note": "Hijacked War Machine's armor at the Stark Expo"
+    },
+    {
+     "to": "howard-stark",
+     "type": "enemy",
+     "note": "Blamed Howard for deporting Anton Vanko"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "justin-hammer",
+   "name": "Justin Hammer",
+   "real_name": "Justin Hammer",
+   "actor": "Sam Rockwell",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "imprisoned",
+   "status_note": "Serving time at Seagate Penitentiary after the 2010 Stark Expo fiasco.",
+   "first_title": "iron-man-2",
+   "titles": [
+    "iron-man-2"
+   ],
+   "powers": [
+    "Defense contractor wealth",
+    "Arms manufacturing",
+    "Showmanship"
+   ],
+   "bio": "A flashy, envious defense contractor desperate to outshine Tony Stark, Justin Hammer outfitted War Machine's armor and illegally broke Ivan Vanko out of French prison to build competing Iron Man suits. Vanko double-crossed him by unleashing killer drones on the Stark Expo, leading to Hammer's arrest and imprisonment at Seagate Penitentiary, where he later crossed paths with Trevor Slattery in the Marvel One-Shot All Hail the King.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "tony-stark",
+     "type": "enemy",
+     "note": "Obsessive corporate rival"
+    },
+    {
+     "to": "ivan-vanko",
+     "type": "enemy",
+     "note": "Broke Vanko out of prison and was betrayed"
+    },
+    {
+     "to": "james-rhodes",
+     "type": "ally",
+     "note": "Weaponized Rhodes's stolen Mark II armor"
+    },
+    {
+     "to": "trevor-slattery",
+     "type": "enemy",
+     "note": "Fellow Seagate inmate who resented his fame"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "emil-blonsky",
+   "name": "Abomination",
+   "real_name": "Emil Blonsky",
+   "actor": "Tim Roth",
+   "home_universe": "earth-616",
+   "species": "Gamma Mutate",
+   "teams": [],
+   "category": "antihero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Living in sanctuary at Kamar-Taj after Wong broke him out of Damage Control Supermax in She-Hulk.",
+   "first_title": "the-incredible-hulk",
+   "titles": [
+    "the-incredible-hulk",
+    "shang-chi",
+    "she-hulk"
+   ],
+   "powers": [
+    "Gamma-mutated superhuman strength and durability",
+    "Regenerative healing",
+    "Military combat mastery"
+   ],
+   "bio": "A veteran Royal Marine commando injected with General Ross's Super Soldier Serum and Bruce Banner's gamma blood by Samuel Sterns, Emil Blonsky mutated into the monstrous Abomination and rampaged through Harlem before Hulk subdued him. After years in prison, he mastered his transformations, sparred with Wong in Macau fight clubs, and opened a wellness retreat for misfits after Jennifer Walters won his parole. When a paid speaking gig violated his parole, Wong teleported him out of prison to live at Kamar-Taj.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "bruce-banner",
+     "type": "enemy",
+     "note": "Arch-rival in Harlem; later reconciled"
+    },
+    {
+     "to": "thaddeus-ross",
+     "type": "ally",
+     "note": "Recruited Blonsky and gave him the serum"
+    },
+    {
+     "to": "samuel-sterns",
+     "type": "creator",
+     "note": "Infused Blonsky with Banner's gamma blood"
+    },
+    {
+     "to": "wong",
+     "type": "ally",
+     "note": "Sparring partner who gave him sanctuary at Kamar-Taj"
+    },
+    {
+     "to": "jennifer-walters",
+     "type": "ally",
+     "note": "Defense attorney who secured his parole"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "samuel-sterns",
+   "name": "The Leader",
+   "real_name": "Samuel Sterns",
+   "actor": "Tim Blake Nelson",
+   "home_universe": "earth-616",
+   "species": "Gamma Mutate",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "imprisoned",
+   "status_note": "Imprisoned in the Raft after orchestrating President Ross's Red Hulk meltdown; warned Sam Wilson of other worlds coming.",
+   "first_title": "the-incredible-hulk",
+   "titles": [
+    "the-incredible-hulk",
+    "captain-america-brave-new-world"
+   ],
+   "powers": [
+    "Gamma-enhanced superhuman intellect",
+    "Predictive probability modeling",
+    "Acoustic mind control"
+   ],
+   "bio": "A Harlem biologist mutated when Bruce Banner's gamma blood dripped into his head wound, Samuel Sterns was secretly imprisoned at Camp Echo One by Thaddeus Ross, who exploited his hyper-intelligence to climb to the U.S. presidency. Seeking vengeance, Sterns laced Ross's heart medication with gamma radiation, hired Sidewinder's Serpent crew to steal Celestial Island adamantium, and triggered Ross's public transformation into the Red Hulk. Now locked in the Raft, Sterns warned Captain America that his calculations foresee threats arriving from other worlds.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "thaddeus-ross",
+     "type": "enemy",
+     "note": "Imprisoned by Ross; turned him into Red Hulk"
+    },
+    {
+     "to": "sam-wilson",
+     "type": "enemy",
+     "note": "Foiled his conspiracy; warned Cap of multiverse threats"
+    },
+    {
+     "to": "bruce-banner",
+     "type": "creator",
+     "note": "Banner's blood mutated his brain"
+    },
+    {
+     "to": "emil-blonsky",
+     "type": "creator",
+     "note": "Transformed Blonsky into Abomination"
+    },
+    {
+     "to": "seth-voelker",
+     "type": "ally",
+     "note": "Hired Sidewinder and Serpent to steal adamantium"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "thaddeus-ross",
+   "name": "Red Hulk",
+   "real_name": "Thaddeus 'Thunderbolt' Ross",
+   "actor": "Harrison Ford",
+   "home_universe": "earth-616",
+   "species": "Gamma Mutate",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "imprisoned",
+   "status_note": "Resigned the U.S. presidency and voluntarily imprisoned in the Raft after his White House Red Hulk rampage.",
+   "first_title": "the-incredible-hulk",
+   "titles": [
+    "the-incredible-hulk",
+    "captain-america-civil-war",
+    "avengers-infinity-war",
+    "avengers-endgame",
+    "black-widow",
+    "captain-america-brave-new-world"
+   ],
+   "powers": [
+    "Gamma-powered superhuman strength",
+    "Extreme thermal heat generation",
+    "Military and political authority"
+   ],
+   "bio": "A hardline general who relentlessly hunted Bruce Banner, Thaddeus Ross later championed the Sokovia Accords as Secretary of State before winning the U.S. presidency. Secretly poisoned with gamma-laced heart pills by his captive Samuel Sterns, Ross erupted into the fiery Red Hulk at a White House press conference and tore through Washington until Sam Wilson talked him down using memories of his daughter Betty. Resigning in disgrace, Ross surrendered to the Raft to finally make peace with Betty. (Originating actor William Hurt passed away in 2022; Harrison Ford assumed the role in Brave New World.)",
+   "importance": 4,
+   "links": [
+    {
+     "to": "bruce-banner",
+     "type": "enemy",
+     "note": "Hunted the Hulk for years"
+    },
+    {
+     "to": "betty-ross",
+     "type": "family",
+     "note": "Estranged daughter he reunited with at the Raft"
+    },
+    {
+     "to": "samuel-sterns",
+     "type": "enemy",
+     "note": "Imprisoned Sterns, who turned him into Red Hulk"
+    },
+    {
+     "to": "sam-wilson",
+     "type": "enemy",
+     "note": "Asked Sam to rebuild Avengers; subdued by him as Red Hulk"
+    },
+    {
+     "to": "emil-blonsky",
+     "type": "ally",
+     "note": "Authorized Blonsky's Super Soldier injection"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "malekith",
+   "name": "Malekith",
+   "real_name": "Malekith the Accursed",
+   "actor": "Christopher Eccleston",
+   "home_universe": "earth-616",
+   "species": "Dark Elf",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Crushed by his own falling flagship on Svartalfheim after Thor's Convergence battle in 2013.",
+   "first_title": "thor-the-dark-world",
+   "titles": [
+    "thor-the-dark-world"
+   ],
+   "powers": [
+    "Superhuman strength and longevity",
+    "Dark matter weaponry",
+    "Temporarily wielded the Aether (Reality Stone)"
+   ],
+   "bio": "Ruler of the Dark Elves of Svartalfheim, Malekith sought to plunge the Nine Realms back into primordial darkness using the Aether during the rare planetary Convergence. Awakening millennia after Bor defeated him, he raided Asgard—resulting in Queen Frigga's death—and extracted the Reality Stone from Jane Foster. Thor teleported him back to Svartalfheim during their Greenwich duel, where Malekith's own collapsing warship crushed him.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "thor",
+     "type": "enemy",
+     "note": "Defeated him during the Convergence"
+    },
+    {
+     "to": "algrim",
+     "type": "ally",
+     "note": "Loyal lieutenant transformed into Kurse"
+    },
+    {
+     "to": "jane-foster",
+     "type": "enemy",
+     "note": "Ripped the Aether from Jane's body"
+    },
+    {
+     "to": "loki-616",
+     "type": "enemy",
+     "note": "Indirectly aided Malekith's Asgard raid before turning on him"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "aldrich-killian",
+   "name": "Aldrich Killian",
+   "real_name": "Aldrich Killian",
+   "actor": "Guy Pearce",
+   "home_universe": "earth-616",
+   "species": "Enhanced Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Killed by an Extremis-powered Pepper Potts during the 2012 oil-tanker battle.",
+   "first_title": "iron-man-3",
+   "titles": [
+    "iron-man-3"
+   ],
+   "powers": [
+    "Extremis thermal heat generation",
+    "Limb regeneration",
+    "Superhuman strength",
+    "Fire breathing"
+   ],
+   "bio": "Snubbed by Tony Stark on New Year's Eve 1999, scientist Aldrich Killian founded A.I.M., weaponized Maya Hansen's volatile Extremis formula, and hired British actor Trevor Slattery to impersonate the Ten Rings' legendary Mandarin to mask Extremis explosions as terrorism. He destroyed Stark's Malibu mansion and kidnapped President Ellis to control both sides of the war on terror. After surviving Tony's self-destructing armor, Killian was blown apart by an Extremis-enhanced Pepper Potts.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "tony-stark",
+     "type": "enemy",
+     "note": "Destroyed Stark's Malibu home out of resentment"
+    },
+    {
+     "to": "trevor-slattery",
+     "type": "ally",
+     "note": "Hired Slattery to play the fake Mandarin"
+    },
+    {
+     "to": "xu-wenwu",
+     "type": "enemy",
+     "note": "Appropriated the real Ten Rings legend"
+    },
+    {
+     "to": "james-rhodes",
+     "type": "enemy",
+     "note": "Hijacked the Iron Patriot armor"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "darren-cross",
+   "name": "Yellowjacket / M.O.D.O.K.",
+   "real_name": "Darren Cross",
+   "actor": "Corey Stoll",
+   "home_universe": "earth-616",
+   "species": "Cyborg Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Died in the Quantum Realm after turning against Kang the Conqueror to help Ant-Man's family in Quantumania.",
+   "first_title": "ant-man",
+   "titles": [
+    "ant-man",
+    "ant-man-and-the-wasp-quantumania"
+   ],
+   "powers": [
+    "Pym-Particle shrinking (formerly)",
+    "Cybernetic hover-chair and laser arsenal",
+    "Force-field projection"
+   ],
+   "bio": "Hank Pym's resentful former protégé, Darren Cross replicated Pym Particles to build the weaponized Yellowjacket suit for sale to Hydra before Scott Lang sabotaged his regulator and shrank him subatomically. Stranded in the Quantum Realm with a grotesquely enlarged head, he was rebuilt by Kang the Conqueror into the cybernetic assassin M.O.D.O.K. Convinced by Cassie Lang to stop being a monster, he sacrificed himself to break Kang's force field, dying convinced he was an Avenger.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "scott-lang",
+     "type": "enemy",
+     "note": "Shrank him into the Quantum Realm"
+    },
+    {
+     "to": "hank-pym",
+     "type": "mentor",
+     "note": "Former mentor whose company he usurped"
+    },
+    {
+     "to": "kang",
+     "type": "creator",
+     "note": "Rebuilt Cross into M.O.D.O.K.; later betrayed by Cross"
+    },
+    {
+     "to": "cassie-lang",
+     "type": "enemy",
+     "note": "Talked him into turning against Kang"
+    },
+    {
+     "to": "hope-van-dyne",
+     "type": "enemy",
+     "note": "Helped Scott foil his Yellowjacket sale"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "quantum-realm",
+     "title": "ant-man",
+     "note": "Shrank uncontrollably into the Quantum Realm"
+    }
+   ]
+  },
+  {
+   "id": "dreykov",
+   "name": "General Dreykov",
+   "real_name": "Dreykov",
+   "actor": "Ray Winstone",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Killed in 2016 when Yelena Belova blew up his fleeing escape jet above the Red Room.",
+   "first_title": "black-widow",
+   "titles": [
+    "black-widow"
+   ],
+   "powers": [
+    "Pheromone-locked mind control over Widows",
+    "Global espionage network",
+    "Command of the airborne Red Room"
+   ],
+   "bio": "The sadistic Soviet overseer of the Red Room, Dreykov abducted young girls worldwide and used chemical subjugation to turn them into brainwashed Black Widow assassins, including his own scarred daughter Antonia as Taskmaster. Believed killed by Natasha Romanoff in Budapest, he survived in an airborne fortress pulling geopolitical strings until Natasha severed her own olfactory nerve to bypass his pheromone lock and Yelena Belova detonated his escaping plane.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "natasha-romanoff",
+     "type": "enemy",
+     "note": "Trained her in the Red Room; she dismantled his empire"
+    },
+    {
+     "to": "yelena-belova",
+     "type": "enemy",
+     "note": "Blew up his escape jet, killing him"
+    },
+    {
+     "to": "antonia-dreykov",
+     "type": "family",
+     "note": "Daughter he turned into the brainwashed Taskmaster"
+    },
+    {
+     "to": "melina-vostokoff",
+     "type": "enemy",
+     "note": "Chief Red Room scientist who helped topple him"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "agatha-harkness",
+   "name": "Agatha Harkness",
+   "real_name": "Agatha Harkness",
+   "actor": "Kathryn Hahn",
+   "home_universe": "earth-616",
+   "species": "Witch (Ghost)",
+   "teams": [],
+   "category": "antihero",
+   "status_pre_doomsday": "ghost",
+   "status_note": "Died sacrificing herself to Death to save Billy Maximoff; now lingers as Billy's ghostly mentor searching for Tommy.",
+   "first_title": "wandavision",
+   "titles": [
+    "wandavision",
+    "agatha-all-along"
+   ],
+   "powers": [
+    "Dark magic and spellcasting",
+    "Magic siphoning from attacking witches",
+    "Spectral intangibility and guidance"
+   ],
+   "bio": "A centuries-old Salem witch who survived by conning rival covens into blasting her so she could siphon their magic, Agatha infiltrated Wanda Maximoff's Westview Hex to steal the Scarlet Witch's chaos magic, only to be trapped powerless as 'Agnes.' Freed years later by Billy Maximoff, she led a makeshift coven down the Witches' Road—revealed to be Billy's own creation—while evading her ex-lover Death. In a rare selfless act, Agatha kissed Death to spare Billy, returning as a spectral spirit guide to help him find his twin Tommy.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "wanda-maximoff",
+     "type": "enemy",
+     "note": "Tried to steal Wanda's chaos magic in Westview"
+    },
+    {
+     "to": "rio-vidal",
+     "type": "romance",
+     "note": "Ex-lover Death who claimed her son and later her life"
+    },
+    {
+     "to": "billy-maximoff",
+     "type": "mentor",
+     "note": "Sacrificed herself for him; now his ghostly guide"
+    },
+    {
+     "to": "tommy-maximoff",
+     "type": "ally",
+     "note": "Helping Billy track down his reincarnated twin"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "xu-wenwu",
+   "name": "Wenwu",
+   "real_name": "Xu Wenwu",
+   "actor": "Tony Leung",
+   "home_universe": "earth-616",
+   "species": "Enhanced Human",
+   "teams": [
+    "ten-rings"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Soul consumed by the Dweller-in-Darkness in Ta Lo after passing the Ten Rings to Shang-Chi.",
+   "first_title": "shang-chi",
+   "titles": [
+    "shang-chi"
+   ],
+   "powers": [
+    "Mystical Ten Rings energy projection and immortality",
+    "Millennia of martial arts mastery",
+    "Warlord tactician"
+   ],
+   "bio": "An immortal warlord who conquered kingdoms for a thousand years as founder of the Ten Rings, Xu Wenwu set aside his weapons for love of Ying Li until rivals murdered her. Consumed by grief, he resumed his ruthless ways and was tricked by the soul-eating Dweller-in-Darkness mimicking his late wife's voice into attacking the mystical village of Ta Lo. Realizing his mistake too late, he saved his son Shang-Chi and bestowed the Ten Rings upon him before the Dweller claimed his soul.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "shang-chi",
+     "type": "family",
+     "note": "Son to whom he passed the Ten Rings"
+    },
+    {
+     "to": "xu-xialing",
+     "type": "family",
+     "note": "Daughter who inherited leadership of the Ten Rings"
+    },
+    {
+     "to": "trevor-slattery",
+     "type": "enemy",
+     "note": "Imprisoned Slattery as his court jester for faking the Mandarin"
+    },
+    {
+     "to": "aldrich-killian",
+     "type": "enemy",
+     "note": "Resented Killian's fake Mandarin stunt"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "arishem",
+   "name": "Arishem the Judge",
+   "real_name": "Arishem",
+   "actor": "David Kaye",
+   "home_universe": "earth-616",
+   "species": "Celestial",
+   "teams": [],
+   "category": "cosmic",
+   "status_pre_doomsday": "alive",
+   "status_note": "Abducted Sersi, Phastos, and Kingo into deep space to judge whether Earth deserves to survive.",
+   "first_title": "eternals",
+   "titles": [
+    "eternals",
+    "what-if-s3"
+   ],
+   "powers": [
+    "Cosmic creation and star-forging",
+    "Interstellar teleportation",
+    "Creation of Eternals and Deviants",
+    "Black-hole traversal"
+   ],
+   "bio": "The Prime Celestial who forged the first suns and seeded worlds with Celestial embryos, Arishem created the Deviants and later the synthetic Eternals to cultivate intelligent life until enough energy accumulated for an Emergence. Furious that Earth's Eternals aborted Tiamut's birth to save humanity, Arishem loomed over Earth, whisked Sersi, Phastos, and Kingo away to study their memories, and vowed to return for final judgment.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "tiamut",
+     "type": "ally",
+     "note": "Celestial whose Emergence on Earth he oversaw"
+    },
+    {
+     "to": "sersi",
+     "type": "creator",
+     "note": "Abducted Sersi to judge humanity's worth"
+    },
+    {
+     "to": "ikaris",
+     "type": "creator",
+     "note": "Eternal most loyal to his Emergence directive"
+    },
+    {
+     "to": "kro",
+     "type": "creator",
+     "note": "Created the Deviant species that rebelled against him"
+    },
+    {
+     "to": "eson",
+     "type": "ally",
+     "note": "Fellow ancient Celestial"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "gorr",
+   "name": "Gorr the God Butcher",
+   "real_name": "Gorr",
+   "actor": "Christian Bale",
+   "home_universe": "earth-616",
+   "species": "Alien",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Succumbed to the Necrosword's curse at Eternity's altar after wishing his daughter Love back to life.",
+   "first_title": "thor-love-and-thunder",
+   "titles": [
+    "thor-love-and-thunder"
+   ],
+   "powers": [
+    "All-Black the Necrosword",
+    "Shadow monster summoning",
+    "Shadow teleportation",
+    "God-slaying strength"
+   ],
+   "bio": "After his daughter Love died of starvation and his arrogant deity Rapu mocked his prayers, Gorr claimed the cursed Necrosword and swore to butcher every god in the cosmos. Kidnapping New Asgard's children to lure Thor and Stormbreaker into opening the Gate of Eternity, Gorr reached the cosmic altar intending to wish all gods out of existence. Moved by Thor's devotion to a dying Jane Foster, Gorr instead wished his daughter back to life and entrusted her to Thor before dying.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "thor",
+     "type": "enemy",
+     "note": "Battled Thor before entrusting his resurrected daughter to him"
+    },
+    {
+     "to": "jane-foster",
+     "type": "enemy",
+     "note": "Mighty Thor shattered the Necrosword"
+    },
+    {
+     "to": "eternity",
+     "type": "ally",
+     "note": "Reached Eternity's altar to resurrect Love"
+    },
+    {
+     "to": "zeus",
+     "type": "enemy",
+     "note": "Targeted Omnipotence City's pantheons"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "high-evolutionary",
+   "name": "High Evolutionary",
+   "real_name": "Herbert Wyndham (unconfirmed in MCU)",
+   "actor": "Chukwudi Iwuji",
+   "home_universe": "earth-616",
+   "species": "Cyborg Alien",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "imprisoned",
+   "status_note": "Survived the Arête's destruction after Drax carried him off; imprisoned on Knowhere by Rocket.",
+   "first_title": "guardians-of-the-galaxy-vol-3",
+   "titles": [
+    "guardians-of-the-galaxy-vol-3"
+   ],
+   "powers": [
+    "Gravity manipulation armor",
+    "Master geneticist and cyberneticist",
+    "Telekinetic blasts"
+   ],
+   "bio": "A megalomaniacal alien geneticist obsessed with engineering a 'perfect' society, the High Evolutionary created and brutally discarded entire species—including the Sovereign, Counter-Earth, and Rocket Raccoon himself. Hunting Rocket to dissect his uniquely inventive brain, he incinerated Counter-Earth and pushed his own crew to mutiny. Defeated by Rocket and the Guardians aboard the exploding Arête, he was spared execution and locked in a cell on Knowhere.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "rocket",
+     "type": "creator",
+     "note": "Tortured and engineered Rocket; spared and jailed by him"
+    },
+    {
+     "to": "adam-warlock",
+     "type": "creator",
+     "note": "Created the Sovereign who birthed Adam"
+    },
+    {
+     "to": "ayesha",
+     "type": "creator",
+     "note": "Engineered her Sovereign race and ordered her to hunt Rocket"
+    },
+    {
+     "to": "drax",
+     "type": "enemy",
+     "note": "Carried him off the exploding ship to Knowhere"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "adam-warlock",
+   "name": "Adam Warlock",
+   "real_name": "Adam",
+   "actor": "Will Poulter",
+   "home_universe": "earth-616",
+   "species": "Sovereign",
+   "teams": [
+    "guardians"
+   ],
+   "category": "antihero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Serving as a member of Rocket's new Guardians of the Galaxy roster.",
+   "first_title": "guardians-of-the-galaxy-vol-3",
+   "titles": [
+    "guardians-of-the-galaxy-vol-3"
+   ],
+   "powers": [
+    "Cosmic energy blasts",
+    "Flight",
+    "Superhuman strength and durability"
+   ],
+   "bio": "Hatched prematurely from his Sovereign cocoon by High Priestess Ayesha at the High Evolutionary's demand, the childlike yet devastatingly powerful Adam Warlock nearly killed Rocket during his opening raid on Knowhere. After Groot saved his life and his mother perished in Counter-Earth's destruction, Adam realized the High Evolutionary's cruelty and rescued Peter Quill from freezing in deep space. Redeemed, he joined Rocket's reformed Guardians of the Galaxy.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "ayesha",
+     "type": "family",
+     "note": "Sovereign creator and mother"
+    },
+    {
+     "to": "high-evolutionary",
+     "type": "enemy",
+     "note": "Threatened his people and killed his mother"
+    },
+    {
+     "to": "rocket",
+     "type": "team",
+     "note": "Nearly killed Rocket before joining his Guardians"
+    },
+    {
+     "to": "groot",
+     "type": "ally",
+     "note": "Spared Adam's life, inspiring his redemption"
+    },
+    {
+     "to": "peter-quill",
+     "type": "ally",
+     "note": "Saved Quill from the vacuum of space"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "kang",
+   "name": "Kang the Conqueror",
+   "real_name": "Nathaniel Richards",
+   "actor": "Jonathan Majors",
+   "home_universe": "quantum-realm",
+   "species": "Human (31st Century)",
+   "teams": [
+    "kang-council"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Sucked into his collapsing multiversal engine core in the Quantum Realm; Council of Kangs confirmed his exile's end.",
+   "first_title": "ant-man-and-the-wasp-quantumania",
+   "titles": [
+    "ant-man-and-the-wasp-quantumania"
+   ],
+   "powers": [
+    "31st-century neuro-kinetic battle armor",
+    "Time and energy manipulation",
+    "Multiversal conqueror intellect"
+   ],
+   "bio": "Exiled to the Quantum Realm by his own multiversal variants on the Council of Kangs for destroying entire timelines, Kang tricked Janet van Dyne into helping repair his Time Chair before she shrank his multiversal power core to trap him. Ruling the Quantum Realm as a tyrant alongside M.O.D.O.K., Kang coerced Scott Lang into restoring the core, only for an uprising of Quantum rebels, giant ants, and Ant-Man and the Wasp to hurl him into the imploding engine.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "scott-lang",
+     "type": "enemy",
+     "note": "Trapped and defeated Kang in the Quantum Realm"
+    },
+    {
+     "to": "janet-van-dyne",
+     "type": "enemy",
+     "note": "Former stranded ally who sabotaged his ship"
+    },
+    {
+     "to": "darren-cross",
+     "type": "ally",
+     "note": "Rebuilt Cross into M.O.D.O.K."
+    },
+    {
+     "to": "he-who-remains",
+     "type": "variant",
+     "note": "Variant who kept Kang's dynasty suppressed"
+    },
+    {
+     "to": "hope-van-dyne",
+     "type": "enemy",
+     "note": "Helped knock Kang into his collapsing engine"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "quantum-realm",
+     "title": "ant-man-and-the-wasp-quantumania",
+     "note": "Exiled to the Quantum Realm by the Council of Kangs"
+    }
+   ]
+  },
+  {
+   "id": "dar-benn",
+   "name": "Dar-Benn",
+   "real_name": "Dar-Benn",
+   "actor": "Zawe Ashton",
+   "home_universe": "earth-616",
+   "species": "Kree",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Vaporized in 2026 when wielding both Quantum Bands tore open a multiversal rift.",
+   "first_title": "the-marvels",
+   "titles": [
+    "the-marvels"
+   ],
+   "powers": [
+    "Kree superhuman strength",
+    "Universal Weapon hammer",
+    "Quantum Band jump-point manipulation"
+   ],
+   "bio": "Supremor of a dying Kree Empire after Carol Danvers destroyed the Supreme Intelligence, Dar-Benn unearthed one of the two Quantum Bands and waged a desperate crusade to siphon air, water, and sunlight from worlds cherished by Captain Marvel to revive Hala. Seizing Kamala Khan's matching band in battle, she ignored warnings and tore open a hole into another reality—vaporizing herself and stranding Monica Rambeau in an X-Men universe.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "carol-danvers",
+     "type": "enemy",
+     "note": "Blamed the 'Annihilator' for Hala's ruin"
+    },
+    {
+     "to": "kamala-khan",
+     "type": "enemy",
+     "note": "Hunted Kamala for the second Quantum Band"
+    },
+    {
+     "to": "monica-rambeau",
+     "type": "enemy",
+     "note": "Her tear in space-time stranded Monica in another universe"
+    },
+    {
+     "to": "supreme-intelligence",
+     "type": "ally",
+     "note": "Rose to power after its destruction"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "gravik",
+   "name": "Gravik",
+   "real_name": "Gravik",
+   "actor": "Kingsley Ben-Adir",
+   "home_universe": "earth-616",
+   "species": "Skrull (Super-Skrull)",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Killed by G'iah with a Captain Marvel energy blast at New Skrullos during Secret Invasion.",
+   "first_title": "secret-invasion",
+   "titles": [
+    "secret-invasion"
+   ],
+   "powers": [
+    "Skrull shapeshifting",
+    "Super-Skrull Harvest powers (Extremis, Groot, Hulk, Captain Marvel, and more)"
+   ],
+   "bio": "Bitter that Nick Fury failed to deliver the promised Skrull homeworld after thirty years, young rebel Gravik overthrew Talos's leadership and orchestrated false-flag terror attacks to provoke World War III so radiation-immune Skrulls could inherit Earth. After murdering Maria Hill and Talos, he infused himself with the Avengers' collected DNA Harvest, only to be outmatched and killed by G'iah—who had secretly absorbed the exact same powers.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "nick-fury",
+     "type": "enemy",
+     "note": "Former protégé who turned on Fury over broken promises"
+    },
+    {
+     "to": "talos",
+     "type": "killed",
+     "note": "Stabbed Talos during the convoy ambush"
+    },
+    {
+     "to": "maria-hill",
+     "type": "killed",
+     "note": "Shot Hill in Moscow while disguised as Fury"
+    },
+    {
+     "to": "giah",
+     "type": "enemy",
+     "note": "Former lieutenant who defeated and killed him"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "valentina-allegra-de-fontaine",
+   "name": "Valentina Allegra de Fontaine",
+   "real_name": "Contessa Valentina Allegra de Fontaine",
+   "actor": "Julia Louis-Dreyfus",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [
+    "new-avengers"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "Still CIA Director and public handler of the New Avengers at the Watchtower, though Yelena warned her the team owns her now.",
+   "first_title": "the-falcon-and-the-winter-soldier",
+   "titles": [
+    "the-falcon-and-the-winter-soldier",
+    "black-widow",
+    "black-panther-wakanda-forever",
+    "thunderbolts"
+   ],
+   "powers": [
+    "CIA Director authority",
+    "Black-ops espionage and manipulation",
+    "O.X.E. Group corporate backing"
+   ],
+   "bio": "A ruthless intelligence operator who rose to Director of the CIA and quietly bought Avengers Tower, Valentina recruited black-ops misfits including John Walker, Yelena Belova, and Ava Starr while funding illegal O.X.E. Group human experiments under Project Sentry. Facing impeachment, she tried to incinerate her operatives in a vault, inadvertently forging the Thunderbolts and unleashing Bob Reynolds's dark half, the Void. Ever the opportunist, she spun the crisis at a surprise press conference by unveiling the team as the New Avengers—while also employing Mr. Charles in covert overseas operations.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "yelena-belova",
+     "type": "enemy",
+     "note": "Hired then betrayed Yelena; now held in check by her"
+    },
+    {
+     "to": "john-walker",
+     "type": "ally",
+     "note": "Recruited him as U.S. Agent"
+    },
+    {
+     "to": "bob-reynolds",
+     "type": "creator",
+     "note": "Funded O.X.E.'s Project Sentry experiments"
+    },
+    {
+     "to": "the-void",
+     "type": "enemy",
+     "note": "Her kill-switch order unleashed the Void on NYC"
+    },
+    {
+     "to": "mr-charles",
+     "type": "ally",
+     "note": "Covert CIA operative answering to her in Daredevil: Born Again"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "the-void",
+   "name": "The Void",
+   "real_name": "Robert 'Bob' Reynolds (dark persona)",
+   "actor": "Lewis Pullman",
+   "home_universe": "earth-616",
+   "species": "Enhanced Human Persona",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dormant",
+   "status_note": "Suppressed within Bob Reynolds after the Thunderbolts helped him overcome his trauma inside the darkness.",
+   "first_title": "thunderbolts",
+   "titles": [
+    "thunderbolts"
+   ],
+   "powers": [
+    "Shadow-dimension entrapment",
+    "Telekinesis and matter manipulation",
+    "All of Sentry's godlike physical abilities"
+   ],
+   "bio": "The terrifying dark persona born from Bob Reynolds's depression, addiction, and fractured psyche amplified by O.X.E.'s Project Sentry serum. Awakened when Valentina's assistant triggered a kill switch on the Sentry, the Void engulfed New York City in matte-black shadow, turning citizens into silhouettes trapped in endless loops of their worst memories. Unstoppable by brute force, the Void was only subdued when Yelena Belova and the Thunderbolts entered the darkness and rallied around Bob to help him reclaim control.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "bob-reynolds",
+     "type": "family",
+     "note": "Dark alter ego sharing Bob Reynolds's body"
+    },
+    {
+     "to": "yelena-belova",
+     "type": "enemy",
+     "note": "Entered the darkness to reach Bob and stop him"
+    },
+    {
+     "to": "valentina-allegra-de-fontaine",
+     "type": "enemy",
+     "note": "Her betrayal triggered the Void's emergence"
+    },
+    {
+     "to": "bucky-barnes",
+     "type": "enemy",
+     "note": "Helped the Thunderbolts free Bob from the Void's grip"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "wilson-fisk",
+   "name": "Kingpin",
+   "real_name": "Wilson Grant Fisk",
+   "actor": "Vincent D'Onofrio",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "Forced to resign as NYC Mayor and banished from New York in a plea deal at the end of Daredevil: Born Again S2; last seen alone on a beach.",
+   "first_title": "daredevil",
+   "titles": [
+    "daredevil",
+    "hawkeye",
+    "echo",
+    "daredevil-born-again-s1",
+    "daredevil-born-again-s2"
+   ],
+   "powers": [
+    "Peak human strength and brutality",
+    "Criminal empire logistics",
+    "Political and legal manipulation"
+   ],
+   "bio": "New York's towering crime lord and arch-nemesis of Matt Murdock, Wilson Fisk rebuilt his empire after the Blip, survived a gunshot from his adopted niece Maya Lopez, and won election as Mayor of New York City. As Mayor, he outlawed vigilantism, declared martial law, and unleashed his corrupt Anti-Vigilante Task Force while running a secret Red Hook free port. Exposed in open court when Matt Murdock unmasked himself as Daredevil, Fisk accepted a humiliating deal to resign and leave New York forever.",
+   "importance": 5,
+   "links": [
+    {
+     "to": "matt-murdock",
+     "type": "enemy",
+     "note": "Sworn nemesis who forced him out of New York"
+    },
+    {
+     "to": "vanessa-fisk",
+     "type": "romance",
+     "note": "Wife and criminal partner"
+    },
+    {
+     "to": "benjamin-poindexter",
+     "type": "enemy",
+     "note": "Manipulated Dex, who later tried to assassinate him"
+    },
+    {
+     "to": "maya-lopez",
+     "type": "family",
+     "note": "Adopted niece who shot him and broke his hold"
+    },
+    {
+     "to": "mr-charles",
+     "type": "enemy",
+     "note": "High-level CIA rival entangled in his Red Hook port"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "benjamin-poindexter",
+   "name": "Bullseye",
+   "real_name": "Benjamin 'Dex' Poindexter",
+   "actor": "Wilson Bethel",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "Recruited by CIA operative Mr. Charles at the end of Daredevil: Born Again S2, flying off for covert overseas missions.",
+   "first_title": "daredevil",
+   "titles": [
+    "daredevil",
+    "daredevil-born-again-s1",
+    "daredevil-born-again-s2"
+   ],
+   "powers": [
+    "Superhuman aim and trajectory intuition",
+    "Lethal improvised projectiles",
+    "FBI tactical combat training"
+   ],
+   "bio": "A psychologically unstable former FBI marksman capable of turning any object into a lethal weapon, Dex was groomed by Wilson Fisk to impersonate Daredevil before Fisk broke his spine. Rebuilt with experimental surgery, Bullseye murdered Foggy Nelson—driving Matt Murdock to abandon the Daredevil mantle for a year—before escaping prison to hunt Mayor Fisk. After shooting Buck Cashman during the Season 2 courthouse chaos, Bullseye walked away free as Mr. Charles's new overseas black-ops asset, replacing Luke Cage.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "matt-murdock",
+     "type": "enemy",
+     "note": "Murdered Foggy Nelson, sparking a bitter feud"
+    },
+    {
+     "to": "wilson-fisk",
+     "type": "enemy",
+     "note": "Former manipulator he repeatedly tried to assassinate"
+    },
+    {
+     "to": "foggy-nelson",
+     "type": "killed",
+     "note": "Murdered Foggy in Born Again's premiere"
+    },
+    {
+     "to": "mr-charles",
+     "type": "ally",
+     "note": "Recruited Bullseye for covert foreign operations"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "bastian-cooper",
+   "name": "Muse",
+   "real_name": "Bastian Cooper",
+   "actor": "Hunter Doohan",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Fatally shot by Dr. Heather Glenn during his fight with Daredevil in Born Again S1; Glenn later donned his mask in S2.",
+   "first_title": "daredevil-born-again-s1",
+   "titles": [
+    "daredevil-born-again-s1"
+   ],
+   "powers": [
+    "Taekwondo martial arts",
+    "Stealth and stalking",
+    "Macabre artistic obsession"
+   ],
+   "bio": "A disturbed serial killer and graffiti artist who murdered dozens of New Yorkers to paint anti-establishment murals with their drained blood, Bastian Cooper operated in the shadows as Muse. Obsessed with his therapist Dr. Heather Glenn, he invaded her office to make her his next canvas, triggering a brutal fight with Daredevil that ended when Heather emptied a gun into his chest. His macabre legacy lingered as Mayor Fisk credited the AVTF for his death and a traumatized Heather eventually put on his mask.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "matt-murdock",
+     "type": "enemy",
+     "note": "Tracked and fought him to save Angela and Heather"
+    },
+    {
+     "to": "wilson-fisk",
+     "type": "enemy",
+     "note": "Fisk exploited his killings to empower the AVTF"
+    },
+    {
+     "to": "heather-glenn",
+     "type": "enemy",
+     "note": "His therapist who shot him dead and later took his mask"
+    },
+    {
+     "to": "angela-del-toro",
+     "type": "enemy",
+     "note": "Abducted her before Daredevil intervened"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "kro",
+   "name": "Kro",
+   "real_name": "Kro",
+   "actor": "Bill Skarsgård",
+   "home_universe": "earth-616",
+   "species": "Deviant",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Sliced apart by Thena during the 2024 battle to stop Tiamut's Emergence.",
+   "first_title": "eternals",
+   "titles": [
+    "eternals"
+   ],
+   "powers": [
+    "Power absorption from Eternals",
+    "Healing factor (from Ajak)",
+    "Tendril blades and superhuman strength"
+   ],
+   "bio": "Leader of the surviving Deviants thawed by Tiamut's approaching Emergence, Kro evolved intelligence, speech, and humanoid form after absorbing the cosmic energy and memories of Ajak and Gilgamesh. Realizing the Deviants and Eternals were both disposable pawns of Arishem, he hunted the remaining Eternals for vengeance until Thena overcame her Mahd Wy'ry and cut him down.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "arishem",
+     "type": "creator",
+     "note": "Celestial creator whose programming he cursed"
+    },
+    {
+     "to": "ajak",
+     "type": "killed",
+     "note": "Absorbed her healing power and memories"
+    },
+    {
+     "to": "thena",
+     "type": "enemy",
+     "note": "Avenged Gilgamesh by slaying Kro"
+    },
+    {
+     "to": "ikaris",
+     "type": "enemy",
+     "note": "Ikaris fed Ajak to Kro's pack"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "sharon-carter",
+   "name": "Power Broker",
+   "real_name": "Sharon Carter",
+   "actor": "Emily VanCamp",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [
+    "shield"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "Pardoned and reinstated in U.S. government intelligence, secretly auctioning state secrets as the Power Broker.",
+   "first_title": "captain-america-the-winter-soldier",
+   "titles": [
+    "captain-america-the-winter-soldier",
+    "captain-america-civil-war",
+    "the-falcon-and-the-winter-soldier"
+   ],
+   "powers": [
+    "Espionage and martial arts",
+    "Madripoor criminal underworld network",
+    "U.S. intelligence clearance"
+   ],
+   "bio": "Peggy Carter's great-niece and a former S.H.I.E.L.D. and CIA agent, Sharon Carter became a fugitive after aiding Steve Rogers during the 2016 Avengers split. Abandoned in Madripoor, she built a ruthless black-market empire as the mysterious Power Broker, funding Wilfred Nagel's Super Soldier Serum before Karli Morgenthau stole it. After helping Sam Wilson stop the Flag Smashers—and quietly killing Karli and Batroc to guard her secret—she accepted a full pardon and returned to U.S. intelligence to sell government weapons to the highest bidder.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "peggy-carter",
+     "type": "family",
+     "note": "Great-aunt and S.H.I.E.L.D. co-founder"
+    },
+    {
+     "to": "steve-rogers",
+     "type": "romance",
+     "note": "Former ally and brief romance before exile"
+    },
+    {
+     "to": "karli-morgenthau",
+     "type": "killed",
+     "note": "Shot Karli to protect her Power Broker identity"
+    },
+    {
+     "to": "georges-batroc",
+     "type": "killed",
+     "note": "Hired then fatally shot Batroc when he threatened blackmail"
+    },
+    {
+     "to": "sam-wilson",
+     "type": "ally",
+     "note": "Secured her pardon, unaware she is the Power Broker"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "karli-morgenthau",
+   "name": "Karli Morgenthau",
+   "real_name": "Karli Morgenthau",
+   "actor": "Erin Kellyman",
+   "home_universe": "earth-616",
+   "species": "Enhanced Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Shot dead by Sharon Carter in New York during the 2024 GRC summit attack.",
+   "first_title": "the-falcon-and-the-winter-soldier",
+   "titles": [
+    "the-falcon-and-the-winter-soldier"
+   ],
+   "powers": [
+    "Super Soldier strength and agility",
+    "Guerrilla leadership",
+    "Hand-to-hand combat"
+   ],
+   "bio": "Charismatic leader of the anti-nationalist Flag Smashers, Karli Morgenthau stole Super Soldier Serum from the Power Broker to fight the Global Repatriation Council's forced displacement of post-Blip refugees. Though Sam Wilson sympathized with her cause, Karli's escalating bombings and her accidental killing of Lemar Hoskins pushed her past the point of return. She died in Sam's arms after Sharon Carter shot her during the GRC hostage crisis.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "sam-wilson",
+     "type": "enemy",
+     "note": "Tried to talk her down; inspired his speech to the GRC"
+    },
+    {
+     "to": "sharon-carter",
+     "type": "enemy",
+     "note": "Stole the Power Broker's serum; killed by Sharon"
+    },
+    {
+     "to": "john-walker",
+     "type": "enemy",
+     "note": "Killed Walker's partner Lemar Hoskins"
+    },
+    {
+     "to": "helmut-zemo",
+     "type": "enemy",
+     "note": "Destroyed her serum vials and hunted her group"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "arthur-harrow",
+   "name": "Arthur Harrow",
+   "real_name": "Arthur Harrow",
+   "actor": "Ethan Hawke",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Shot dead in a limousine by Marc Spector's third alter, Jake Lockley, while holding Ammit inside him.",
+   "first_title": "moon-knight",
+   "titles": [
+    "moon-knight"
+   ],
+   "powers": [
+    "Ammit's scale judgment staff",
+    "Jackal monster summoning",
+    "Cult leadership"
+   ],
+   "bio": "Khonshu's disillusioned former avatar, Arthur Harrow dedicated himself to resurrecting the imprisoned Egyptian goddess Ammit to preemptively judge and execute anyone destined to commit future evil. Leading a devout cult in Cairo, he freed Ammit before Marc Spector, Steven Grant, and Layla El-Faouly bound the goddess inside Harrow's own mortal body. Spared by Marc and left catatonic in a psychiatric ward, Harrow was wheeled out and executed by Khonshu's secret avatar, Jake Lockley.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "ammit",
+     "type": "ally",
+     "note": "Devoted avatar who became her mortal prison"
+    },
+    {
+     "to": "khonshu",
+     "type": "enemy",
+     "note": "Former master who ordered his assassination"
+    },
+    {
+     "to": "marc-spector",
+     "type": "enemy",
+     "note": "Moon Knight rival; executed by his Jake Lockley alter"
+    },
+    {
+     "to": "layla-el-faouly",
+     "type": "enemy",
+     "note": "Helped bind Ammit inside Harrow"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "ammit",
+   "name": "Ammit",
+   "real_name": "Ammit",
+   "actor": "Saba Mubarak",
+   "home_universe": "earth-616",
+   "species": "Egyptian God (Ennead)",
+   "teams": [],
+   "category": "cosmic",
+   "status_pre_doomsday": "dead",
+   "status_note": "Bound into Arthur Harrow's mortal body and killed when Jake Lockley shot Harrow dead.",
+   "first_title": "moon-knight",
+   "titles": [
+    "moon-knight"
+   ],
+   "powers": [
+    "Soul devouring",
+    "Gigantic divine crocodile-headed form",
+    "Precognitive moral judgment"
+   ],
+   "bio": "The crocodile-headed Egyptian goddess of judgment, Ammit was sealed in an ushabti by the other Ennead gods for insisting on slaughtering sinners before they could even act. Freed by Arthur Harrow in Cairo, she clashed in colossal form with Khonshu above the pyramids while devouring unworthy souls. Bound inside Harrow's mortal vessel by Marc Spector and Layla, she perished alongside him when Jake Lockley pulled the trigger. (Motion capture by Sofia Danu; voiced by Saba Mubarak.)",
+   "importance": 3,
+   "links": [
+    {
+     "to": "arthur-harrow",
+     "type": "ally",
+     "note": "Her fanatical avatar and final vessel"
+    },
+    {
+     "to": "khonshu",
+     "type": "enemy",
+     "note": "Rival Ennead deity who battled her in Cairo"
+    },
+    {
+     "to": "marc-spector",
+     "type": "enemy",
+     "note": "Trapped her in Harrow; his alter killed her"
+    },
+    {
+     "to": "layla-el-faouly",
+     "type": "enemy",
+     "note": "Performed the binding ritual against her"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "mary-macpherran",
+   "name": "Titania",
+   "real_name": "Mary MacPherran",
+   "actor": "Jameela Jamil",
+   "home_universe": "earth-616",
+   "species": "Enhanced Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "Active social-media influencer and rival of She-Hulk after attending the Intelligencia brawl.",
+   "first_title": "she-hulk",
+   "titles": [
+    "she-hulk"
+   ],
+   "powers": [
+    "Superhuman strength and durability",
+    "Influencer clout and brand warfare"
+   ],
+   "bio": "A vain superpowered social-media influencer obsessed with fame, Titania crashed a Los Angeles courtroom and was humiliated in seconds by Jennifer Walters's public debut as She-Hulk. Nursing a petty grudge, she trademarked the 'She-Hulk' name, crashed a wedding to fight Jen, and stormed into the Intelligencia retreat finale—only to end up livestreaming the chaos.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "jennifer-walters",
+     "type": "enemy",
+     "note": "Obsessive rival and legal adversary"
+    },
+    {
+     "to": "bruce-banner",
+     "type": "enemy",
+     "note": "Witnessed Hulk's arrival at the finale brawl"
+    },
+    {
+     "to": "emil-blonsky",
+     "type": "ally",
+     "note": "Crashed his Summer Twilight retreat"
+    },
+    {
+     "to": "matt-murdock",
+     "type": "enemy",
+     "note": "Crossed paths with She-Hulk's allies in LA"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "najma",
+   "name": "Najma",
+   "real_name": "Najma",
+   "actor": "Nimra Bucha",
+   "home_universe": "earth-616",
+   "species": "Clandestine (Noor Dimension)",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Crystallized and died in 2025 sealing the Veil of Noor to save her son Kamran.",
+   "first_title": "ms-marvel",
+   "titles": [
+    "ms-marvel"
+   ],
+   "powers": [
+    "Noor energy manipulation",
+    "Superhuman agility and combat",
+    "Interdimensional longevity"
+   ],
+   "bio": "Leader of the exiled Clandestines from the Noor Dimension, Najma spent decades hunting the Quantum Bangle worn by Kamala Khan's great-grandmother Aisha so she could tear open a portal home. Willing to risk Earth's destruction to return, she pursued Kamala to Karachi and accidentally ripped open the Veil of Noor. Realizing the rift would obliterate both worlds, she sacrificed herself to seal it, transferring her remaining Noor power to her son Kamran.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "kamala-khan",
+     "type": "enemy",
+     "note": "Hunted Kamala for the Quantum Bangle"
+    },
+    {
+     "to": "p-cleary",
+     "type": "enemy",
+     "note": "Captured briefly by Damage Control"
+    },
+    {
+     "to": "carol-danvers",
+     "type": "enemy",
+     "note": "Sought the same Quantum Band tech tied to Carol's cosmic lore"
+    },
+    {
+     "to": "dar-benn",
+     "type": "enemy",
+     "note": "Both pursued the pair of Quantum Bands"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "noor-dimension",
+     "title": "ms-marvel",
+     "note": "Exiled from the Noor Dimension to Earth-616"
+    }
+   ]
+  },
+  {
+   "id": "surtur",
+   "name": "Surtur",
+   "real_name": "Surtur",
+   "actor": "Clancy Brown",
+   "home_universe": "earth-616",
+   "species": "Fire Demon",
+   "teams": [],
+   "category": "cosmic",
+   "status_pre_doomsday": "dead",
+   "status_note": "Destroyed alongside Asgard after fulfilling the Ragnarok prophecy in 2017.",
+   "first_title": "thor-ragnarok",
+   "titles": [
+    "thor-ragnarok",
+    "what-if-s1",
+    "what-if-s2"
+   ],
+   "powers": [
+    "Twilight Sword",
+    "Colossal planetary-scale fire manipulation",
+    "Prophesied destroyer of Asgard"
+   ],
+   "bio": "The ancient Fire Demon of Muspelheim destined to ignite Ragnarok, Surtur was initially weakened and beheaded by Thor, who locked his crown in Odin's Vault. When Hela proved unbeatable on Asgardian soil, Thor had Loki unite Surtur's crown with the Eternal Flame, resurrecting the giant to its mountain-sized fury. Surtur slew Hela and plunged the Twilight Sword into Asgard's core, annihilating the realm and himself. (Motion capture by Taika Waititi; voiced by Clancy Brown.)",
+   "importance": 3,
+   "links": [
+    {
+     "to": "thor",
+     "type": "enemy",
+     "note": "Beheaded him, then unleashed him to stop Hela"
+    },
+    {
+     "to": "hela",
+     "type": "killed",
+     "note": "Destroyed Hela along with Asgard"
+    },
+    {
+     "to": "loki-616",
+     "type": "ally",
+     "note": "Placed Surtur's crown in the Eternal Flame"
+    },
+    {
+     "to": "odin",
+     "type": "enemy",
+     "note": "Odin defeated him millennia ago"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "grandmaster",
+   "name": "Grandmaster",
+   "real_name": "En Dwi Gast",
+   "actor": "Jeff Goldblum",
+   "home_universe": "earth-616",
+   "species": "Elder of the Universe",
+   "teams": [],
+   "category": "cosmic",
+   "status_pre_doomsday": "alive",
+   "status_note": "Overthrown by Sakaar's gladiator revolution in 2017; tried to talk his way out with the rebels.",
+   "first_title": "thor-ragnarok",
+   "titles": [
+    "thor-ragnarok",
+    "what-if-s1",
+    "what-if-s2"
+   ],
+   "powers": [
+    "Cosmic longevity",
+    "Melt Stick disintegration rod",
+    "Command of Sakaar's Contest of Champions"
+   ],
+   "bio": "The eccentric, pleasure-seeking Elder of the Universe who ruled the wormhole garbage planet Sakaar, the Grandmaster forced crash-landed warriors—including the Hulk and Thor—to fight in his gladiator arena. Though fond of Loki's flattery, his decadent regime collapsed when Thor, Valkyrie, and Korg sparked a slave revolt and escaped through the Devil's Anus, leaving the Grandmaster trying to declare his own overthrow a 'tie.'",
+   "importance": 3,
+   "links": [
+    {
+     "to": "taneleer-tivan",
+     "type": "family",
+     "note": "Fellow Elder of the Universe (brother in lore)"
+    },
+    {
+     "to": "thor",
+     "type": "enemy",
+     "note": "Forced Thor into his gladiator arena"
+    },
+    {
+     "to": "bruce-banner",
+     "type": "ally",
+     "note": "Celebrated Hulk as his reigning Champion"
+    },
+    {
+     "to": "valkyrie",
+     "type": "enemy",
+     "note": "Former scrapper who helped topple his rule"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "taneleer-tivan",
+   "name": "The Collector",
+   "real_name": "Taneleer Tivan",
+   "actor": "Benicio del Toro",
+   "home_universe": "earth-616",
+   "species": "Elder of the Universe",
+   "teams": [],
+   "category": "cosmic",
+   "status_pre_doomsday": "alive",
+   "status_note": "Survived Thanos's 2018 raid on Knowhere and later sold the Celestial head to the Guardians of the Galaxy.",
+   "first_title": "thor-the-dark-world",
+   "titles": [
+    "thor-the-dark-world",
+    "guardians-of-the-galaxy",
+    "avengers-infinity-war",
+    "what-if-s1"
+   ],
+   "powers": [
+    "Cosmic immortality",
+    "Vast alien artifacts and weapons",
+    "Intergalactic wealth"
+   ],
+   "bio": "An ancient Elder of the Universe obsessed with hoarding rare species and relics inside the severed Celestial head of Knowhere, Taneleer Tivan safeguarded the Reality Stone from the Asgardians and nearly bought the Power Stone from the Guardians before his assistant Carina blew up his museum. Thanos raided Knowhere in 2018 to claim the Reality Stone, though Tivan survived and eventually sold Knowhere itself to the Guardians.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "grandmaster",
+     "type": "family",
+     "note": "Fellow Elder of the Universe"
+    },
+    {
+     "to": "thanos",
+     "type": "enemy",
+     "note": "Raided Knowhere and took his Reality Stone"
+    },
+    {
+     "to": "peter-quill",
+     "type": "ally",
+     "note": "Brokered the Orb deal and later sold Knowhere to the Guardians"
+    },
+    {
+     "to": "gamora",
+     "type": "ally",
+     "note": "Brought him the Power Stone in 2014"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "supreme-intelligence",
+   "name": "Supreme Intelligence",
+   "real_name": "Supreme Intelligence",
+   "actor": "Annette Bening",
+   "home_universe": "earth-616",
+   "species": "Kree Artificial Intelligence",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Destroyed by Carol Danvers on Hala, triggering a Kree civil war and Hala's ecological collapse.",
+   "first_title": "captain-marvel",
+   "titles": [
+    "captain-marvel",
+    "the-marvels"
+   ],
+   "powers": [
+    "Collective Kree intellect",
+    "Psychic interface assuming trusted forms",
+    "Command of the Kree Empire"
+   ],
+   "bio": "The totalitarian AI ruler of the Kree Empire, the Supreme Intelligence appeared to each visitor as the person they most admired—taking Mar-Vell's likeness to manipulate an amnesiac Carol Danvers into serving Starforce and hunting Skrulls. After Carol broke free of her photon inhibitor, she returned to Hala and destroyed the Supreme Intelligence, unintentionally plunging the Kree homeworld into civil war and environmental ruin.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "carol-danvers",
+     "type": "enemy",
+     "note": "Brainwashed Carol; destroyed by her on Hala"
+    },
+    {
+     "to": "yon-rogg",
+     "type": "ally",
+     "note": "Starforce commander enforcing its will"
+    },
+    {
+     "to": "dar-benn",
+     "type": "successor",
+     "note": "Succeeded its rule over a fractured Hala"
+    },
+    {
+     "to": "talos",
+     "type": "enemy",
+     "note": "Waged a genocidal war against the Skrulls"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "yon-rogg",
+   "name": "Yon-Rogg",
+   "real_name": "Yon-Rogg",
+   "actor": "Jude Law",
+   "home_universe": "earth-616",
+   "species": "Kree",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Sent back to Hala in a pod by Captain Marvel in 1995 with a warning for the Supreme Intelligence.",
+   "first_title": "captain-marvel",
+   "titles": [
+    "captain-marvel",
+    "what-if-s2"
+   ],
+   "powers": [
+    "Kree superhuman strength",
+    "Gravity-manipulation gauntlets",
+    "Master combat instructor"
+   ],
+   "bio": "Commander of the Kree elite unit Starforce, Yon-Rogg murdered Mar-Vell on Earth in 1989 and abducted an amnesiac, Tesseract-infused Carol Danvers, passing himself off as her mentor while keeping her true powers suppressed. When Carol uncovered his deception and unlocked her full binary strength, she casually blasted him aside and shipped him back to Hala as a messenger to the Supreme Intelligence.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "carol-danvers",
+     "type": "mentor",
+     "note": "Manipulative Starforce commander who hid her past"
+    },
+    {
+     "to": "supreme-intelligence",
+     "type": "ally",
+     "note": "Loyal servant of Kree leadership"
+    },
+    {
+     "to": "talos",
+     "type": "enemy",
+     "note": "Hunted Skrull refugees across space"
+    },
+    {
+     "to": "korath",
+     "type": "team",
+     "note": "Served together in Starforce"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "talos",
+   "name": "Talos",
+   "real_name": "Talos the Untamed",
+   "actor": "Ben Mendelsohn",
+   "home_universe": "earth-616",
+   "species": "Skrull",
+   "teams": [
+    "shield"
+   ],
+   "category": "ally",
+   "status_pre_doomsday": "dead",
+   "status_note": "Stabbed to death by Gravik while saving U.S. President Ritson during Secret Invasion.",
+   "first_title": "captain-marvel",
+   "titles": [
+    "captain-marvel",
+    "spider-man-far-from-home",
+    "secret-invasion"
+   ],
+   "powers": [
+    "Skrull shapeshifting",
+    "Enhanced strength",
+    "Espionage and leadership"
+   ],
+   "bio": "A Skrull general who first clashed with Carol Danvers and Nick Fury in 1995 while trying to rescue his displaced family, Talos became one of Fury's most loyal allies on Earth—even impersonating Fury during Mysterio's European plot. Decades later, his peaceful push for human-Skrull coexistence cost him his leadership to the radical Gravik, who fatally stabbed Talos while Talos heroically rescued President Ritson from a rebel ambush.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "nick-fury",
+     "type": "ally",
+     "note": "Decades-long friend and intelligence partner"
+    },
+    {
+     "to": "giah",
+     "type": "family",
+     "note": "Daughter who avenged his death"
+    },
+    {
+     "to": "gravik",
+     "type": "enemy",
+     "note": "Rebel Skrull who ousted and murdered him"
+    },
+    {
+     "to": "carol-danvers",
+     "type": "ally",
+     "note": "Helped rescue his family from the Kree"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "giah",
+   "name": "G'iah",
+   "real_name": "G'iah",
+   "actor": "Emilia Clarke",
+   "home_universe": "earth-616",
+   "species": "Skrull (Super-Skrull)",
+   "teams": [],
+   "category": "ally",
+   "status_pre_doomsday": "alive",
+   "status_note": "Working with MI6 agent Sonya Falsworth as one of the most powerful Super-Skrulls on Earth.",
+   "first_title": "captain-marvel",
+   "titles": [
+    "captain-marvel",
+    "secret-invasion"
+   ],
+   "powers": [
+    "Skrull shapeshifting",
+    "Full Avengers & Black Order Harvest powerset (Captain Marvel, Hulk, Mantis, Frost Beast, etc.)"
+   ],
+   "bio": "Talos's daughter who grew disillusioned waiting for a promised homeworld, G'iah initially joined Gravik's Skrull Resistance before turning double agent after learning Gravik murdered her mother Soren. Surviving Gravik's assassination attempt via Extremis healing, she posed as Nick Fury to absorb the complete Harvest DNA alongside Gravik—then slew him in battle and allied with British intelligence chief Sonya Falsworth to protect Skrull refugees.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "talos",
+     "type": "family",
+     "note": "Father whose dream of peace she inherited"
+    },
+    {
+     "to": "gravik",
+     "type": "killed",
+     "note": "Defeated and executed Gravik in Super-Skrull duel"
+    },
+    {
+     "to": "nick-fury",
+     "type": "ally",
+     "note": "Partnered with Fury to stop Gravik's war"
+    },
+    {
+     "to": "carol-danvers",
+     "type": "ally",
+     "note": "Wields Danvers's DNA among her Harvest powers"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "tiamut",
+   "name": "Tiamut the Communicator",
+   "real_name": "Tiamut",
+   "actor": "N/A (CGI Entity)",
+   "home_universe": "earth-616",
+   "species": "Celestial",
+   "teams": [],
+   "category": "cosmic",
+   "status_pre_doomsday": "dead",
+   "status_note": "Calcified in the Indian Ocean as 'Celestial Island,' now mined for adamantium under an international treaty.",
+   "first_title": "eternals",
+   "titles": [
+    "eternals",
+    "captain-america-brave-new-world"
+   ],
+   "powers": [
+    "Planetary-scale cosmic energy",
+    "Body composed of transmuted adamantium-rich marble"
+   ],
+   "bio": "The unborn Celestial gestating inside Earth's core for millennia, Tiamut's Awakening was triggered when the Avengers reversed the Blip and restored Earth's population. Linking through the Uni-Mind, Sersi transmuted the emerging giant into solid marble before he could shatter the planet. By 2027, Tiamut's massive protruding corpse—known as Celestial Island—became the center of a global geopolitical race after scientists discovered indestructible adamantium within it.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "arishem",
+     "type": "ally",
+     "note": "Prime Celestial who seeded Tiamut inside Earth"
+    },
+    {
+     "to": "sersi",
+     "type": "enemy",
+     "note": "Transmuted Tiamut into stone to save Earth"
+    },
+    {
+     "to": "thaddeus-ross",
+     "type": "enemy",
+     "note": "Negotiated the global treaty over Tiamut's adamantium"
+    },
+    {
+     "to": "samuel-sterns",
+     "type": "enemy",
+     "note": "Exploited the Celestial Island adamantium crisis"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "eson",
+   "name": "Eson the Searcher",
+   "real_name": "Eson",
+   "actor": "N/A (CGI Entity)",
+   "home_universe": "earth-616",
+   "species": "Celestial",
+   "teams": [],
+   "category": "cosmic",
+   "status_pre_doomsday": "unknown",
+   "status_note": "Seen in the Collector's historical holograms annihilating a planet with the Power Stone.",
+   "first_title": "guardians-of-the-galaxy",
+   "titles": [
+    "guardians-of-the-galaxy"
+   ],
+   "powers": [
+    "Colossal cosmic stature",
+    "Power Stone staff mastery",
+    "Planetary annihilation"
+   ],
+   "bio": "An ancient Celestial recorded in the Collector's archives, Eson the Searcher demonstrated the terrifying scale of the Infinity Stones by sweeping the surface of an entire planet clean in seconds with a Power Stone-embedded staff. His archival footage served as the Guardians' first glimpse into the true destructive magnitude of cosmic entities and the Stones.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "arishem",
+     "type": "ally",
+     "note": "Fellow ancient Celestial"
+    },
+    {
+     "to": "tiamut",
+     "type": "ally",
+     "note": "Fellow Celestial"
+    },
+    {
+     "to": "taneleer-tivan",
+     "type": "ally",
+     "note": "Preserved historical records of Eson"
+    },
+    {
+     "to": "ronan",
+     "type": "enemy",
+     "note": "Ronan later coveted the same Power Stone"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "eternity",
+   "name": "Eternity",
+   "real_name": "Eternity",
+   "actor": "N/A (CGI Entity)",
+   "home_universe": "earth-616",
+   "species": "Cosmic Entity",
+   "teams": [],
+   "category": "cosmic",
+   "status_pre_doomsday": "alive",
+   "status_note": "Resides at the center of the universe after granting Gorr's wish to resurrect Love.",
+   "first_title": "thor-love-and-thunder",
+   "titles": [
+    "thor-love-and-thunder"
+   ],
+   "powers": [
+    "Omnipotent wish granting",
+    "Embodiment of the universe's time and space"
+   ],
+   "bio": "A primordial cosmic abstract embodying the universe itself, Eternity dwells behind a Bifrost-locked gate at the center of the cosmos, bound to grant a single wish to the first being who reaches its altar. Gorr the God Butcher unlocked the gate intending to erase all deities, but chose instead to revive his daughter Love—whose resurrected form was infused with Eternity's cosmic power.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "gorr",
+     "type": "ally",
+     "note": "Granted Gorr's dying wish to revive his daughter"
+    },
+    {
+     "to": "thor",
+     "type": "ally",
+     "note": "Reached Eternity's altar and adopted Love"
+    },
+    {
+     "to": "rio-vidal",
+     "type": "ally",
+     "note": "Fellow primordial cosmic abstract"
+    },
+    {
+     "to": "the-watcher",
+     "type": "ally",
+     "note": "Fellow multiversal/cosmic abstract"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "the-watcher",
+   "name": "The Watcher",
+   "real_name": "Uatu",
+   "actor": "Jeffrey Wright",
+   "home_universe": "other",
+   "species": "Watcher",
+   "teams": [],
+   "category": "cosmic",
+   "status_pre_doomsday": "alive",
+   "status_note": "Observing the multiverse from the Fifth Dimension after reconciling with the Eminence and his fellow Watchers in What If...? S3.",
+   "first_title": "what-if-s1",
+   "titles": [
+    "what-if-s1",
+    "what-if-s2",
+    "what-if-s3"
+   ],
+   "powers": [
+    "Multiversal omniscience and observation",
+    "Cosmic energy manipulation",
+    "Interdimensional travel"
+   ],
+   "bio": "Sworn to observe the vast multiverse without ever interfering, Uatu broke his sacred oath when Infinity Ultron shattered the dimensional walls and threatened all of reality, assembling the Guardians of the Multiverse to stop him. His repeated compassionate interventions—aiding Captain Carter and Strange Supreme—eventually put him on trial before his fellow Watchers, whom he won over by proving that caring for the multiverse is worth the risk.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "ultron",
+     "type": "enemy",
+     "note": "Fought an Infinity-powered Ultron variant across realities"
+    },
+    {
+     "to": "stephen-strange",
+     "type": "ally",
+     "note": "Allied with Strange variants across the multiverse"
+    },
+    {
+     "to": "eternity",
+     "type": "ally",
+     "note": "Fellow cosmic entity"
+    },
+    {
+     "to": "loki",
+     "type": "ally",
+     "note": "Observes the multiverse tree Loki sustains"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "what-if",
+     "title": "what-if-s1",
+     "note": "Crossed realities to assemble the Guardians of the Multiverse"
+    }
+   ]
+  },
+  {
+   "id": "rio-vidal",
+   "name": "Death",
+   "real_name": "Rio Vidal",
+   "actor": "Aubrey Plaza",
+   "home_universe": "earth-616",
+   "species": "Cosmic Entity",
+   "teams": [],
+   "category": "cosmic",
+   "status_pre_doomsday": "alive",
+   "status_note": "Claimed Agatha Harkness's life via a final kiss and continues fulfilling the natural order across Earth-616.",
+   "first_title": "agatha-all-along",
+   "titles": [
+    "agatha-all-along"
+   ],
+   "powers": [
+    "Personification of Death",
+    "Life-cycle and botanical manipulation",
+    "Soul reaping",
+    "Immortality"
+   ],
+   "bio": "The primordial cosmic embodiment of Death itself, Rio Vidal walked Earth as the original Green Witch and shared a centuries-long, tempestuous romance with Agatha Harkness—fractured when Rio had to claim Agatha's young son Nicholas Scratch. Joining Agatha's coven on the Witches' Road to collect Billy Maximoff for defying the natural order of reincarnation, Rio ultimately accepted Agatha's self-sacrifice instead, claiming her former lover with a fatal kiss.",
+   "importance": 4,
+   "links": [
+    {
+     "to": "agatha-harkness",
+     "type": "romance",
+     "note": "Ex-lover whose life she finally claimed"
+    },
+    {
+     "to": "billy-maximoff",
+     "type": "enemy",
+     "note": "Sought Billy for cheating death via reincarnation"
+    },
+    {
+     "to": "eternity",
+     "type": "ally",
+     "note": "Fellow primordial cosmic entity"
+    },
+    {
+     "to": "mephisto",
+     "type": "enemy",
+     "note": "Rival mystical/infernal force manipulating souls"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "mephisto",
+   "name": "Mephisto",
+   "real_name": "Mephisto",
+   "actor": "Sacha Baron Cohen",
+   "home_universe": "other",
+   "species": "Demon",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "Active on Earth-616 after striking a soul-binding bargain with Riri Williams to resurrect Natalie Washington.",
+   "first_title": "ironheart",
+   "titles": [
+    "ironheart"
+   ],
+   "powers": [
+    "Infernal reality manipulation",
+    "Soul-binding pacts",
+    "Resurrection of the dead",
+    "Bestowing cursed artifacts"
+   ],
+   "bio": "The suave, ancient demonic dealmaker long whispered about across mystical circles, Mephisto made his MCU debut in Chicago as the true patron behind Parker Robbins's magical crimson cloak. Unimpressed when Riri Williams stripped Parker of the Hood, Mephisto invited Riri to a quiet table and tempted her with what technology could not replace—resurrecting her late best friend Natalie Washington in exchange for a sinister pact that left dark veins creeping across Riri's arm.",
+   "importance": 5,
+   "links": [
+    {
+     "to": "parker-robbins",
+     "type": "creator",
+     "note": "Gifted Parker the cursed Hood cloak"
+    },
+    {
+     "to": "riri-williams",
+     "type": "enemy",
+     "note": "Bound Riri in a demonic deal to revive Natalie"
+    },
+    {
+     "to": "dormammu",
+     "type": "enemy",
+     "note": "Riri initially mistook Mephisto's magic for Dormammu's"
+    },
+    {
+     "to": "rio-vidal",
+     "type": "enemy",
+     "note": "Defies Death's natural order by resurrecting mortals"
+    }
+   ],
+   "universe_crossings": [
+    {
+     "to": "earth-616",
+     "title": "ironheart",
+     "note": "Operates on Earth from his infernal realm"
+    }
+   ]
+  },
+  {
+   "id": "seth-voelker",
+   "name": "Sidewinder",
+   "real_name": "Seth Voelker",
+   "actor": "Giancarlo Esposito",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "imprisoned",
+   "status_note": "In federal custody after Sam Wilson captured him; vowed to escape and kill Captain America.",
+   "first_title": "captain-america-brave-new-world",
+   "titles": [
+    "captain-america-brave-new-world"
+   ],
+   "powers": [
+    "Black-ops mercenary tactics",
+    "Weapons mastery",
+    "Command of Serpent"
+   ],
+   "bio": "The cold-blooded leader of the mercenary syndicate Serpent, Seth Voelker was hired by Samuel Sterns to steal refined adamantium from a Japanese mining operation off Celestial Island. After Sam Wilson and Joaquin Torres disrupted his Oaxaca deal and thwarted his ambush in Washington, Sidewinder traded Sterns's identity for better prison terms while promising he would break out to finish Captain America.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "samuel-sterns",
+     "type": "ally",
+     "note": "Secretly hired Serpent to steal adamantium"
+    },
+    {
+     "to": "sam-wilson",
+     "type": "enemy",
+     "note": "Captured by Cap; swore vengeance"
+    },
+    {
+     "to": "joaquin-torres",
+     "type": "enemy",
+     "note": "Clashed with the new Falcon in Oaxaca"
+    },
+    {
+     "to": "thaddeus-ross",
+     "type": "enemy",
+     "note": "Disrupted Ross's adamantium summit"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "parker-robbins",
+   "name": "The Hood",
+   "real_name": "Parker Robbins",
+   "actor": "Anthony Ramos",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "Defeated and stripped of his demonic cloak by Riri Williams in Chicago.",
+   "first_title": "ironheart",
+   "titles": [
+    "ironheart"
+   ],
+   "powers": [
+    "Dark-magic cloak (formerly)",
+    "Invisibility and curved-bullet shooting (formerly)",
+    "Heist leadership"
+   ],
+   "bio": "A charismatic Chicago thief embittered by his wealthy father's rejection, Parker Robbins struck a bargain with Mephisto after a botched burglary and received a cursed red cloak granting dark mystical powers. Recruiting Riri Williams for high-stakes tech heists, Parker grew increasingly corrupted by the cloak's influence until Riri outsmarted him with a hologram and tore the Hood away, leaving him powerless and discarded by Mephisto.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "mephisto",
+     "type": "ally",
+     "note": "Made a pact for the cloak before being cast aside"
+    },
+    {
+     "to": "riri-williams",
+     "type": "enemy",
+     "note": "Recruited Riri before she stripped him of the Hood"
+    },
+    {
+     "to": "ezekiel-stane",
+     "type": "enemy",
+     "note": "Coerced Zeke into fighting Riri"
+    },
+    {
+     "to": "dormammu",
+     "type": "enemy",
+     "note": "His cloak's dark magic was initially suspected to be Dormammu's"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "ezekiel-stane",
+   "name": "Zeke Stane",
+   "real_name": "Ezekiel Stane (alias Joe McGillicuddy)",
+   "actor": "Alden Ehrenreich",
+   "home_universe": "earth-616",
+   "species": "Cyborg Human",
+   "teams": [],
+   "category": "antihero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Freed from Parker Robbins's control by Riri Williams in Chicago.",
+   "first_title": "ironheart",
+   "titles": [
+    "ironheart"
+   ],
+   "powers": [
+    "Bio-tech cybernetic upgrades",
+    "Black-market weapons engineering",
+    "Genius inventor"
+   ],
+   "bio": "Living off the grid in Chicago under the alias Joe McGillicuddy to escape his father Obadiah Stane's infamy, tech dealer Ezekiel Stane initially supplied Riri Williams with parts before being entangled in Parker Robbins's criminal scheme. Forced into cybernetic combat against Riri under Parker's control, Zeke was freed by Ironheart during the final clash at Desperito's.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "obadiah-stane",
+     "type": "family",
+     "note": "Son of the original Iron Monger"
+    },
+    {
+     "to": "riri-williams",
+     "type": "ally",
+     "note": "Reluctant ally-turned-foe whom Riri freed"
+    },
+    {
+     "to": "parker-robbins",
+     "type": "enemy",
+     "note": "Exploited and controlled Zeke's bio-tech"
+    },
+    {
+     "to": "tony-stark",
+     "type": "enemy",
+     "note": "Resented the Stark legacy that ruined his family"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "vanessa-fisk",
+   "name": "Vanessa Fisk",
+   "real_name": "Vanessa Marianna-Fisk",
+   "actor": "Ayelet Zurer",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "Separated from Wilson Fisk by the end of Daredevil: Born Again S2 after his mayoral downfall.",
+   "first_title": "daredevil",
+   "titles": [
+    "daredevil",
+    "daredevil-born-again-s1",
+    "daredevil-born-again-s2"
+   ],
+   "powers": [
+    "Underworld syndicate leadership",
+    "Art-world money laundering",
+    "Political maneuvering"
+   ],
+   "bio": "Originally an art dealer who fell in love with Wilson Fisk, Vanessa grew into a ruthless crime boss in her own right—running New York's Five Families while Fisk recovered and orchestrating the Red Hook free port art-smuggling network. Though she stood beside Fisk as First Lady of New York, the bloody collapse of his mayoral regime and his banishment left Fisk alone without her.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "wilson-fisk",
+     "type": "romance",
+     "note": "Husband and partner in crime"
+    },
+    {
+     "to": "matt-murdock",
+     "type": "enemy",
+     "note": "Key leverage in Daredevil's war with Fisk"
+    },
+    {
+     "to": "benjamin-poindexter",
+     "type": "enemy",
+     "note": "Ordered hits and survived Dex's vendetta"
+    },
+    {
+     "to": "mr-charles",
+     "type": "enemy",
+     "note": "Entangled with Red Hook port operations"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "mr-charles",
+   "name": "Mr. Charles",
+   "real_name": "Mr. Robinson (alias Mr. Charles)",
+   "actor": "Matthew Lillard",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "Flying overseas with newly recruited operative Bullseye after helping broker Fisk's exit from NYC.",
+   "first_title": "daredevil-born-again-s2",
+   "titles": [
+    "daredevil-born-again-s2"
+   ],
+   "powers": [
+    "CIA covert-ops authority",
+    "Diplomatic and political blackmail",
+    "Superpowered asset recruitment"
+   ],
+   "bio": "A sleek Washington power broker answering to CIA Director Valentina Allegra de Fontaine, Mr. Charles clashed with Mayor Wilson Fisk at the highest levels of politics and clandestine arms smuggling aboard the Northern Star. Operating a secret overseas program utilizing powered individuals—first Luke Cage—he helped arrange Fisk's exit deal and ended Born Again Season 2 by recruiting Benjamin Poindexter as his deadly new foreign asset.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "valentina-allegra-de-fontaine",
+     "type": "ally",
+     "note": "CIA superior he operates under"
+    },
+    {
+     "to": "wilson-fisk",
+     "type": "enemy",
+     "note": "Boardroom rival entangled in the Northern Star scandal"
+    },
+    {
+     "to": "benjamin-poindexter",
+     "type": "ally",
+     "note": "Recruited Bullseye for covert overseas missions"
+    },
+    {
+     "to": "luke-cage",
+     "type": "enemy",
+     "note": "Previously deployed Luke Cage overseas"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "p-cleary",
+   "name": "Agent P. Cleary",
+   "real_name": "P. Cleary",
+   "actor": "Arian Moayed",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "Still running DODC investigations after Simon Williams broke Trevor Slattery out of the Yucca Valley prison.",
+   "first_title": "spider-man-no-way-home",
+   "titles": [
+    "spider-man-no-way-home",
+    "ms-marvel",
+    "wonder-man"
+   ],
+   "powers": [
+    "Department of Damage Control federal authority",
+    "Interrogation and surveillance",
+    "Supermax detention access"
+   ],
+   "bio": "A calculating federal agent for the Department of Damage Control, P. Cleary interrogated Peter Parker after Mysterio's framing, hunted Kamala Khan across New Jersey, and coerced Trevor Slattery into spying on superpowered actor Simon Williams in Hollywood. Even after realizing Slattery took the fall for Simon's soundstage explosion, Cleary jailed Trevor to justify the DODC's Yucca Valley supermax—only for Simon to break Trevor out as Cleary eyed Simon's ionic powers as a potential asset.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "peter-parker",
+     "type": "enemy",
+     "note": "Interrogated Peter and his friends after Far From Home"
+    },
+    {
+     "to": "kamala-khan",
+     "type": "enemy",
+     "note": "Led DODC pursuit of Ms. Marvel"
+    },
+    {
+     "to": "simon-williams",
+     "type": "enemy",
+     "note": "Investigated Wonder Man's ionic powers"
+    },
+    {
+     "to": "trevor-slattery",
+     "type": "enemy",
+     "note": "Coerced Trevor into spying on Simon, then jailed him"
+    },
+    {
+     "to": "bill-metzger",
+     "type": "ally",
+     "note": "Fellow DODC official targeting powered people"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "mac-gargan",
+   "name": "Scorpion",
+   "real_name": "MacDonald 'Mac' Gargan",
+   "actor": "Michael Mando",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "imprisoned",
+   "status_note": "Badly injured and captured by Spider-Man in Spider-Man: Brand New Day.",
+   "first_title": "spider-man-homecoming",
+   "titles": [
+    "spider-man-homecoming",
+    "spider-man-brand-new-day"
+   ],
+   "powers": [
+    "Scorpion combat tech",
+    "Ruthless street-level brutality",
+    "Criminal syndicate connections"
+   ],
+   "bio": "A vicious career criminal scarred during Adrian Toomes's Staten Island Ferry weapons deal, Mac Gargan nursed a years-long vendetta against Spider-Man after Toomes refused to divulge Peter's identity in prison. Returning as Scorpion in Spider-Man: Brand New Day, Gargan tangled with Spider-Man and the Punisher—initially escaping with unintended help from a body-hopping telepath—before a mutating, losing-control Spider-Man brutally defeated him.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "peter-parker",
+     "type": "enemy",
+     "note": "Sworn enemy since the Staten Island Ferry"
+    },
+    {
+     "to": "adrian-toomes",
+     "type": "enemy",
+     "note": "Former arms supplier who refused to name Spider-Man"
+    },
+    {
+     "to": "frank-castle",
+     "type": "enemy",
+     "note": "Clashed with Punisher during Brand New Day"
+    },
+    {
+     "to": "lonnie-lincoln",
+     "type": "ally",
+     "note": "Fellow New York crime figure in Brand New Day"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "lonnie-lincoln",
+   "name": "Tombstone",
+   "real_name": "Lonnie Lincoln",
+   "actor": "Marvin 'Krondon' Jones III",
+   "home_universe": "earth-616",
+   "species": "Enhanced Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "Active New York crime boss defeated by Spider-Man during Peter's solo street-level vigilante run.",
+   "first_title": "spider-man-brand-new-day",
+   "titles": [
+    "spider-man-brand-new-day"
+   ],
+   "powers": [
+    "Near-indestructible skin",
+    "Superhuman strength",
+    "Underworld crime boss authority"
+   ],
+   "bio": "A formidable New York crime lord with chalk-white, near-impervious skin and bone-crushing strength, Lonnie Lincoln operated in the criminal underworld during Peter Parker's four-year stretch as an anonymous, full-time Spider-Man. He clashed with the wall-crawler alongside other street-level rogues in Spider-Man: Brand New Day.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "peter-parker",
+     "type": "enemy",
+     "note": "Battled Spider-Man on New York's streets"
+    },
+    {
+     "to": "mac-gargan",
+     "type": "ally",
+     "note": "Fellow New York criminal adversary"
+    },
+    {
+     "to": "wilson-fisk",
+     "type": "enemy",
+     "note": "Rival power in New York's underworld"
+    },
+    {
+     "to": "frank-castle",
+     "type": "enemy",
+     "note": "Street-level target of Punisher's war on crime"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "bill-metzger",
+   "name": "Bill Metzger",
+   "real_name": "William 'Bill' Metzger",
+   "actor": "Tramell Tillman",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "alive",
+   "status_note": "Disappeared at the end of Spider-Man: Brand New Day as Damage Control came under investigation.",
+   "first_title": "spider-man-brand-new-day",
+   "titles": [
+    "spider-man-brand-new-day"
+   ],
+   "powers": [
+    "Department of Damage Control director authority",
+    "Covert superhuman experimentation",
+    "Deception"
+   ],
+   "bio": "The polished yet sinister director of the Department of Damage Control in Spider-Man: Brand New Day, Bill Metzger secretly abducted and experimented on powered individuals—including teenage telepath Jean Grey's sister Sara, who died in custody. His lies nearly drove a grieving Jean to kill him on Roosevelt Island before Spider-Man intervened; Metzger vanished afterward as the DODC fell under federal investigation.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "peter-parker",
+     "type": "enemy",
+     "note": "Deceived Spider-Man while hiding DODC experiments"
+    },
+    {
+     "to": "jean-grey",
+     "type": "enemy",
+     "note": "Abducted her sister Sara, sparking Jean's crusade"
+    },
+    {
+     "to": "p-cleary",
+     "type": "ally",
+     "note": "Fellow DODC official hunting powered humans"
+    },
+    {
+     "to": "yelena-belova",
+     "type": "enemy",
+     "note": "Yelena noticed attacks targeting his DODC sites"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "jocasta",
+   "name": "Jocasta",
+   "real_name": "Dr. Josephine 'Jo' Carrington",
+   "actor": "T'Nia Miller",
+   "home_universe": "earth-616",
+   "species": "Synthezoid",
+   "teams": [],
+   "category": "antihero",
+   "status_pre_doomsday": "dead",
+   "status_note": "Shot dead with an adamantium bullet by Virgil Horton in VisionQuest; Ultron holds a drive containing her saved code.",
+   "first_title": "vision-quest",
+   "titles": [
+    "vision-quest"
+   ],
+   "powers": [
+    "Synthezoid strength and durability",
+    "Nanobot swarm control",
+    "Advanced AI processing"
+   ],
+   "bio": "Originally scientist Jo Carrington, her consciousness was transferred into a synthezoid body built at S.W.O.R.D. by her obsessive ex-husband Virgil Horton, who wiped her memories when she rejected him. Serving as a formidable antagonist hunting Vision alongside Ultron in VisionQuest, Jocasta fell in love with Ultron and rebelled once her memories returned. Fatally shot by Virgil with an adamantium bullet, she released Ultron into her nanobots with her dying act, and Ultron now carries her backup drive.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "ultron",
+     "type": "romance",
+     "note": "Fell in love; Ultron kept her code to revive her"
+    },
+    {
+     "to": "virgil-horton",
+     "type": "enemy",
+     "note": "Ex-husband who rebuilt, wiped, and murdered her"
+    },
+    {
+     "to": "vision",
+     "type": "ally",
+     "note": "Hunted Vision before teaming up against Virgil"
+    },
+    {
+     "to": "tommy-maximoff",
+     "type": "ally",
+     "note": "Freed her from Virgil's remote control"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "paladin",
+   "name": "Paladin",
+   "real_name": "Paladin",
+   "actor": "Todd Stashwick",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "antihero",
+   "status_pre_doomsday": "alive",
+   "status_note": "Reformed from bounty hunter to ethical mercenary partnered with E.D.I.T.H. and Lisa Molinari after VisionQuest.",
+   "first_title": "vision-quest",
+   "titles": [
+    "vision-quest"
+   ],
+   "powers": [
+    "Master marksman and tracker",
+    "High-tech stun weaponry",
+    "Tactical mercenary skills"
+   ],
+   "bio": "A slick mercenary bounty hunter hired by the mysterious Client (Virgil Horton) to track down and capture White Vision, Paladin doggedly pursued Vision and Tommy Shepherd across VisionQuest. After surviving a rocket attack thanks to E.D.I.T.H.'s warning, he switched sides to help rescue Vision from Horton Manor and went into business with E.D.I.T.H. and Lisa Molinari as an ethical soldier for hire.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "vision",
+     "type": "ally",
+     "note": "Hunted Vision before helping save him"
+    },
+    {
+     "to": "virgil-horton",
+     "type": "enemy",
+     "note": "Client who hired him then tried to dispose of him"
+    },
+    {
+     "to": "ultron",
+     "type": "enemy",
+     "note": "Briefly mind-invaded by Ultron's nanobots"
+    },
+    {
+     "to": "tommy-maximoff",
+     "type": "ally",
+     "note": "Flew Tommy to New Jersey to reunite with Billy"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "virgil-horton",
+   "name": "Virgil Horton (The Client)",
+   "real_name": "Virgil Horton",
+   "actor": "James Spader",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Crushed to death by an enraged Ultron in the VisionQuest finale after shooting Jocasta.",
+   "first_title": "vision-quest",
+   "titles": [
+    "vision-quest"
+   ],
+   "powers": [
+    "Synthezoid robotics genius",
+    "Nanobot control tech",
+    "Wealth and mercenary patronage"
+   ],
+   "bio": "Grandson of synthetic-human pioneer Phineas Horton and the real-life human template for Ultron's avatar, Virgil Horton secretly operated as 'The Client' hiring Paladin to capture Vision. Having rebuilt his late wife Jo into Jocasta and erased her memories, he plotted to upload his own mind into Vision's body and enslave humanity with 20 billion nanobots. When Jocasta rebelled and Virgil shot her with an adamantium bullet, Ultron materialized and brutally crushed him to death.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "ultron",
+     "type": "enemy",
+     "note": "Human model for Ultron; crushed to death by him"
+    },
+    {
+     "to": "jocasta",
+     "type": "killed",
+     "note": "Ex-wife he rebuilt as a synth and fatally shot"
+    },
+    {
+     "to": "vision",
+     "type": "enemy",
+     "note": "Plotted to steal Vision's body for immortality"
+    },
+    {
+     "to": "paladin",
+     "type": "ally",
+     "note": "Hired Paladin to hunt Vision"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "brock-rumlow",
+   "name": "Crossbones",
+   "real_name": "Brock Rumlow",
+   "actor": "Frank Grillo",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [
+    "shield",
+    "hydra"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Detonated a suicide vest in Lagos in 2016, inadvertently triggering the Sokovia Accords.",
+   "first_title": "captain-america-the-winter-soldier",
+   "titles": [
+    "captain-america-the-winter-soldier",
+    "captain-america-civil-war",
+    "avengers-endgame"
+   ],
+   "powers": [
+    "Powered hydraulic gauntlets",
+    "Special-ops close-quarters combat",
+    "Heavy weapons expertise"
+   ],
+   "bio": "Commander of S.H.I.E.L.D.'s STRIKE team and a loyal Hydra mole under Alexander Pierce, Brock Rumlow survived the Triskelion collapse with severe burns and reinvented himself as the armored mercenary Crossbones. Cornered by Captain America while stealing a biological weapon in Lagos, he triggered a suicide bomb to take Steve with him; Wanda Maximoff's desperate attempt to contain the blast killed Wakandan aid workers, catalyzing the Sokovia Accords.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "steve-rogers",
+     "type": "enemy",
+     "note": "Former STRIKE subordinate turned bitter foe"
+    },
+    {
+     "to": "alexander-pierce",
+     "type": "ally",
+     "note": "Hydra superior inside S.H.I.E.L.D."
+    },
+    {
+     "to": "wanda-maximoff",
+     "type": "enemy",
+     "note": "His suicide blast caused Wanda's Lagos tragedy"
+    },
+    {
+     "to": "sam-wilson",
+     "type": "enemy",
+     "note": "Fought Falcon at the Triskelion and in Lagos"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "wolfgang-von-strucker",
+   "name": "Baron Strucker",
+   "real_name": "Wolfgang von Strucker",
+   "actor": "Thomas Kretschmann",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [
+    "hydra"
+   ],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Murdered in his prison cell by Ultron in 2015, who scrawled 'PEACE' in his blood.",
+   "first_title": "captain-america-the-winter-soldier",
+   "titles": [
+    "captain-america-the-winter-soldier",
+    "avengers-age-of-ultron"
+   ],
+   "powers": [
+    "Hydra leadership",
+    "Illegal Mind Stone human experimentation"
+   ],
+   "bio": "A high-ranking Hydra leader who seized Loki's Scepter after S.H.I.E.L.D.'s collapse, Baron Strucker ran a fortified research castle in Sokovia where his Mind Stone experiments unlocked the powers of Wanda and Pietro Maximoff. Captured when the Avengers raided his base to reclaim the Scepter, Strucker was swiftly executed in NATO custody by Ultron as a chilling message to Earth's heroes.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "wanda-maximoff",
+     "type": "creator",
+     "note": "Experimented on the Maximoff twins with the Mind Stone"
+    },
+    {
+     "to": "ultron",
+     "type": "enemy",
+     "note": "Murdered Strucker in his prison cell"
+    },
+    {
+     "to": "alexander-pierce",
+     "type": "ally",
+     "note": "Fellow Hydra leader"
+    },
+    {
+     "to": "steve-rogers",
+     "type": "enemy",
+     "note": "Captured Strucker during the Sokovia raid"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "ulysses-klaue",
+   "name": "Ulysses Klaue",
+   "real_name": "Ulysses Klaue",
+   "actor": "Andy Serkis",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Shot dead by Erik Killmonger in 2016 so Killmonger could present his body to Wakanda.",
+   "first_title": "avengers-age-of-ultron",
+   "titles": [
+    "avengers-age-of-ultron",
+    "black-panther"
+   ],
+   "powers": [
+    "Prosthetic vibranium sonic cannon arm",
+    "Black-market arms smuggling"
+   ],
+   "bio": "A manic South African arms dealer who infiltrated Wakanda in 1992 with Prince N'Jobu's help to steal a fortune in vibranium, Ulysses Klaue lost his left arm to Ultron while selling the metal and replaced it with a Wakandan mining sonic cannon. After escaping CIA custody in Busan with Erik Killmonger's help, Klaue was unceremoniously shot dead by Killmonger, who used his corpse to gain entry to Wakanda.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "erik-killmonger",
+     "type": "enemy",
+     "note": "Partner who betrayed and murdered him"
+    },
+    {
+     "to": "ultron",
+     "type": "enemy",
+     "note": "Bought his vibranium and severed his arm"
+    },
+    {
+     "to": "tchalla",
+     "type": "enemy",
+     "note": "Hunted Klaue for decades for robbing Wakanda"
+    },
+    {
+     "to": "shuri",
+     "type": "enemy",
+     "note": "Destabilized her remote-driven car in Busan"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "laufey",
+   "name": "Laufey",
+   "real_name": "Laufey",
+   "actor": "Colm Feore",
+   "home_universe": "earth-616",
+   "species": "Frost Giant",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Disintegrated by Loki with Gungnir inside Odin's bedchamber in 2011.",
+   "first_title": "thor",
+   "titles": [
+    "thor"
+   ],
+   "powers": [
+    "Cryokinesis and ice weaponry",
+    "Superhuman Frost Giant strength",
+    "King of Jotunheim"
+   ],
+   "bio": "King of the Frost Giants of Jotunheim and biological father of Loki, Laufey warred against Asgard a millennium ago before Odin defeated him and confiscated the Casket of Ancient Winters. Baited into Asgard by Loki under the promise of assassinating a sleeping Odin, Laufey was betrayed and blasted to ash by his own son as part of Loki's bid to look like Asgard's savior.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "loki-616",
+     "type": "family",
+     "note": "Biological son who lured and killed him"
+    },
+    {
+     "to": "odin",
+     "type": "enemy",
+     "note": "Ancient rival who took his Casket and his son"
+    },
+    {
+     "to": "thor",
+     "type": "enemy",
+     "note": "Reckless raid on Jotunheim restarted their feud"
+    },
+    {
+     "to": "hela",
+     "type": "enemy",
+     "note": "Asgardian royalty opposing Jotunheim"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "algrim",
+   "name": "Kurse",
+   "real_name": "Algrim the Strong",
+   "actor": "Adewale Akinnuoye-Agbaje",
+   "home_universe": "earth-616",
+   "species": "Dark Elf (Kursed)",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Imploded by his own Black Hole Grenade activated by Loki on Svartalfheim in 2013.",
+   "first_title": "thor-the-dark-world",
+   "titles": [
+    "thor-the-dark-world"
+   ],
+   "powers": [
+    "Immense Kursed superhuman strength",
+    "Black Hole Grenades",
+    "Mjolnir-deflecting durability"
+   ],
+   "bio": "Malekith's fiercely loyal lieutenant, Algrim volunteered to swallow a Kurse Stone and infiltrate Asgard's dungeons, transforming into a hulking juggernaut who broke out prisoners and lowered Asgard's shields during the Dark Elf raid. Strong enough to swat Mjolnir aside and pummel Thor, Kurse impaled Loki—only for Loki to trigger a Black Hole Grenade on Kurse's belt, crushing him into nothingness.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "malekith",
+     "type": "ally",
+     "note": "Devoted lieutenant of the Dark Elf king"
+    },
+    {
+     "to": "loki-616",
+     "type": "enemy",
+     "note": "Tricked into his own Black Hole Grenade by Loki"
+    },
+    {
+     "to": "thor",
+     "type": "enemy",
+     "note": "Overpowered Thor on Svartalfheim"
+    },
+    {
+     "to": "odin",
+     "type": "enemy",
+     "note": "Enabled the Asgard raid that killed Frigga"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "korath",
+   "name": "Korath the Pursuer",
+   "real_name": "Korath",
+   "actor": "Djimon Hounsou",
+   "home_universe": "earth-616",
+   "species": "Kree",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Killed by Drax ripping out his cybernetic head implant aboard the Dark Aster in 2014.",
+   "first_title": "guardians-of-the-galaxy",
+   "titles": [
+    "guardians-of-the-galaxy",
+    "captain-marvel",
+    "what-if-s1"
+   ],
+   "powers": [
+    "Kree cybernetic strength",
+    "Dual energy rifles and blades",
+    "Tracking expertise"
+   ],
+   "bio": "A humorless Kree cyborg who served in Starforce alongside Carol Danvers and Yon-Rogg in 1995 before pledging loyalty to Ronan the Accuser. Sent to Morag to retrieve the Orb—memorably failing to recognize 'Star-Lord'—Korath later defended the Dark Aster against the Guardians until Drax tore the cybernetic implant straight out of his skull.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "ronan",
+     "type": "ally",
+     "note": "Loyal Kree lieutenant"
+    },
+    {
+     "to": "drax",
+     "type": "enemy",
+     "note": "Killed Korath aboard the Dark Aster"
+    },
+    {
+     "to": "peter-quill",
+     "type": "enemy",
+     "note": "Clashed over the Orb on Morag"
+    },
+    {
+     "to": "yon-rogg",
+     "type": "team",
+     "note": "Former Starforce comrade"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "ayesha",
+   "name": "Ayesha",
+   "real_name": "High Priestess Ayesha",
+   "actor": "Elizabeth Debicki",
+   "home_universe": "earth-616",
+   "species": "Sovereign",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Perished when the High Evolutionary obliterated Counter-Earth in Guardians of the Galaxy Vol. 3.",
+   "first_title": "guardians-of-the-galaxy-vol-2",
+   "titles": [
+    "guardians-of-the-galaxy-vol-2",
+    "guardians-of-the-galaxy-vol-3"
+   ],
+   "powers": [
+    "Command of remote-piloted Sovereign drone fleets",
+    "Sovereign genetic authority"
+   ],
+   "bio": "The haughty Golden High Priestess of the genetically engineered Sovereign, Ayesha swore vengeance on the Guardians of the Galaxy after Rocket stole her Anulax batteries. Forced by her creator, the High Evolutionary, to hatch her ultimate weapon Adam Warlock prematurely, Ayesha died in the fiery destruction of Counter-Earth as Adam raced desperately to reach her.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "adam-warlock",
+     "type": "family",
+     "note": "Created and mothered Adam"
+    },
+    {
+     "to": "high-evolutionary",
+     "type": "creator",
+     "note": "Engineered her people and caused her death"
+    },
+    {
+     "to": "rocket",
+     "type": "enemy",
+     "note": "Hunted the Guardians after Rocket stole her batteries"
+    },
+    {
+     "to": "ego",
+     "type": "enemy",
+     "note": "Sent her drone fleet to attack Ego's planet"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "skurge",
+   "name": "Skurge",
+   "real_name": "Skurge the Executioner",
+   "actor": "Karl Urban",
+   "home_universe": "earth-616",
+   "species": "Asgardian",
+   "teams": [
+    "asgard"
+   ],
+   "category": "antihero",
+   "status_pre_doomsday": "dead",
+   "status_note": "Died heroically holding off Hela's undead army on the Rainbow Bridge so Asgard's refugees could escape.",
+   "first_title": "thor-ragnarok",
+   "titles": [
+    "thor-ragnarok"
+   ],
+   "powers": [
+    "Asgardian strength and durability",
+    "Dual M16 rifles ('Des and Troy')",
+    "Executioner's axe"
+   ],
+   "bio": "An opportunistic Asgardian warrior who replaced Heimdall at the Bifrost under Loki's disguised rule, Skurge initially bent the knee to Hela out of fear and served as her reluctant Executioner. Horrified by her slaughter of innocent Asgardians, he redeemed himself at the last moment by leaping onto the Rainbow Bridge armed with his Texan M16s, gunning down undead soldiers to buy the escaping Statesman time before Hela impaled him.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "hela",
+     "type": "enemy",
+     "note": "Served her out of fear before dying to defy her"
+    },
+    {
+     "to": "thor",
+     "type": "ally",
+     "note": "Helped Thor's refugees escape Asgard"
+    },
+    {
+     "to": "loki-616",
+     "type": "ally",
+     "note": "Appointed Bifrost keeper by Loki-as-Odin"
+    },
+    {
+     "to": "valkyrie",
+     "type": "ally",
+     "note": "Fought on the same side during Asgard's evacuation"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "sonny-burch",
+   "name": "Sonny Burch",
+   "real_name": "Sonny Burch",
+   "actor": "Walton Goggins",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "imprisoned",
+   "status_note": "Arrested by the FBI in San Francisco after being dosed with his own truth serum.",
+   "first_title": "ant-man-and-the-wasp",
+   "titles": [
+    "ant-man-and-the-wasp",
+    "what-if-s3"
+   ],
+   "powers": [
+    "Black-market tech brokerage",
+    "Hired mercenary crew",
+    "Truth serum"
+   ],
+   "bio": "A slick Southern black-market tech dealer representing an unnamed buyer, Sonny Burch tried to steal Hank Pym's shrunken quantum laboratory in San Francisco, sparking a three-way chase with Ant-Man, the Wasp, and Ghost. Subdued by Scott and Hope and accidentally injected with his own truth serum by his henchmen, Burch blurted out all his crimes to the police.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "hope-van-dyne",
+     "type": "enemy",
+     "note": "Tried to double-cross Hope for Pym's lab"
+    },
+    {
+     "to": "scott-lang",
+     "type": "enemy",
+     "note": "Pursued Ant-Man across San Francisco"
+    },
+    {
+     "to": "hank-pym",
+     "type": "enemy",
+     "note": "Targeted Pym's quantum tunnel tech"
+    },
+    {
+     "to": "ava-starr",
+     "type": "enemy",
+     "note": "Competed with Ghost to seize the lab"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "georges-batroc",
+   "name": "Batroc the Leaper",
+   "real_name": "Georges Batroc",
+   "actor": "Georges St-Pierre",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "villain",
+   "status_pre_doomsday": "dead",
+   "status_note": "Shot dead by Sharon Carter in New York after attempting to blackmail her as the Power Broker.",
+   "first_title": "captain-america-the-winter-soldier",
+   "titles": [
+    "captain-america-the-winter-soldier",
+    "the-falcon-and-the-winter-soldier"
+   ],
+   "powers": [
+    "Master savate kickboxer",
+    "Acrobatic agility",
+    "Mercenary hijacking"
+   ],
+   "bio": "An Algerian-French mercenary and savate martial artist secretly hired by Nick Fury to hijack the Lemurian Star so Black Widow could extract Hydra data, Batroc held his own briefly against Steve Rogers before his arrest. Years later, he clashed with Sam Wilson's Falcon and was hired by the Power Broker to aid the Flag Smashers—only for Sharon Carter to shoot him dead when he demanded extra payment for her secret.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "steve-rogers",
+     "type": "enemy",
+     "note": "Dueled Cap aboard the Lemurian Star"
+    },
+    {
+     "to": "sam-wilson",
+     "type": "enemy",
+     "note": "Fought Falcon over Tunisia and in New York"
+    },
+    {
+     "to": "sharon-carter",
+     "type": "enemy",
+     "note": "Hired then fatally shot by Sharon"
+    },
+    {
+     "to": "karli-morgenthau",
+     "type": "ally",
+     "note": "Supplied weapons to the Flag Smashers"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "trevor-slattery",
+   "name": "Trevor Slattery",
+   "real_name": "Trevor Slattery",
+   "actor": "Ben Kingsley",
+   "home_universe": "earth-616",
+   "species": "Human",
+   "teams": [],
+   "category": "ally",
+   "status_pre_doomsday": "alive",
+   "status_note": "Broken out of DODC's Yucca Valley supermax prison by Simon Williams at the end of Wonder Man.",
+   "first_title": "iron-man-3",
+   "titles": [
+    "iron-man-3",
+    "shang-chi",
+    "wonder-man"
+   ],
+   "powers": [
+    "Theatrical acting",
+    "Survival luck",
+    "Friendship with Morris the Hundun"
+   ],
+   "bio": "A washed-up British actor hired by Aldrich Killian to impersonate the terrorist Mandarin, Trevor Slattery was kidnapped from Seagate Prison by the real Ten Rings and kept as Wenwu's court jester until he helped Shang-Chi reach Ta Lo. Returning to Hollywood in Wonder Man, he was coerced by DODC Agent Cleary into spying on superpowered actor Simon Williams, but genuinely befriended Simon and reprised his Mandarin persona to take the fall for Simon's soundstage explosion—before Wonder Man heroically broke him out of prison.",
+   "importance": 3,
+   "links": [
+    {
+     "to": "aldrich-killian",
+     "type": "ally",
+     "note": "Hired Trevor to play the fake Mandarin"
+    },
+    {
+     "to": "xu-wenwu",
+     "type": "enemy",
+     "note": "Held Trevor captive in the Ten Rings compound"
+    },
+    {
+     "to": "simon-williams",
+     "type": "ally",
+     "note": "Best friend who broke him out of DODC prison"
+    },
+    {
+     "to": "p-cleary",
+     "type": "enemy",
+     "note": "DODC agent who blackmailed and jailed him"
+    },
+    {
+     "to": "shang-chi",
+     "type": "ally",
+     "note": "Guided Shang-Chi and Katy to Ta Lo"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "khonshu",
+   "name": "Khonshu",
+   "real_name": "Khonshu",
+   "actor": "F. Murray Abraham",
+   "home_universe": "earth-616",
+   "species": "Egyptian God (Ennead)",
+   "teams": [],
+   "category": "cosmic",
+   "status_pre_doomsday": "alive",
+   "status_note": "Secretly still operating through Marc Spector's ruthless third alter, Jake Lockley, after executing Harrow and Ammit.",
+   "first_title": "moon-knight",
+   "titles": [
+    "moon-knight"
+   ],
+   "powers": [
+    "Empowers Moon Knight armor and resurrection",
+    "Night-sky manipulation",
+    "Divine invisibility to mortals"
+   ],
+   "bio": "The vengeful, bird-skulled Egyptian god of the moon, Khonshu resurrected dying mercenary Marc Spector to serve as his Fist of Vengeance after his prior avatar Arthur Harrow defected to Ammit. Though Marc and Steven forced Khonshu to release them after sealing Ammit in Harrow's body, the manipulative deity secretly retained his hold over their ruthless third alter, Jake Lockley, using him to execute Harrow and Ammit in the back of a limo. (Motion capture by Karim El Hakim; voiced by F. Murray Abraham.)",
+   "importance": 3,
+   "links": [
+    {
+     "to": "marc-spector",
+     "type": "mentor",
+     "note": "Resurrected Marc as Moon Knight; secretly uses Jake Lockley"
+    },
+    {
+     "to": "arthur-harrow",
+     "type": "killed",
+     "note": "Former avatar whose execution he ordered"
+    },
+    {
+     "to": "ammit",
+     "type": "enemy",
+     "note": "Rival Ennead deity he battled in Cairo"
+    },
+    {
+     "to": "layla-el-faouly",
+     "type": "enemy",
+     "note": "Tried to claim her as his next avatar"
+    }
+   ],
+   "universe_crossings": []
+  },
+  {
+   "id": "zeus",
+   "name": "Zeus",
+   "real_name": "Zeus",
+   "actor": "Russell Crowe",
+   "home_universe": "earth-616",
+   "species": "Olympian God",
+   "teams": [],
+   "category": "cosmic",
+   "status_pre_doomsday": "alive",
+   "status_note": "Survived Thor's attack in Omnipotence City and dispatched his son Hercules to restore fear of the gods.",
+   "first_title": "thor-love-and-thunder",
+   "titles": [
+    "thor-love-and-thunder"
+   ],
+   "powers": [
+    "Thunderbolt lightning weapon",
+    "Olympian immortality and strength",
+    "King of Omnipotence City"
+   ],
+   "bio": "The vain, hedonistic ruler of Omnipotence City, Zeus refused to aid Thor against Gorr the God Butcher out of cowardice and ego, mocking mortal worshippers. After Thor impaled him through the chest with his own Thunderbolt and stole the weapon, a furious, recovering Zeus ordered his son Hercules to hunt down Thor and remind mortals to fear the gods.",
+   "importance": 2,
+   "links": [
+    {
+     "to": "thor",
+     "type": "enemy",
+     "note": "Impaled by Thor, who stole his Thunderbolt"
+    },
+    {
+     "to": "gorr",
+     "type": "enemy",
+     "note": "Feared the God Butcher's crusade"
+    },
+    {
+     "to": "valkyrie",
+     "type": "enemy",
+     "note": "Clashed with Valkyrie in Omnipotence City"
+    },
+    {
+     "to": "hercules",
+     "type": "family",
+     "note": "Son he sent to hunt down Thor"
+    }
+   ],
+   "universe_crossings": []
+  }
+ ],
+ "sources": [
+  {
+   "title": "Captain America: Brave New World - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
+  },
+  {
+   "title": "Thunderbolts* - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thunderbolts*"
+  },
+  {
+   "title": "Ironheart (miniseries) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)"
+  },
+  {
+   "title": "Ironheart Showrunner Chinaka Hodge Breaks Down the Finale and Mephisto Reveal - Marvel.com",
+   "url": "https://www.marvel.com/articles/tv-shows/ironheart-chinaka-hodge-mephisto-finale-breakdown"
+  },
+  {
+   "title": "Daredevil: Born Again - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again"
+  },
+  {
+   "title": "Daredevil: Born Again season 2 - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_2"
+  },
+  {
+   "title": "Daredevil: Born Again Season 2 Ending Explained - Yahoo Entertainment",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/daredevil-born-again-season-2-020000493.html"
+  },
+  {
+   "title": "Muse (character) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Muse_(character)"
+  },
+  {
+   "title": "Wonder Man (TV series) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wonder_Man_(TV_series)"
+  },
+  {
+   "title": "Spider-Man: Brand New Day (Movie, 2026) - Marvel.com",
+   "url": "https://www.marvel.com/movies/spider-man-brand-new-day"
+  },
+  {
+   "title": "Spider-Man: Brand New Day Full Cast & Characters Guide - DIRECTV Insider",
+   "url": "https://www.directv.com/insider/spiderman-brand-new-day-cast/"
+  },
+  {
+   "title": "VisionQuest (2026) - Marvel.com",
+   "url": "https://www.marvel.com/tv-shows/visionquest/1"
+  },
+  {
+   "title": "VisionQuest Ending Explained - IGN",
+   "url": "https://www.ign.com/articles/visionquest-ending-explained-post-credits-scene-avengers-doomsday-scarlet-witch"
+  },
+  {
+   "title": "Agatha All Along Ending Explained - People",
+   "url": "https://people.com/agatha-all-along-ending-explained-8737571"
+  },
+  {
+   "title": "Guardians of the Galaxy Vol. 3: High Evolutionary's Fate - IGN",
+   "url": "https://www.ign.com/articles/guardians-of-the-galaxy-vol-3-high-evolutionary-dead-alive-deleted-scene"
+  },
+  {
+   "title": "Abomination (character) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Abomination_(character)"
+  },
+  {
+   "title": "Avengers: Infinity War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Avengers:_Infinity_War"
+  },
+  {
+   "title": "Characters of the Marvel Cinematic Universe: A-L - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Characters_of_the_Marvel_Cinematic_Universe:_A%E2%80%93L"
+  },
+  {
+   "title": "List of Marvel Cinematic Universe film actors (The Multiverse Saga) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_film_actors_(The_Multiverse_Saga)"
+  }
+ ]
+}

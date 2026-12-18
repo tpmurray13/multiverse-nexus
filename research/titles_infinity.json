@@ -1,0 +1,1056 @@
+{
+  "items": [
+    {
+      "id": "iron-man",
+      "title": "Iron Man",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 1,
+      "release_date": "2008-05-02",
+      "in_universe_year": 2008,
+      "in_universe_note": "",
+      "universes": [
+        "earth-616"
+      ],
+      "director": "Jon Favreau",
+      "runtime_min": 126,
+      "box_office_usd": 585796247,
+      "budget_usd": 140000000,
+      "rt_critics": 94,
+      "rt_audience": 91,
+      "logline": "A weapons maker builds his escape plan out of scrap metal.",
+      "summary": "Tony Stark survives captivity by building a suit of armor with fellow prisoner Yinsen. Back home, he discovers that his business partner Obadiah Stane has been supplying the very people who kidnapped him.",
+      "key_events": [
+        "Tony halts weapons production.",
+        "Stane dies fighting Tony in a rival suit.",
+        "Tony publicly identifies himself as Iron Man."
+      ],
+      "post_credits": "Nick Fury pitches the Avenger Initiative.",
+      "leads_to": [
+        "iron-man-2",
+        "the-avengers"
+      ],
+      "doomsday_relevance": 1,
+      "doomsday_why": "Establishes Tony Stark and the team Fury wants to build.",
+      "multiverse_role": null
+    },
+    {
+      "id": "the-incredible-hulk",
+      "title": "The Incredible Hulk",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 1,
+      "release_date": "2008-06-13",
+      "in_universe_year": 2010,
+      "in_universe_note": "Overlaps Iron Man 2 and Thor.",
+      "universes": [
+        "earth-616"
+      ],
+      "director": "Louis Leterrier",
+      "runtime_min": 112,
+      "box_office_usd": 265573859,
+      "budget_usd": 137500000,
+      "rt_critics": 68,
+      "rt_audience": 69,
+      "logline": "Bruce Banner hunts for a cure while the military hunts for him.",
+      "summary": "General Ross wants to reproduce the accident that turned Banner into the Hulk. When soldier Emil Blonsky takes the experiment further, Banner has to unleash the very creature he wants to lose.",
+      "key_events": [
+        "Samuel Sterns is exposed to Banner’s blood.",
+        "Hulk stops Abomination in Harlem.",
+        "Banner experiments with controlling his transformation."
+      ],
+      "post_credits": null,
+      "leads_to": [
+        "the-avengers",
+        "she-hulk",
+        "captain-america-brave-new-world"
+      ],
+      "doomsday_relevance": 0,
+      "doomsday_why": null,
+      "multiverse_role": null
+    },
+    {
+      "id": "iron-man-2",
+      "title": "Iron Man 2",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 1,
+      "release_date": "2010-05-07",
+      "in_universe_year": 2010,
+      "in_universe_note": "Overlaps The Incredible Hulk and Thor.",
+      "universes": [
+        "earth-616"
+      ],
+      "director": "Jon Favreau",
+      "runtime_min": 124,
+      "box_office_usd": 621156389,
+      "budget_usd": 170000000,
+      "rt_critics": 72,
+      "rt_audience": 71,
+      "logline": "Tony’s reactor is poisoning him just as a rival learns to copy it.",
+      "summary": "Ivan Vanko attacks Tony at Monaco, then turns Justin Hammer’s drones against the Stark Expo. Tony deciphers a clue left by his father and powers his armor with a new element.",
+      "key_events": [
+        "Pepper takes charge of Stark Industries.",
+        "Rhodey becomes War Machine.",
+        "Natasha reveals her S.H.I.E.L.D. assignment."
+      ],
+      "post_credits": "Coulson finds a hammer in New Mexico.",
+      "leads_to": [
+        "thor",
+        "the-avengers",
+        "iron-man-3"
+      ],
+      "doomsday_relevance": 0,
+      "doomsday_why": null,
+      "multiverse_role": null
+    },
+    {
+      "id": "thor",
+      "title": "Thor",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 1,
+      "release_date": "2011-05-06",
+      "in_universe_year": 2010,
+      "in_universe_note": "Overlaps Iron Man 2 and The Incredible Hulk.",
+      "universes": [
+        "earth-616"
+      ],
+      "director": "Kenneth Branagh",
+      "runtime_min": 115,
+      "box_office_usd": 449326618,
+      "budget_usd": 150000000,
+      "rt_critics": 77,
+      "rt_audience": 76,
+      "logline": "Stripped of his powers, Thor lands in New Mexico with a throne to lose.",
+      "summary": "Odin exiles Thor for provoking the Frost Giants. As Loki maneuvers to rule Asgard, Thor risks his life to protect Jane Foster and her neighbors.",
+      "key_events": [
+        "Loki learns his Frost Giant origins.",
+        "Thor regains Mjolnir.",
+        "Thor breaks the Bifrost and Loki falls away."
+      ],
+      "post_credits": "An unseen Loki nudges Selvig toward Fury’s mysterious cube.",
+      "leads_to": [
+        "the-avengers",
+        "thor-the-dark-world"
+      ],
+      "doomsday_relevance": 1,
+      "doomsday_why": "Introduces the brothers whose choices shape Asgard and the TVA story.",
+      "multiverse_role": null
+    },
+    {
+      "id": "captain-america-the-first-avenger",
+      "title": "Captain America: The First Avenger",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 1,
+      "release_date": "2011-07-22",
+      "in_universe_year": 1943,
+      "in_universe_note": "Wartime story runs to 1945. Steve wakes in 2011.",
+      "universes": [
+        "earth-616"
+      ],
+      "director": "Joe Johnston",
+      "runtime_min": 124,
+      "box_office_usd": 370569776,
+      "budget_usd": 140000000,
+      "rt_critics": 80,
+      "rt_audience": 75,
+      "logline": "A volunteer repeatedly turned away by the Army becomes its only super-soldier.",
+      "summary": "Steve Rogers takes on Red Skull’s Tesseract-powered forces with Peggy Carter and Bucky Barnes. He saves American cities by ditching a bomber in the Arctic, missing a date by nearly seven decades.",
+      "key_events": [
+        "Bucky falls from a train.",
+        "The Tesseract transports Red Skull away.",
+        "Steve survives frozen in the ice."
+      ],
+      "post_credits": "Fury brings Steve a new assignment, followed by an Avengers preview.",
+      "leads_to": [
+        "the-avengers",
+        "captain-america-the-winter-soldier",
+        "avengers-endgame"
+      ],
+      "doomsday_relevance": 2,
+      "doomsday_why": "Steve’s unfinished life with Peggy explains his final time trip.",
+      "multiverse_role": null
+    },
+    {
+      "id": "the-avengers",
+      "title": "The Avengers",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 1,
+      "release_date": "2012-05-04",
+      "in_universe_year": 2012,
+      "in_universe_note": "",
+      "universes": [
+        "earth-616"
+      ],
+      "director": "Joss Whedon",
+      "runtime_min": 143,
+      "box_office_usd": 1520538536,
+      "budget_usd": 225000000,
+      "rt_critics": 91,
+      "rt_audience": 91,
+      "logline": "Loki opens a door over Manhattan that no single hero can close alone.",
+      "summary": "Fury assembles a team after Loki steals the Tesseract. With the Chitauri pouring through a portal, Tony guides a nuclear missile into space and Natasha seals the breach.",
+      "key_events": [
+        "Coulson’s apparent death rallies the team.",
+        "The Avengers win the Battle of New York.",
+        "Thor escorts Loki and the cube to Asgard."
+      ],
+      "post_credits": "Thanos learns of the defeat. The team eats shawarma.",
+      "leads_to": [
+        "iron-man-3",
+        "thor-the-dark-world",
+        "avengers-age-of-ultron",
+        "spider-man-homecoming",
+        "avengers-endgame",
+        "hawkeye"
+      ],
+      "doomsday_relevance": 2,
+      "doomsday_why": "The original Battle of New York gives the best baseline for spotting what changes in Endgame.",
+      "multiverse_role": "In the original sequence Loki remains a prisoner. His escape happens during the later time heist."
+    },
+    {
+      "id": "iron-man-3",
+      "title": "Iron Man 3",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 2,
+      "release_date": "2013-05-03",
+      "in_universe_year": 2013,
+      "in_universe_note": "Christmas season, with a 1999 prologue.",
+      "universes": [
+        "earth-616"
+      ],
+      "director": "Shane Black",
+      "runtime_min": 130,
+      "box_office_usd": 1214630956,
+      "budget_usd": 200000000,
+      "rt_critics": 79,
+      "rt_audience": 78,
+      "logline": "Tony investigates a string of explosions while struggling to sleep after New York.",
+      "summary": "Aldrich Killian hides the failures of his Extremis program behind an actor playing the Mandarin. Tony and Rhodey rescue the president, and an Extremis-enhanced Pepper finishes the fight.",
+      "key_events": [
+        "Trevor Slattery is exposed as a decoy.",
+        "Tony orders his spare suits destroyed.",
+        "Surgery removes the metal threatening Tony’s heart."
+      ],
+      "post_credits": "Bruce slept through most of Tony’s story.",
+      "leads_to": [
+        "avengers-age-of-ultron",
+        "shang-chi"
+      ],
+      "doomsday_relevance": 0,
+      "doomsday_why": null,
+      "multiverse_role": null
+    },
+    {
+      "id": "thor-the-dark-world",
+      "title": "Thor: The Dark World",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 2,
+      "release_date": "2013-11-08",
+      "in_universe_year": 2013,
+      "in_universe_note": "",
+      "universes": [
+        "earth-616"
+      ],
+      "director": "Alan Taylor",
+      "runtime_min": 112,
+      "box_office_usd": 644602516,
+      "budget_usd": 150000000,
+      "rt_critics": 67,
+      "rt_audience": 74,
+      "logline": "Jane Foster becomes the unwilling host of a weapon older than Asgard.",
+      "summary": "Malekith attacks Asgard to reclaim the Aether. Thor breaks Loki out of prison to help save Jane and stops the Dark Elves during a rare alignment of realms.",
+      "key_events": [
+        "Frigga dies defending Jane.",
+        "Loki fakes his death and impersonates Odin.",
+        "The Aether goes to the Collector."
+      ],
+      "post_credits": "Asgard entrusts the Collector with the Aether. Thor returns to Jane.",
+      "leads_to": [
+        "thor-ragnarok",
+        "avengers-infinity-war",
+        "avengers-endgame"
+      ],
+      "doomsday_relevance": 1,
+      "doomsday_why": "Explains why Rocket and Thor need Jane during the heist.",
+      "multiverse_role": "The 2013 Asgard visit in Endgame targets the Reality Stone inside Jane."
+    },
+    {
+      "id": "captain-america-the-winter-soldier",
+      "title": "Captain America: The Winter Soldier",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 2,
+      "release_date": "2014-04-04",
+      "in_universe_year": 2014,
+      "in_universe_note": "",
+      "universes": [
+        "earth-616"
+      ],
+      "director": "Anthony Russo and Joe Russo",
+      "runtime_min": 136,
+      "box_office_usd": 714401889,
+      "budget_usd": 170000000,
+      "rt_critics": 90,
+      "rt_audience": 92,
+      "logline": "A familiar face behind an assassin’s mask shakes Steve’s faith in his orders.",
+      "summary": "Steve, Natasha and Sam Wilson uncover a Hydra takeover inside S.H.I.E.L.D. The assassin sent to stop them is Bucky, stripped of his memories and trained to kill.",
+      "key_events": [
+        "Sam takes flight as Falcon alongside Steve.",
+        "Hydra’s targeting fleet falls and S.H.I.E.L.D. collapses.",
+        "Bucky saves Steve and goes looking for his past."
+      ],
+      "post_credits": "Strucker has Loki’s scepter and the Maximoff twins. Bucky visits his own exhibit.",
+      "leads_to": [
+        "avengers-age-of-ultron",
+        "captain-america-civil-war",
+        "the-falcon-and-the-winter-soldier"
+      ],
+      "doomsday_relevance": 2,
+      "doomsday_why": "Shows how Sam earned Steve’s trust and why Bucky needs a fresh start.",
+      "multiverse_role": null
+    },
+    {
+      "id": "guardians-of-the-galaxy",
+      "title": "Guardians of the Galaxy",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 2,
+      "release_date": "2014-08-01",
+      "in_universe_year": 2014,
+      "in_universe_note": "Opens with Peter’s abduction in 1988.",
+      "universes": [
+        "earth-616"
+      ],
+      "director": "James Gunn",
+      "runtime_min": 121,
+      "box_office_usd": 770882395,
+      "budget_usd": 170000000,
+      "rt_critics": 91,
+      "rt_audience": 92,
+      "logline": "Five fugitives discover their stolen merchandise could wipe out a planet.",
+      "summary": "Peter Quill steals an Orb on Morag and lands in prison with his future crew. When Ronan takes the Power Stone inside it to Xandar, the Guardians share its deadly energy to defeat him.",
+      "key_events": [
+        "Gamora breaks with Thanos.",
+        "Groot shields the team and leaves a surviving sprig.",
+        "The Nova Corps takes custody of the Power Stone."
+      ],
+      "post_credits": "Baby Groot dances. The Collector shares the wreckage with a dog and a talking duck.",
+      "leads_to": [
+        "guardians-of-the-galaxy-vol-2",
+        "avengers-infinity-war",
+        "avengers-endgame"
+      ],
+      "doomsday_relevance": 1,
+      "doomsday_why": "Introduces the family that two different versions of Gamora encounter.",
+      "multiverse_role": "Endgame revisits Quill’s dance across Morag before he can take the Orb."
+    },
+    {
+      "id": "avengers-age-of-ultron",
+      "title": "Avengers: Age of Ultron",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 2,
+      "release_date": "2015-05-01",
+      "in_universe_year": 2015,
+      "in_universe_note": "",
+      "universes": [
+        "earth-616"
+      ],
+      "director": "Joss Whedon",
+      "runtime_min": 141,
+      "box_office_usd": 1405018048,
+      "budget_usd": 365000000,
+      "rt_critics": 75,
+      "rt_audience": 82,
+      "logline": "Tony and Bruce build a peacekeeper that decides humanity is the threat.",
+      "summary": "Ultron recruits Wanda and Pietro Maximoff to fight the Avengers. The twins switch sides when they discover his extinction plan, helping the team evacuate a rising chunk of Sokovia.",
+      "key_events": [
+        "The Mind Stone powers Vision.",
+        "Pietro dies saving Clint and a child.",
+        "Sokovia’s destruction drives demands for oversight.",
+        "Steve and Natasha train a new roster."
+      ],
+      "post_credits": "Thanos puts on a gauntlet to collect the Stones himself.",
+      "leads_to": [
+        "captain-america-civil-war",
+        "avengers-infinity-war",
+        "wandavision"
+      ],
+      "doomsday_relevance": 1,
+      "doomsday_why": "Sokovia sets up the political split that reshapes the Avengers.",
+      "multiverse_role": null
+    },
+    {
+      "id": "ant-man",
+      "title": "Ant-Man",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 2,
+      "release_date": "2015-07-17",
+      "in_universe_year": 2015,
+      "in_universe_note": "",
+      "universes": [
+        "earth-616",
+        "quantum-realm"
+      ],
+      "director": "Peyton Reed",
+      "runtime_min": 117,
+      "box_office_usd": 518858449,
+      "budget_usd": 130000000,
+      "rt_critics": 83,
+      "rt_audience": 85,
+      "logline": "A burglar gets a second chance when his next job requires shrinking to insect size.",
+      "summary": "Hank Pym and Hope van Dyne train Scott Lang to steal Darren Cross’s Yellowjacket technology. Scott shrinks beyond the safe limit to protect his daughter Cassie, then finds a way back.",
+      "key_events": [
+        "Scott meets Falcon during a break-in.",
+        "Cross disappears as his suit collapses.",
+        "Scott’s return gives Hank hope for Janet."
+      ],
+      "post_credits": "Hope gets a Wasp suit. Sam suggests a recruit to Steve.",
+      "leads_to": [
+        "captain-america-civil-war",
+        "ant-man-and-the-wasp",
+        "ant-man-and-the-wasp-quantumania"
+      ],
+      "doomsday_relevance": 2,
+      "doomsday_why": "Introduces Scott and the technology behind the time heist.",
+      "multiverse_role": "Scott survives a journey into the Quantum Realm."
+    },
+    {
+      "id": "captain-america-civil-war",
+      "title": "Captain America: Civil War",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 3,
+      "release_date": "2016-05-06",
+      "in_universe_year": 2016,
+      "in_universe_note": "Includes a pivotal mission from 1991.",
+      "universes": [
+        "earth-616"
+      ],
+      "director": "Anthony Russo and Joe Russo",
+      "runtime_min": 147,
+      "box_office_usd": 1151899586,
+      "budget_usd": 250000000,
+      "rt_critics": 90,
+      "rt_audience": 89,
+      "logline": "A treaty splits the Avengers, but a buried family secret makes the fight personal.",
+      "summary": "Steve refuses international control while Tony backs the Sokovia Accords. Zemo frames Bucky for a bombing, then shows Tony footage of the brainwashed soldier killing his parents.",
+      "key_events": [
+        "T’Challa inherits the throne and spares Zemo.",
+        "Peter Parker fights for Tony at Leipzig airport.",
+        "Steve leaves his shield behind.",
+        "Wakanda shelters Bucky."
+      ],
+      "post_credits": "Bucky returns to cryostasis. Peter tests his new web-shooters.",
+      "leads_to": [
+        "spider-man-homecoming",
+        "black-panther",
+        "avengers-infinity-war",
+        "ant-man-and-the-wasp",
+        "black-widow",
+        "the-falcon-and-the-winter-soldier"
+      ],
+      "doomsday_relevance": 2,
+      "doomsday_why": "Connects Sam, Bucky, Wakanda and the dispute over who controls an Avengers team.",
+      "multiverse_role": null
+    },
+    {
+      "id": "doctor-strange",
+      "title": "Doctor Strange",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 3,
+      "release_date": "2016-11-04",
+      "in_universe_year": 2017,
+      "in_universe_note": "Stephen crashes in February 2016 and reaches Kamar-Taj that autumn.",
+      "universes": [
+        "earth-616",
+        "dark-dimension",
+        "mirror-dimension",
+        "other"
+      ],
+      "director": "Scott Derrickson",
+      "runtime_min": 115,
+      "box_office_usd": 676343174,
+      "budget_usd": 165000000,
+      "rt_critics": 89,
+      "rt_audience": 86,
+      "logline": "A surgeon desperate to heal his hands learns how to bend time instead.",
+      "summary": "Stephen Strange studies under the Ancient One and discovers a war over Earth’s magical defenses. He traps Dormammu in a repeating encounter until the ruler of the Dark Dimension agrees to withdraw.",
+      "key_events": [
+        "The Ancient One dies.",
+        "Strange uses the Eye of Agamotto’s Time Stone.",
+        "Mordo rejects the order’s methods."
+      ],
+      "post_credits": "Strange offers to help Thor find Odin. Mordo strips Pangborn of his magic.",
+      "leads_to": [
+        "thor-ragnarok",
+        "avengers-infinity-war",
+        "doctor-strange-in-the-multiverse-of-madness"
+      ],
+      "doomsday_relevance": 2,
+      "doomsday_why": "A primer on magical dimensions and the cost of manipulating time.",
+      "multiverse_role": "The Ancient One shows Strange other dimensions. He brings a time loop into Dormammu’s timeless domain."
+    },
+    {
+      "id": "guardians-of-the-galaxy-vol-2",
+      "title": "Guardians of the Galaxy Vol. 2",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 3,
+      "release_date": "2017-05-05",
+      "in_universe_year": 2014,
+      "in_universe_note": "A few months after the first Guardians adventure.",
+      "universes": [
+        "earth-616"
+      ],
+      "director": "James Gunn",
+      "runtime_min": 136,
+      "box_office_usd": 869087963,
+      "budget_usd": 200000000,
+      "rt_critics": 85,
+      "rt_audience": 87,
+      "logline": "Quill finally meets his father and discovers why a planet wants a son.",
+      "summary": "Ego needs Quill’s Celestial abilities to spread himself across inhabited worlds. The Guardians destroy Ego’s core, and Yondu gives Quill the only spacesuit between them.",
+      "key_events": [
+        "Mantis joins the Guardians.",
+        "Gamora and Nebula begin to reconcile.",
+        "Quill loses his celestial powers."
+      ],
+      "post_credits": "Kraglin practices, Ravagers reunite, Ayesha unveils Adam, Groot grows up and the Watchers depart.",
+      "leads_to": [
+        "avengers-infinity-war",
+        "guardians-of-the-galaxy-vol-3"
+      ],
+      "doomsday_relevance": 0,
+      "doomsday_why": null,
+      "multiverse_role": null
+    },
+    {
+      "id": "spider-man-homecoming",
+      "title": "Spider-Man: Homecoming",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 3,
+      "release_date": "2017-07-07",
+      "in_universe_year": 2016,
+      "in_universe_note": "Opens after the 2012 invasion, then follows Peter after Civil War.",
+      "universes": [
+        "earth-616"
+      ],
+      "director": "Jon Watts",
+      "runtime_min": 133,
+      "box_office_usd": 883830222,
+      "budget_usd": 175000000,
+      "rt_critics": 92,
+      "rt_audience": 87,
+      "logline": "Peter Parker tries to impress Tony by chasing an arms dealer between classes.",
+      "summary": "Adrian Toomes turns salvaged alien hardware into weapons. After a ferry rescue goes wrong, Peter has to stop Toomes from robbing an Avengers cargo plane without his high-tech suit.",
+      "key_events": [
+        "Peter saves Toomes from his own equipment.",
+        "Peter turns down immediate Avengers membership.",
+        "May catches Peter in costume."
+      ],
+      "post_credits": "Toomes protects Peter’s secret. Steve gives a lesson on patience.",
+      "leads_to": [
+        "avengers-infinity-war",
+        "spider-man-far-from-home"
+      ],
+      "doomsday_relevance": 0,
+      "doomsday_why": null,
+      "multiverse_role": null
+    },
+    {
+      "id": "thor-ragnarok",
+      "title": "Thor: Ragnarok",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 3,
+      "release_date": "2017-11-03",
+      "in_universe_year": 2017,
+      "in_universe_note": "",
+      "universes": [
+        "earth-616"
+      ],
+      "director": "Taika Waititi",
+      "runtime_min": 130,
+      "box_office_usd": 850482778,
+      "budget_usd": 180000000,
+      "rt_critics": 93,
+      "rt_audience": 87,
+      "logline": "Thor needs to escape a gladiator arena before his sister takes Asgard for good.",
+      "summary": "Odin’s death frees Hela, who crushes Mjolnir and claims the throne. Thor returns from Sakaar with Hulk and Valkyrie, then lets Surtur destroy Asgard so its people can escape.",
+      "key_events": [
+        "Thor learns to summon lightning without his hammer.",
+        "Loki takes the Tesseract from the vault.",
+        "Thor leads the survivors toward Earth."
+      ],
+      "post_credits": "A massive ship blocks the refugees. The Grandmaster faces a revolt.",
+      "leads_to": [
+        "avengers-infinity-war",
+        "thor-love-and-thunder"
+      ],
+      "doomsday_relevance": 1,
+      "doomsday_why": "Explains why Thor becomes a king without a homeland and where Valkyrie fits.",
+      "multiverse_role": null
+    },
+    {
+      "id": "black-panther",
+      "title": "Black Panther",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 3,
+      "release_date": "2018-02-16",
+      "in_universe_year": 2016,
+      "in_universe_note": "Shortly after Civil War, with flashbacks to Oakland in 1992.",
+      "universes": [
+        "earth-616"
+      ],
+      "director": "Ryan Coogler",
+      "runtime_min": 134,
+      "box_office_usd": 1374959729,
+      "budget_usd": 200000000,
+      "rt_critics": 96,
+      "rt_audience": 79,
+      "logline": "T’Challa’s claim to the throne faces a challenge from a cousin Wakanda abandoned.",
+      "summary": "Killmonger defeats T’Challa and prepares to arm rebellions worldwide. With help from M’Baku and his family, T’Challa retakes the throne and chooses to share Wakanda’s resources peacefully.",
+      "key_events": [
+        "Shuri equips T’Challa with advanced armor.",
+        "M’Baku shelters the wounded king.",
+        "Wakanda establishes an outreach center in Oakland."
+      ],
+      "post_credits": "T’Challa addresses the UN. Shuri checks on Bucky.",
+      "leads_to": [
+        "avengers-infinity-war",
+        "black-panther-wakanda-forever"
+      ],
+      "doomsday_relevance": 2,
+      "doomsday_why": "Introduces Shuri, M’Baku and the rival claims on Wakanda’s future.",
+      "multiverse_role": null
+    },
+    {
+      "id": "avengers-infinity-war",
+      "title": "Avengers: Infinity War",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 3,
+      "release_date": "2018-04-27",
+      "in_universe_year": 2018,
+      "in_universe_note": "",
+      "universes": [
+        "earth-616"
+      ],
+      "director": "Anthony Russo and Joe Russo",
+      "runtime_min": 149,
+      "box_office_usd": 2048158241,
+      "budget_usd": 300000000,
+      "rt_critics": 85,
+      "rt_audience": 92,
+      "logline": "Thanos races across the universe to collect six Stones before scattered heroes can regroup.",
+      "summary": "The Avengers defend Vision in Wakanda while Tony, Strange and their allies try to take the gauntlet on Titan. Thanos reverses Wanda’s destruction of the Mind Stone, kills Vision and erases half of all life.",
+      "key_events": [
+        "Thanos kills the original Loki.",
+        "Gamora dies for the Soul Stone on Vormir.",
+        "Strange trades the Time Stone for Tony’s life.",
+        "The Snap scatters survivors across Earth and Titan."
+      ],
+      "post_credits": "Fury pages Carol Danvers before disappearing.",
+      "leads_to": [
+        "captain-marvel",
+        "avengers-endgame",
+        "wandavision"
+      ],
+      "doomsday_relevance": 3,
+      "doomsday_why": "The Snap motivates the time heist. Loki and Gamora die here before earlier versions take different paths.",
+      "multiverse_role": "Strange surveys possible futures. Thanos rewinds Vision’s destruction, rather than visiting a separate universe."
+    },
+    {
+      "id": "ant-man-and-the-wasp",
+      "title": "Ant-Man and the Wasp",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 3,
+      "release_date": "2018-07-06",
+      "in_universe_year": 2018,
+      "in_universe_note": "The credits overlap the Snap.",
+      "universes": [
+        "earth-616",
+        "quantum-realm"
+      ],
+      "director": "Peyton Reed",
+      "runtime_min": 118,
+      "box_office_usd": 622674139,
+      "budget_usd": 162000000,
+      "rt_critics": 87,
+      "rt_audience": 78,
+      "logline": "Scott breaks house arrest to help Hope and Hank track a signal from Janet.",
+      "summary": "A quantum tunnel offers a way to retrieve Janet after decades away. Ava Starr needs Janet’s energy to survive, but Janet finds a way to stabilize her without anyone dying.",
+      "key_events": [
+        "Hope fights as the Wasp.",
+        "Hank retrieves Janet.",
+        "Ava gets temporary relief.",
+        "The Snap strands Scott below the atomic scale."
+      ],
+      "post_credits": "Hank, Hope and Janet vanish while Scott collects quantum energy. An ant keeps playing drums.",
+      "leads_to": [
+        "avengers-endgame",
+        "ant-man-and-the-wasp-quantumania",
+        "thunderbolts"
+      ],
+      "doomsday_relevance": 2,
+      "doomsday_why": "Connects Ghost’s origin to the accident that gives Scott his time-travel idea.",
+      "multiverse_role": "The rescue establishes controlled passage into the Quantum Realm."
+    },
+    {
+      "id": "captain-marvel",
+      "title": "Captain Marvel",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 3,
+      "release_date": "2019-03-08",
+      "in_universe_year": 1995,
+      "in_universe_note": "Revisits a 1989 crash. A credits scene jumps to 2018.",
+      "universes": [
+        "earth-616"
+      ],
+      "director": "Anna Boden and Ryan Fleck",
+      "runtime_min": 123,
+      "box_office_usd": 1129576094,
+      "budget_usd": 175000000,
+      "rt_critics": 79,
+      "rt_audience": 45,
+      "logline": "A Kree soldier stranded on Earth discovers she once flew for the US Air Force.",
+      "summary": "With Nick Fury’s help, Carol Danvers pieces together how a Tesseract-powered engine changed her. She turns against her Kree commanders to protect the Skrull refugees she was trained to hunt.",
+      "key_events": [
+        "Carol breaks free of Kree control.",
+        "Goose swallows the Tesseract.",
+        "Fury receives a pager and a name for his initiative."
+      ],
+      "post_credits": "Carol answers Fury’s distress call. Goose coughs up the cube.",
+      "leads_to": [
+        "the-avengers",
+        "avengers-endgame",
+        "secret-invasion",
+        "the-marvels"
+      ],
+      "doomsday_relevance": 1,
+      "doomsday_why": "Establishes Carol and her friendship with Maria Rambeau before later adventures touch other realities.",
+      "multiverse_role": null
+    },
+    {
+      "id": "avengers-endgame",
+      "title": "Avengers: Endgame",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 3,
+      "release_date": "2019-04-26",
+      "in_universe_year": 2023,
+      "in_universe_note": "Begins in 2018. The heist visits 2012, 1970, 2013 and 2014.",
+      "universes": [
+        "earth-616",
+        "quantum-realm",
+        "branch-2012",
+        "branch-2014",
+        "branch-steve",
+        "tva",
+        "earth-1127",
+        "earth-10005"
+      ],
+      "director": "Anthony Russo and Joe Russo",
+      "runtime_min": 181,
+      "box_office_usd": 2942722184,
+      "budget_usd": 400000000,
+      "rt_critics": 94,
+      "rt_audience": 96,
+      "logline": "The surviving Avengers set out to borrow six Infinity Stones from their own history.",
+      "summary": "Thanos destroyed the Stones, but Scott has experienced five years as five hours. The Avengers use the Quantum Realm to reach earlier eras, and Bruce restores the vanished. Tony dies erasing an invading Thanos and his army. An elderly Steve hands Sam the shield.",
+      "key_events": [
+        "2012, New York: Bruce and Steve secure Time and Mind, but Loki escapes with the Tesseract.",
+        "1970, Camp Lehigh: Tony takes an earlier Tesseract and Steve retrieves Pym Particles for the return.",
+        "2013, Asgard: Rocket extracts Reality from Jane and Thor retrieves Mjolnir.",
+        "2014, Morag and Vormir: Rhodey takes Power and Natasha dies so Clint can take Soul.",
+        "Linked Nebulas expose the heist. The 2014 Nebula brings 2014 Thanos, Gamora and his army into 2023.",
+        "Steve returns the Stones and Mjolnir, then stays in the past to live with Peggy."
+      ],
+      "post_credits": "2019: only the sound of hammering. The 2026 Encore adds a visit from Loki, a meeting between Banner and Doom, a TVA incursion alert and a new meaning for the hammering.",
+      "leads_to": [
+        "spider-man-far-from-home",
+        "loki-s1",
+        "wandavision",
+        "the-falcon-and-the-winter-soldier",
+        "hawkeye",
+        "guardians-of-the-galaxy-vol-3",
+        "avengers-doomsday"
+      ],
+      "doomsday_relevance": 3,
+      "doomsday_why": "The key to Loki’s escape, the displaced Gamora, Sam’s shield and Steve’s choice to stay with Peggy.",
+      "multiverse_role": "Changing the past can branch history without rewriting the travelers’ present. Steve’s life with Peggy is mapped here as a possible branch."
+    },
+    {
+      "id": "spider-man-far-from-home",
+      "title": "Spider-Man: Far From Home",
+      "kind": "film",
+      "franchise": "mcu",
+      "saga": "Infinity",
+      "phase": 3,
+      "release_date": "2019-07-02",
+      "in_universe_year": 2024,
+      "in_universe_note": "The summer after the vanished return.",
+      "universes": [
+        "earth-616"
+      ],
+      "director": "Jon Watts",
+      "runtime_min": 129,
+      "box_office_usd": 1137144726,
+      "budget_usd": 160000000,
+      "rt_critics": 91,
+      "rt_audience": 95,
+      "logline": "Peter wants a school trip, but a self-proclaimed visitor from another Earth needs his help.",
+      "summary": "Quentin Beck fabricates monsters with drones and illusions to win Peter’s trust and control Tony’s defense network. Peter exposes the trick in London, but Beck leaves a recording designed to ruin him.",
+      "key_events": [
+        "Peter inherits the EDITH system.",
+        "Beck’s multiverse story falls apart.",
+        "Doctored footage frames Spider-Man and exposes his identity."
+      ],
+      "post_credits": "Jameson airs Beck’s accusation. Talos and Soren were standing in for Fury and Hill.",
+      "leads_to": [
+        "spider-man-no-way-home",
+        "secret-invasion"
+      ],
+      "doomsday_relevance": 1,
+      "doomsday_why": "The identity reveal prompts Peter to seek a spell that really does breach universes.",
+      "multiverse_role": "Beck’s parallel Earth is a cover story. Nobody crosses universes here."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Digital Spy: Marvel Studios’ official chronology",
+      "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+    },
+    {
+      "title": "The Numbers: worldwide grosses and production budgets",
+      "url": "https://www.the-numbers.com/movies/franchise/Marvel-Cinematic-Universe"
+    },
+    {
+      "title": "Wikipedia: MCU mid- and post-credit scenes",
+      "url": "https://en.wikipedia.org/wiki/Mid-credits_and_post-credits_scenes_in_the_Marvel_Cinematic_Universe"
+    },
+    {
+      "title": "Iron Man • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)"
+    },
+    {
+      "title": "Iron Man • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/iron_man"
+    },
+    {
+      "title": "The Incredible Hulk • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)"
+    },
+    {
+      "title": "The Incredible Hulk • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/the_incredible_hulk"
+    },
+    {
+      "title": "Iron Man 2 • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Iron_Man_2"
+    },
+    {
+      "title": "Iron Man 2 • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/iron_man_2"
+    },
+    {
+      "title": "Thor • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Thor_(film)"
+    },
+    {
+      "title": "Thor • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/thor"
+    },
+    {
+      "title": "Captain America: The First Avenger • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
+    },
+    {
+      "title": "Captain America: The First Avenger • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/captain_america_the_first_avenger"
+    },
+    {
+      "title": "The Avengers • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)"
+    },
+    {
+      "title": "The Avengers • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/marvels_the_avengers"
+    },
+    {
+      "title": "Iron Man 3 • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Iron_Man_3"
+    },
+    {
+      "title": "Iron Man 3 • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/iron_man_3"
+    },
+    {
+      "title": "Thor: The Dark World • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Thor:_The_Dark_World"
+    },
+    {
+      "title": "Thor: The Dark World • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/thor_the_dark_world"
+    },
+    {
+      "title": "Captain America: The Winter Soldier • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
+    },
+    {
+      "title": "Captain America: The Winter Soldier • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/captain_america_the_winter_soldier"
+    },
+    {
+      "title": "Guardians of the Galaxy • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
+    },
+    {
+      "title": "Guardians of the Galaxy • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/guardians_of_the_galaxy"
+    },
+    {
+      "title": "Avengers: Age of Ultron • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Avengers:_Age_of_Ultron"
+    },
+    {
+      "title": "Avengers: Age of Ultron • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/avengers_age_of_ultron"
+    },
+    {
+      "title": "Ant-Man • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ant-Man_(film)"
+    },
+    {
+      "title": "Ant-Man • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/antman"
+    },
+    {
+      "title": "Captain America: Civil War • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
+    },
+    {
+      "title": "Captain America: Civil War • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/captain_america_civil_war"
+    },
+    {
+      "title": "Doctor Strange • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
+    },
+    {
+      "title": "Doctor Strange • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/doctor_strange_2016"
+    },
+    {
+      "title": "Guardians of the Galaxy Vol. 2 • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
+    },
+    {
+      "title": "Guardians of the Galaxy Vol. 2 • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/guardians_of_the_galaxy_vol_2"
+    },
+    {
+      "title": "Spider-Man: Homecoming • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Spider-Man:_Homecoming"
+    },
+    {
+      "title": "Spider-Man: Homecoming • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/spider_man_homecoming"
+    },
+    {
+      "title": "Thor: Ragnarok • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Thor:_Ragnarok"
+    },
+    {
+      "title": "Thor: Ragnarok • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/thor_ragnarok"
+    },
+    {
+      "title": "Black Panther • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)"
+    },
+    {
+      "title": "Black Panther • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/black_panther_2018"
+    },
+    {
+      "title": "Avengers: Infinity War • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Avengers:_Infinity_War"
+    },
+    {
+      "title": "Avengers: Infinity War • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/avengers_infinity_war"
+    },
+    {
+      "title": "Ant-Man and the Wasp • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp"
+    },
+    {
+      "title": "Ant-Man and the Wasp • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/ant_man_and_the_wasp"
+    },
+    {
+      "title": "Captain Marvel • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Captain_Marvel_(film)"
+    },
+    {
+      "title": "Captain Marvel • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/captain_marvel"
+    },
+    {
+      "title": "Avengers: Endgame • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+    },
+    {
+      "title": "Avengers: Endgame • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/avengers_endgame"
+    },
+    {
+      "title": "Spider-Man: Far From Home • Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Spider-Man:_Far_From_Home"
+    },
+    {
+      "title": "Spider-Man: Far From Home • Rotten Tomatoes",
+      "url": "https://www.rottentomatoes.com/m/spider_man_far_from_home"
+    },
+    {
+      "title": "Wikipedia: Avengers Endgame: Encore (2026 re-release)",
+      "url": "https://en.wikipedia.org/wiki/Avengers_Endgame:_Encore"
+    }
+  ]
+}

@@ -1,0 +1,1411 @@
+{
+ "items": [
+  {
+   "id": "tesseract-theft",
+   "name": "Hydra takes the Tesseract",
+   "in_universe_year": 1942,
+   "release_order": 1,
+   "title": "captain-america-the-first-avenger",
+   "type": "origin",
+   "from_universe": "earth-616",
+   "to_universe": null,
+   "characters": [],
+   "description": "Schmidt steals the cube in Norway to power Hydra weapons.",
+   "consequence": "The Space Stone enters the war.",
+   "doomsday_relevance": 1
+  },
+  {
+   "id": "sentinel-reset",
+   "name": "Logan rewrites the Sentinel future",
+   "in_universe_year": 1973,
+   "release_order": 2,
+   "title": "x-men-days-of-future-past",
+   "type": "time-travel",
+   "from_universe": "earth-10005",
+   "to_universe": "earth-10005",
+   "characters": [
+    "logan",
+    "raven-darkholme",
+    "charles-xavier",
+    "erik-lehnsherr"
+   ],
+   "description": "Kitty sends Logan’s consciousness back from 2023. Raven spares Trask, breaking the chain of events that led to the Sentinel takeover.",
+   "consequence": "Logan wakes in a rewritten 2023.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "logan-falls",
+   "name": "Logan makes his last stand",
+   "in_universe_year": 2029,
+   "release_order": 3,
+   "title": "logan",
+   "type": "death",
+   "from_universe": "earth-10005",
+   "to_universe": null,
+   "characters": [
+    "logan",
+    "laura"
+   ],
+   "description": "Logan dies protecting Laura and other young mutants. The TVA later identifies him as the anchor of Wade’s world.",
+   "consequence": "An entire timeline begins to decay.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "snap",
+   "name": "Thanos snaps his fingers",
+   "in_universe_year": 2018,
+   "release_order": 4,
+   "title": "avengers-infinity-war",
+   "type": "snap",
+   "from_universe": "earth-616",
+   "to_universe": null,
+   "characters": [
+    "thanos",
+    "thor"
+   ],
+   "description": "Thanos uses all six Stones to erase half of all life.",
+   "consequence": "The survivors spend five years with the loss.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "carol-remembers",
+   "name": "Carol discovers the source of her power",
+   "in_universe_year": 1995,
+   "release_order": 5,
+   "title": "captain-marvel",
+   "type": "origin",
+   "from_universe": "earth-616",
+   "to_universe": null,
+   "characters": [
+    "carol-danvers",
+    "nick-fury"
+   ],
+   "description": "Carol recovers the memory of absorbing energy from a Tesseract-powered engine six years earlier.",
+   "consequence": "The cube links Carol’s past with Earth’s defenses.",
+   "doomsday_relevance": 1
+  },
+  {
+   "id": "quantum-exit",
+   "name": "Scott emerges five years later",
+   "in_universe_year": 2023,
+   "release_order": 6,
+   "title": "avengers-endgame",
+   "type": "time-travel",
+   "from_universe": "quantum-realm",
+   "to_universe": "earth-616",
+   "characters": [
+    "scott-lang",
+    "clint-barton"
+   ],
+   "description": "An accidental restart returns Scott after five years outside and mere hours inside. Clint tests the new platform by retrieving a baseball glove from his farm before the Snap.",
+   "consequence": "The Avengers plan the Time Heist.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "new-york-heist",
+   "name": "Four Avengers revisit New York",
+   "in_universe_year": 2012,
+   "release_order": 7,
+   "title": "avengers-endgame",
+   "type": "time-travel",
+   "from_universe": "earth-616",
+   "to_universe": "branch-2012",
+   "characters": [
+    "tony-stark",
+    "steve-rogers",
+    "bruce-banner",
+    "scott-lang"
+   ],
+   "description": "The team splits up to retrieve the Mind, Time and Space Stones during the battle.",
+   "consequence": "Three Stones share one city.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "ancient-one",
+   "name": "The Ancient One draws a branch",
+   "in_universe_year": 2012,
+   "release_order": 8,
+   "title": "avengers-endgame",
+   "type": "branch",
+   "from_universe": "branch-2012",
+   "to_universe": null,
+   "characters": [
+    "bruce-banner"
+   ],
+   "description": "Removing a Stone leaves its reality vulnerable. Bruce promises to put each one back at the moment it left.",
+   "consequence": "The heist now requires a return trip.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "loki-escape",
+   "name": "Loki snatches the cube",
+   "in_universe_year": 2012,
+   "release_order": 9,
+   "title": "avengers-endgame",
+   "type": "branch",
+   "from_universe": "earth-616",
+   "to_universe": "branch-2012",
+   "characters": [
+    "loki",
+    "tony-stark",
+    "scott-lang"
+   ],
+   "description": "The Tesseract skids across the lobby and Loki uses it to escape arrest.",
+   "consequence": "A variant slips out of Avengers history.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "asgard-heist",
+   "name": "Thor and Rocket visit Asgard",
+   "in_universe_year": 2013,
+   "release_order": 10,
+   "title": "avengers-endgame",
+   "type": "time-travel",
+   "from_universe": "earth-616",
+   "to_universe": "earth-616",
+   "characters": [
+    "thor",
+    "rocket"
+   ],
+   "description": "Rocket extracts the Reality Stone from Jane while Thor gets a last conversation with Frigga. Thor also borrows Mjolnir.",
+   "consequence": "The Aether and hammer reach 2023.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "morag-heist",
+   "name": "Two Nebulas connect on Morag",
+   "in_universe_year": 2014,
+   "release_order": 11,
+   "title": "avengers-endgame",
+   "type": "time-travel",
+   "from_universe": "earth-616",
+   "to_universe": "branch-2014",
+   "characters": [
+    "nebula",
+    "peter-quill",
+    "thanos-2014"
+   ],
+   "description": "Rhodey and Nebula intercept Quill for the Power Stone. A shared memory network exposes the mission to Thanos.",
+   "consequence": "Thanos learns how his war ends.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "vormir-heist",
+   "name": "Natasha pays for the Soul Stone",
+   "in_universe_year": 2014,
+   "release_order": 12,
+   "title": "avengers-endgame",
+   "type": "time-travel",
+   "from_universe": "earth-616",
+   "to_universe": "branch-2014",
+   "characters": [
+    "natasha-romanoff",
+    "clint-barton"
+   ],
+   "description": "Clint and Natasha continue from Morag to Vormir. She sacrifices herself so he can return with the Stone.",
+   "consequence": "Only Clint makes the trip back.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "lehigh-heist",
+   "name": "Tony and Steve detour to Camp Lehigh",
+   "in_universe_year": 1970,
+   "release_order": 13,
+   "title": "avengers-endgame",
+   "type": "time-travel",
+   "from_universe": "branch-2012",
+   "to_universe": "earth-616",
+   "characters": [
+    "tony-stark",
+    "steve-rogers"
+   ],
+   "description": "The missed Tesseract sends the pair further back. Tony retrieves the cube and Steve takes fresh Pym particles.",
+   "consequence": "The team can complete the return jump.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "nebula-switch",
+   "name": "An impostor comes home",
+   "in_universe_year": 2023,
+   "release_order": 14,
+   "title": "avengers-endgame",
+   "type": "time-travel",
+   "from_universe": "branch-2014",
+   "to_universe": "earth-616",
+   "characters": [
+    "nebula",
+    "thanos-2014"
+   ],
+   "description": "The younger Nebula takes her future self’s place on the return trip.",
+   "consequence": "Thanos gains an agent inside the compound.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "blip",
+   "name": "Bruce brings back the vanished",
+   "in_universe_year": 2023,
+   "release_order": 15,
+   "title": "avengers-endgame",
+   "type": "snap",
+   "from_universe": "earth-616",
+   "to_universe": null,
+   "characters": [
+    "bruce-banner"
+   ],
+   "description": "Bruce uses the borrowed Stones to restore those erased in 2018 without undoing the intervening years.",
+   "consequence": "Two populations now share a changed world.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "thanos-arrives",
+   "name": "Thanos brings his army forward",
+   "in_universe_year": 2023,
+   "release_order": 16,
+   "title": "avengers-endgame",
+   "type": "time-travel",
+   "from_universe": "branch-2014",
+   "to_universe": "earth-616",
+   "characters": [
+    "thanos-2014",
+    "gamora",
+    "nebula"
+   ],
+   "description": "The infiltrator opens the platform for Thanos’s ship, carrying Gamora and the captive future Nebula.",
+   "consequence": "A second Thanos attacks the Avengers.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "iron-snap",
+   "name": "Tony ends the invasion",
+   "in_universe_year": 2023,
+   "release_order": 17,
+   "title": "avengers-endgame",
+   "type": "snap",
+   "from_universe": "earth-616",
+   "to_universe": null,
+   "characters": [
+    "tony-stark",
+    "thanos-2014",
+    "gamora"
+   ],
+   "description": "Tony erases the invading army at the cost of his life. The Gamora who turned against Thanos survives.",
+   "consequence": "A displaced Gamora remains in 616.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "stone-returns",
+   "name": "Steve takes the Stones back",
+   "in_universe_year": 2023,
+   "release_order": 18,
+   "title": "avengers-endgame",
+   "type": "time-travel",
+   "from_universe": "earth-616",
+   "to_universe": "quantum-realm",
+   "characters": [
+    "steve-rogers",
+    "bruce-banner"
+   ],
+   "description": "Steve leaves with six Stones and Mjolnir to restore them to their original points in time.",
+   "consequence": "The handoffs happen off screen.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "last-dance",
+   "name": "Steve stays for the dance",
+   "in_universe_year": 1949,
+   "release_order": 19,
+   "title": "avengers-endgame",
+   "type": "branch",
+   "from_universe": "earth-616",
+   "to_universe": "branch-steve",
+   "characters": [
+    "steve-rogers",
+    "peggy-carter"
+   ],
+   "description": "Steve lives with Peggy instead of coming straight back. An elderly Steve later gives Sam the shield.",
+   "consequence": "A possible branch and a new Captain America.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "darkhold",
+   "name": "Wanda opens the Darkhold",
+   "in_universe_year": 2023,
+   "release_order": 20,
+   "title": "wandavision",
+   "type": "origin",
+   "from_universe": "earth-616",
+   "to_universe": null,
+   "characters": [
+    "wanda-maximoff"
+   ],
+   "description": "After the Westview Hex falls, Wanda studies the Darkhold and hears her sons calling.",
+   "consequence": "Her search will reach another Earth.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "tva-arrest",
+   "name": "The TVA resets Loki’s escape",
+   "in_universe_year": 2012,
+   "release_order": 21,
+   "title": "loki-s1",
+   "type": "prune",
+   "from_universe": "branch-2012",
+   "to_universe": "tva",
+   "characters": [
+    "loki",
+    "hunter-b-15",
+    "mobius"
+   ],
+   "description": "Hunters take Loki from Mongolia and deploy a reset charge. Mobius recruits him to investigate another variant.",
+   "consequence": "Loki survives the removal of his branch.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "apocalypse",
+   "name": "Sylvie hides at the end of the world",
+   "in_universe_year": 2050,
+   "release_order": 22,
+   "title": "loki-s1",
+   "type": "branch",
+   "from_universe": "tva",
+   "to_universe": "apocalypse-branches",
+   "characters": [
+    "loki",
+    "sylvie",
+    "mobius"
+   ],
+   "description": "Loki traces Sylvie to a hurricane shelter in Alabama. She sends stolen charges to scattered dates, swamping the TVA with alerts.",
+   "consequence": "The apocalypse loophole becomes a diversion.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "lamentis",
+   "name": "A spike on Lamentis",
+   "in_universe_year": 2077,
+   "release_order": 23,
+   "title": "loki-s1",
+   "type": "branch",
+   "from_universe": "apocalypse-branches",
+   "to_universe": "tva",
+   "characters": [
+    "loki",
+    "sylvie"
+   ],
+   "description": "As the moon breaks apart, a sudden spike makes Loki and Sylvie visible to the TVA.",
+   "consequence": "The pair escape certain death into custody.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "void-pruning",
+   "name": "Pruning turns out to be exile",
+   "in_universe_year": null,
+   "release_order": 24,
+   "title": "loki-s1",
+   "type": "prune",
+   "from_universe": "tva",
+   "to_universe": "void",
+   "characters": [
+    "loki",
+    "mobius",
+    "sylvie"
+   ],
+   "description": "Loki and Mobius survive their pruning. Sylvie follows and finds discarded variants living in Alioth’s shadow.",
+   "consequence": "A route beyond the TVA opens.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "alioth",
+   "name": "Two Lokis enchant Alioth",
+   "in_universe_year": null,
+   "release_order": 25,
+   "title": "loki-s1",
+   "type": "universe-crossing",
+   "from_universe": "void",
+   "to_universe": "citadel",
+   "characters": [
+    "loki",
+    "sylvie"
+   ],
+   "description": "The pair pool their magic to reveal the Citadel hidden behind the creature.",
+   "consequence": "The TVA’s founder can be reached.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "founder-death",
+   "name": "Sylvie kills He Who Remains",
+   "in_universe_year": null,
+   "release_order": 26,
+   "title": "loki-s1",
+   "type": "multiverse-break",
+   "from_universe": "citadel",
+   "to_universe": null,
+   "characters": [
+    "loki",
+    "sylvie",
+    "he-who-remains"
+   ],
+   "description": "Sylvie sends Loki away and kills the man who kept his variants in check.",
+   "consequence": "Uncontrolled branching threatens to overwhelm the Loom.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "eddie-arrival",
+   "name": "Eddie’s hotel changes worlds",
+   "in_universe_year": 2024,
+   "release_order": 27,
+   "title": "venom-let-there-be-carnage",
+   "type": "universe-crossing",
+   "from_universe": "ssu",
+   "to_universe": "earth-616",
+   "characters": [
+    "eddie-brock",
+    "peter-parker"
+   ],
+   "description": "A flash changes the room around Eddie and Venom. The television now shows Peter Parker’s face.",
+   "consequence": "A symbiote reaches the MCU.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "watcher-team",
+   "name": "The Watcher breaks his oath",
+   "in_universe_year": null,
+   "release_order": 28,
+   "title": "what-if-s1",
+   "type": "universe-crossing",
+   "from_universe": "what-if",
+   "to_universe": "what-if",
+   "characters": [
+    "ultron"
+   ],
+   "description": "The Watcher gathers champions from different histories against a version of Ultron wielding all six Stones.",
+   "consequence": "The Guardians of the Multiverse assemble.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "pocket-prison",
+   "name": "A pocket universe locks the Stones away",
+   "in_universe_year": null,
+   "release_order": 29,
+   "title": "what-if-s1",
+   "type": "origin",
+   "from_universe": "what-if",
+   "to_universe": "what-if",
+   "characters": [
+    "ultron"
+   ],
+   "description": "Zola displaces Ultron. Strange Supreme guards a pocket reality where Zola and Killmonger remain locked in combat over the Stones.",
+   "consequence": "The threat is contained rather than erased.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "spell-break",
+   "name": "Peter interrupts the spell",
+   "in_universe_year": 2024,
+   "release_order": 30,
+   "title": "spider-man-no-way-home",
+   "type": "multiverse-break",
+   "from_universe": "earth-616",
+   "to_universe": "other",
+   "characters": [
+    "stephen-strange",
+    "peter-parker"
+   ],
+   "description": "Peter keeps changing who should remember his identity. The spell starts pulling in outsiders who know Peter Parker is Spider-Man.",
+   "consequence": "Visitors arrive from incompatible histories.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "raimi-visitors",
+   "name": "A familiar New York sends strangers",
+   "in_universe_year": 2024,
+   "release_order": 31,
+   "title": "spider-man-no-way-home",
+   "type": "universe-crossing",
+   "from_universe": "earth-96283",
+   "to_universe": "earth-616",
+   "characters": [
+    "peter-parker-raimi",
+    "norman-osborn",
+    "otto-octavius",
+    "flint-marko",
+    "peter-parker"
+   ],
+   "description": "Green Goblin, Doc Ock and Sandman cross over. Ned later finds an older Peter from their world.",
+   "consequence": "Peter gets help curing his enemies.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "webb-visitors",
+   "name": "Another Peter gets a second chance",
+   "in_universe_year": 2024,
+   "release_order": 32,
+   "title": "spider-man-no-way-home",
+   "type": "universe-crossing",
+   "from_universe": "earth-120703",
+   "to_universe": "earth-616",
+   "characters": [
+    "peter-parker-webb",
+    "max-dillon",
+    "curt-connors",
+    "peter-parker"
+   ],
+   "description": "Electro and the Lizard enter this New York. Their Spider-Man later catches a falling MJ.",
+   "consequence": "Three Spider-Men fight together.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "forgotten",
+   "name": "Everyone forgets Peter Parker",
+   "in_universe_year": 2024,
+   "release_order": 33,
+   "title": "spider-man-no-way-home",
+   "type": "multiverse-break",
+   "from_universe": "earth-616",
+   "to_universe": null,
+   "characters": [
+    "peter-parker",
+    "stephen-strange"
+   ],
+   "description": "As the sky fractures, Peter asks Strange to erase all memory of him. The visitors go home and the tears close.",
+   "consequence": "Spider-Man remains, but Peter starts over.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "eddie-return",
+   "name": "One piece of Venom stays",
+   "in_universe_year": 2024,
+   "release_order": 34,
+   "title": "spider-man-no-way-home",
+   "type": "universe-crossing",
+   "from_universe": "earth-616",
+   "to_universe": "ssu",
+   "characters": [
+    "eddie-brock"
+   ],
+   "description": "Eddie vanishes from a bar as the spell takes effect. A drop of symbiote remains on the counter.",
+   "consequence": "The return trip leaves residue.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "toomes",
+   "name": "Vulture lands in a different prison",
+   "in_universe_year": 2024,
+   "release_order": 35,
+   "title": "morbius",
+   "type": "universe-crossing",
+   "from_universe": "earth-616",
+   "to_universe": "ssu",
+   "characters": [
+    "adrian-toomes",
+    "michael-morbius"
+   ],
+   "description": "Adrian Toomes appears in a cell in Morbius’s world after a fracture in the sky. The exact mechanism goes unexplained.",
+   "consequence": "Not every traveler goes home.",
+   "doomsday_relevance": 1
+  },
+  {
+   "id": "america-origin",
+   "name": "A star opens beneath America’s mothers",
+   "in_universe_year": null,
+   "release_order": 36,
+   "title": "doctor-strange-in-the-multiverse-of-madness",
+   "type": "origin",
+   "from_universe": "utopian-parallel",
+   "to_universe": "other",
+   "characters": [
+    "america-chavez"
+   ],
+   "description": "A childhood fright opens a star-shaped portal and separates America from her mothers.",
+   "consequence": "Her jumps begin before she can steer them.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "defender",
+   "name": "Defender Strange falls",
+   "in_universe_year": 2024,
+   "release_order": 37,
+   "title": "doctor-strange-in-the-multiverse-of-madness",
+   "type": "universe-crossing",
+   "from_universe": "earth-617",
+   "to_universe": "earth-616",
+   "characters": [
+    "america-chavez",
+    "stephen-strange"
+   ],
+   "description": "A demon mortally wounds America’s protector between worlds. America and his body land on Earth-616.",
+   "consequence": "Strange encounters his own corpse.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "paint-worlds",
+   "name": "America crashes through realities",
+   "in_universe_year": 2024,
+   "release_order": 38,
+   "title": "doctor-strange-in-the-multiverse-of-madness",
+   "type": "universe-crossing",
+   "from_universe": "earth-616",
+   "to_universe": "earth-838",
+   "characters": [
+    "america-chavez",
+    "stephen-strange",
+    "wanda-maximoff"
+   ],
+   "description": "Fleeing Wanda, America pulls Strange through a string of worlds, including one made of paint.",
+   "consequence": "They land on Earth-838.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "incursion-lesson",
+   "name": "The Illuminati reveal their secret",
+   "in_universe_year": null,
+   "release_order": 39,
+   "title": "doctor-strange-in-the-multiverse-of-madness",
+   "type": "incursion",
+   "from_universe": "earth-838",
+   "to_universe": "other",
+   "characters": [
+    "stephen-strange-838",
+    "reed-richards-838"
+   ],
+   "description": "Earth-838’s Strange caused a fatal collision with another universe while dreamwalking. His teammates executed him after defeating Thanos.",
+   "consequence": "An incursion can destroy a universe.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "dreamwalk",
+   "name": "Wanda possesses her counterpart",
+   "in_universe_year": 2024,
+   "release_order": 40,
+   "title": "doctor-strange-in-the-multiverse-of-madness",
+   "type": "universe-crossing",
+   "from_universe": "earth-616",
+   "to_universe": "earth-838",
+   "characters": [
+    "wanda-maximoff",
+    "charles-xavier-838",
+    "reed-richards-838"
+   ],
+   "description": "Wanda uses the Darkhold to control another Wanda’s body and tears through the Illuminati.",
+   "consequence": "America loses her defenders.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "sinister-world",
+   "name": "Strange walks through a ruined reality",
+   "in_universe_year": 2024,
+   "release_order": 41,
+   "title": "doctor-strange-in-the-multiverse-of-madness",
+   "type": "incursion",
+   "from_universe": "earth-838",
+   "to_universe": "sinister-strange",
+   "characters": [
+    "stephen-strange",
+    "america-chavez"
+   ],
+   "description": "Wanda forces America to send Strange and Christine into an incursion’s aftermath. A corrupted Strange guards the Darkhold there.",
+   "consequence": "The cost of a collision becomes visible.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "corpse",
+   "name": "Strange borrows his dead double",
+   "in_universe_year": 2024,
+   "release_order": 42,
+   "title": "doctor-strange-in-the-multiverse-of-madness",
+   "type": "universe-crossing",
+   "from_universe": "sinister-strange",
+   "to_universe": "earth-616",
+   "characters": [
+    "stephen-strange",
+    "america-chavez"
+   ],
+   "description": "Strange dreamwalks into Defender Strange’s corpse to confront Wanda at Wundagore.",
+   "consequence": "America can fight back.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "darkhold-end",
+   "name": "America chooses her destination",
+   "in_universe_year": 2024,
+   "release_order": 43,
+   "title": "doctor-strange-in-the-multiverse-of-madness",
+   "type": "universe-crossing",
+   "from_universe": "earth-838",
+   "to_universe": "earth-616",
+   "characters": [
+    "wanda-maximoff",
+    "america-chavez",
+    "stephen-strange"
+   ],
+   "description": "Strange and America return from 838 to confront Wanda at Wundagore. America shows her the Earth-838 boys' terror, and Wanda brings the mountain down, destroying the Darkhold across realities.",
+   "consequence": "The dreamwalking books are gone.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "clea",
+   "name": "Clea warns of an incursion",
+   "in_universe_year": 2024,
+   "release_order": 44,
+   "title": "doctor-strange-in-the-multiverse-of-madness",
+   "type": "incursion",
+   "from_universe": "earth-616",
+   "to_universe": "dark-dimension",
+   "characters": [
+    "stephen-strange",
+    "clea"
+   ],
+   "description": "Clea says Strange caused an incursion and opens a path into the Dark Dimension. The two colliding worlds are not named.",
+   "consequence": "Strange leaves to fix the damage.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "partition",
+   "name": "Kamala becomes the trail of stars",
+   "in_universe_year": 1947,
+   "release_order": 45,
+   "title": "ms-marvel",
+   "type": "time-travel",
+   "from_universe": "earth-616",
+   "to_universe": "earth-616",
+   "characters": [
+    "kamala-khan"
+   ],
+   "description": "Kamala travels back to Partition and guides her grandmother to safety at the station.",
+   "consequence": "A family legend closes a time loop.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "noor-veil",
+   "name": "The Veil opens in Karachi",
+   "in_universe_year": 2025,
+   "release_order": 46,
+   "title": "ms-marvel",
+   "type": "merge",
+   "from_universe": "noor-dimension",
+   "to_universe": "earth-616",
+   "characters": [
+    "kamala-khan"
+   ],
+   "description": "The breach threatens to let the Noor Dimension spill into Kamala’s world. Najma gives her life to close it.",
+   "consequence": "The two dimensions remain separate.",
+   "doomsday_relevance": 1
+  },
+  {
+   "id": "exile",
+   "name": "Kang is banished",
+   "in_universe_year": null,
+   "release_order": 47,
+   "title": "ant-man-and-the-wasp-quantumania",
+   "type": "universe-crossing",
+   "from_universe": "kang-arena",
+   "to_universe": "quantum-realm",
+   "characters": [
+    "kang"
+   ],
+   "description": "Kang’s variants strand him in the Quantum Realm. Janet sabotages his engine when she learns what he has done.",
+   "consequence": "A conqueror cannot reach the wider multiverse.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "engine",
+   "name": "The engine swallows Kang",
+   "in_universe_year": 2026,
+   "release_order": 48,
+   "title": "ant-man-and-the-wasp-quantumania",
+   "type": "universe-crossing",
+   "from_universe": "earth-616",
+   "to_universe": "quantum-realm",
+   "characters": [
+    "scott-lang",
+    "cassie-lang",
+    "kang"
+   ],
+   "description": "Cassie’s signal draws the family into Kang’s territory. Scott and Hope force him into the damaged core.",
+   "consequence": "The exile vanishes; his fate is unclear.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "council",
+   "name": "Kang’s variants convene",
+   "in_universe_year": null,
+   "release_order": 49,
+   "title": "ant-man-and-the-wasp-quantumania",
+   "type": "universe-crossing",
+   "from_universe": "other",
+   "to_universe": "kang-arena",
+   "characters": [
+    "kang"
+   ],
+   "description": "Believing the exile dead, the council calls variants together to discuss outsiders interfering with the multiverse.",
+   "consequence": "The threat extends beyond one Kang.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "timely",
+   "name": "A handbook changes Victor’s future",
+   "in_universe_year": 1868,
+   "release_order": 50,
+   "title": "loki-s2",
+   "type": "branch",
+   "from_universe": "tva",
+   "to_universe": "other",
+   "characters": [
+    "victor-timely",
+    "ravonna-renslayer",
+    "miss-minutes"
+   ],
+   "description": "Renslayer and Miss Minutes leave the TVA handbook for young Victor Timely. His future inventions will bring him to the TVA.",
+   "consequence": "A variant may unlock the Loom.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "loom-failure",
+   "name": "The Temporal Loom fails",
+   "in_universe_year": null,
+   "release_order": 51,
+   "title": "loki-s2",
+   "type": "multiverse-break",
+   "from_universe": "tva",
+   "to_universe": null,
+   "characters": [
+    "loki",
+    "mobius"
+   ],
+   "description": "Timely disintegrates before he can install the fix. Even after Loki masters the jump, finite machinery cannot handle infinite growth.",
+   "consequence": "A bigger Loom cannot save the branches.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "tree",
+   "name": "Loki takes the weight of time",
+   "in_universe_year": null,
+   "release_order": 52,
+   "title": "loki-s2",
+   "type": "origin",
+   "from_universe": "tva",
+   "to_universe": "citadel",
+   "characters": [
+    "loki",
+    "sylvie",
+    "mobius"
+   ],
+   "description": "Loki destroys the failsafe, revives the dying strands and gathers them into a tree. The branches remain separate in his hands.",
+   "consequence": "Loki sustains many histories at once.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "monica",
+   "name": "Monica seals the breach from outside",
+   "in_universe_year": 2026,
+   "release_order": 53,
+   "title": "the-marvels",
+   "type": "universe-crossing",
+   "from_universe": "earth-616",
+   "to_universe": "monica-world",
+   "characters": [
+    "monica-rambeau",
+    "carol-danvers",
+    "kamala-khan",
+    "hank-mccoy-binary",
+    "maria-rambeau-binary"
+   ],
+   "description": "Monica closes Dar-Benn’s tear from the far side. She wakes with Beast and Binary, a version of Maria who has never met her.",
+   "consequence": "Monica is stranded on an unidentified mutant Earth.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "forge",
+   "name": "Strange Supreme restores his world",
+   "in_universe_year": null,
+   "release_order": 54,
+   "title": "what-if-s2",
+   "type": "origin",
+   "from_universe": "what-if",
+   "to_universe": "what-if",
+   "characters": [],
+   "description": "Carter and Kahhori free the Forge’s prisoners. Strange sacrifices himself to restore a world where he never existed as a man.",
+   "consequence": "A lost universe returns at a price.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "wade-interview",
+   "name": "Wade applies to the Avengers",
+   "in_universe_year": 2018,
+   "release_order": 55,
+   "title": "deadpool-and-wolverine",
+   "type": "universe-crossing",
+   "from_universe": "earth-10005",
+   "to_universe": "earth-616",
+   "characters": [
+    "wade-wilson"
+   ],
+   "description": "In a flashback, Wade turns up on Earth-616 for an Avengers tryout with Happy Hogan, gets rejected and goes home.",
+   "consequence": "Wade's need to matter drives the film.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "anchor",
+   "name": "Paradox offers Wade an escape",
+   "in_universe_year": 2024,
+   "release_order": 56,
+   "title": "deadpool-and-wolverine",
+   "type": "universe-crossing",
+   "from_universe": "earth-10005",
+   "to_universe": "tva",
+   "characters": [
+    "wade-wilson",
+    "logan",
+    "mr-paradox"
+   ],
+   "description": "Paradox reveals that Logan’s death is killing Wade’s timeline. His unauthorized Time Ripper will speed up the process.",
+   "consequence": "Wade goes looking for another Logan.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "replacement",
+   "name": "Wade takes the worst Wolverine",
+   "in_universe_year": 2024,
+   "release_order": 57,
+   "title": "deadpool-and-wolverine",
+   "type": "universe-crossing",
+   "from_universe": "worst-wolverine",
+   "to_universe": "tva",
+   "characters": [
+    "wade-wilson",
+    "logan-dw"
+   ],
+   "description": "Wade returns with a Logan who failed his X-Men. Paradox rejects the idea of simply replacing an anchor.",
+   "consequence": "The rescue plan fails.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "nova",
+   "name": "Paradox prunes the pair",
+   "in_universe_year": 2024,
+   "release_order": 58,
+   "title": "deadpool-and-wolverine",
+   "type": "prune",
+   "from_universe": "tva",
+   "to_universe": "void",
+   "characters": [
+    "wade-wilson",
+    "logan-dw",
+    "cassandra-nova"
+   ],
+   "description": "The outcasts end up in Cassandra Nova’s territory and encounter a resistance made up of displaced heroes.",
+   "consequence": "The Void connects otherwise unrelated survivors.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "ripper",
+   "name": "Two bodies overload the Time Ripper",
+   "in_universe_year": 2024,
+   "release_order": 59,
+   "title": "deadpool-and-wolverine",
+   "type": "universe-crossing",
+   "from_universe": "void",
+   "to_universe": "earth-10005",
+   "characters": [
+    "cassandra-nova",
+    "wade-wilson",
+    "logan-dw",
+    "mr-paradox",
+    "hunter-b-15",
+    "laura"
+   ],
+   "description": "Cassandra follows the pair out and tries to erase every timeline but the Void. Wade and Logan short the machine together, killing Cassandra and exposing Paradox.",
+   "consequence": "Earth-10005 stabilizes and Logan stays.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "witch-road",
+   "name": "Billy discovers he made the Road",
+   "in_universe_year": 2026,
+   "title": "agatha-all-along",
+   "type": "origin",
+   "from_universe": "earth-616",
+   "to_universe": null,
+   "characters": [
+    "billy-maximoff"
+   ],
+   "description": "Billy realizes his magic made the Witches’ Road real. He seals the entrance rather than leave the trials open.",
+   "consequence": "A magical environment, not another confirmed Earth.",
+   "doomsday_relevance": 1,
+   "release_order": 60
+  },
+  {
+   "id": "watcher-trial",
+   "name": "Carter takes the fight to Strange’s universe",
+   "in_universe_year": null,
+   "release_order": 61,
+   "title": "what-if-s3",
+   "type": "universe-crossing",
+   "from_universe": "what-if",
+   "to_universe": "what-if",
+   "characters": [],
+   "description": "Carter gives her life to transport the Watchers into the reality Strange restored. Its living consciousness strips the attackers of their powers.",
+   "consequence": "The Watcher and his allies survive.",
+   "doomsday_relevance": 2
+  },
+  {
+   "id": "four-ship",
+   "name": "A ship marked 4 enters the sky",
+   "in_universe_year": 2028,
+   "release_order": 62,
+   "title": "thunderbolts",
+   "type": "universe-crossing",
+   "from_universe": "earth-828",
+   "to_universe": "earth-616",
+   "characters": [
+    "yelena-belova",
+    "bucky-barnes",
+    "bob-reynolds"
+   ],
+   "description": "Fourteen months after their debut, the New Avengers detect an extradimensional craft bearing the Four’s insignia. The alert does not identify anyone aboard.",
+   "consequence": "The Fantastic Four’s technology reaches 616.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "galactus",
+   "name": "Galactus offers a trade",
+   "in_universe_year": 1964,
+   "release_order": 63,
+   "title": "the-fantastic-four-first-steps",
+   "type": "origin",
+   "from_universe": "earth-828",
+   "to_universe": null,
+   "characters": [
+    "galactus",
+    "reed-richards",
+    "sue-storm",
+    "franklin-richards"
+   ],
+   "description": "Galactus offers to spare Earth for Reed and Sue’s unborn child. The family refuses and Franklin is born on the flight home.",
+   "consequence": "Franklin’s power attracts cosmic attention.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "bridge",
+   "name": "Shalla-Bal pushes Galactus through",
+   "in_universe_year": 1964,
+   "release_order": 64,
+   "title": "the-fantastic-four-first-steps",
+   "type": "death",
+   "from_universe": "earth-828",
+   "to_universe": null,
+   "characters": [
+    "galactus",
+    "silver-surfer-shalla-bal",
+    "sue-storm",
+    "franklin-richards"
+   ],
+   "description": "Shalla-Bal drives Galactus through Reed’s bridge into distant space, not a confirmed parallel world. Sue dies from the effort and Franklin restores her.",
+   "consequence": "Earth survives and Franklin reveals his power.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "doom-visit",
+   "name": "Sue finds a visitor with Franklin",
+   "in_universe_year": 1968,
+   "release_order": 65,
+   "title": "the-fantastic-four-first-steps",
+   "type": "origin",
+   "from_universe": "earth-828",
+   "to_universe": null,
+   "characters": [
+    "sue-storm",
+    "franklin-richards",
+    "victor-von-doom"
+   ],
+   "description": "Four years later, Sue returns with a book and finds a cloaked Doom beside Franklin. The year is approximate.",
+   "consequence": "Doom has reached the child.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "encore-knock",
+   "name": "Loki interrupts the dance",
+   "in_universe_year": 1949,
+   "release_order": 66,
+   "title": "avengers-endgame",
+   "type": "universe-crossing",
+   "from_universe": "citadel",
+   "to_universe": "branch-steve",
+   "characters": [
+    "loki",
+    "steve-rogers",
+    "peggy-carter"
+   ],
+   "description": "The Encore cut adds Loki at Peggy’s door offering help. It does not explain how he can appear there.",
+   "consequence": "Steve’s retirement draws attention.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "encore-banner",
+   "name": "Doom comes for Banner",
+   "in_universe_year": 2028,
+   "release_order": 67,
+   "title": "avengers-endgame",
+   "type": "universe-crossing",
+   "from_universe": "earth-616",
+   "to_universe": null,
+   "characters": [
+    "bruce-banner",
+    "victor-von-doom"
+   ],
+   "description": "In the Encore footage, green light flashes inside Banner’s secure quarters and both men disappear. Their destination is unseen.",
+   "consequence": "Banner is missing.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "encore-incursions",
+   "name": "The TVA sees thousands of collisions",
+   "in_universe_year": null,
+   "release_order": 68,
+   "title": "avengers-endgame",
+   "type": "incursion",
+   "from_universe": "earth-10005",
+   "to_universe": "earth-1127",
+   "characters": [
+    "mobius",
+    "ouroboros",
+    "casey",
+    "miss-minutes"
+   ],
+   "description": "In the Encore TVA scene, Earth-10005 and an unknown Earth-1127 collide and trade missile fire, then alerts for thousands more colliding universes flood in.",
+   "consequence": "Simultaneous incursions threaten the multiverse.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "wanda-awakens",
+   "name": "Doom wakes Wanda",
+   "in_universe_year": 2028,
+   "release_order": 69,
+   "title": "vision-quest",
+   "type": "origin",
+   "from_universe": "earth-616",
+   "to_universe": null,
+   "characters": [
+    "victor-von-doom",
+    "wanda-maximoff"
+   ],
+   "description": "The finale’s coda returns to the ruins of Wundagore. Doom draws Wanda from the rubble and wakes her.",
+   "consequence": "The Scarlet Witch is alive.",
+   "doomsday_relevance": 3
+  },
+  {
+   "id": "sanctum",
+   "name": "A green portal breaches the Sanctum",
+   "in_universe_year": 2028,
+   "release_order": 70,
+   "title": "spider-man-brand-new-day",
+   "type": "universe-crossing",
+   "from_universe": "mirror-dimension",
+   "to_universe": "earth-616",
+   "characters": [
+    "stephen-strange",
+    "wong"
+   ],
+   "description": "In the extended cut, Strange returns to warn Wong that someone is gathering heroes. A green portal breaches the Sanctum before they can act.",
+   "consequence": "Even the Sanctum is exposed.",
+   "doomsday_relevance": 3
+  }
+ ],
+ "sources": [
+  {
+   "title": "Captain America: The First Avenger - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
+  },
+  {
+   "title": "X-Men: Days of Future Past - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/X-Men:_Days_of_Future_Past"
+  },
+  {
+   "title": "Ant-Man (film) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ant-Man_(film)"
+  },
+  {
+   "title": "Doctor Strange (2016 film) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
+  },
+  {
+   "title": "Avengers: Infinity War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Avengers:_Infinity_War"
+  },
+  {
+   "title": "Ant-Man and the Wasp - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp"
+  },
+  {
+   "title": "Captain Marvel (film) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Captain_Marvel_(film)"
+  },
+  {
+   "title": "Avengers: Endgame - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+  },
+  {
+   "title": "WandaVision - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/WandaVision"
+  },
+  {
+   "title": "Loki season 1 - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Loki_season_1"
+  },
+  {
+   "title": "Shang-Chi and the Legend of the Ten Rings - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings"
+  },
+  {
+   "title": "Venom: Let There Be Carnage - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Venom:_Let_There_Be_Carnage"
+  },
+  {
+   "title": "What If... the Watcher Broke His Oath? - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/What_If..._the_Watcher_Broke_His_Oath%3F"
+  },
+  {
+   "title": "Spider-Man: No Way Home - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home"
+  },
+  {
+   "title": "Morbius (film) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Morbius_(film)"
+  },
+  {
+   "title": "Doctor Strange in the Multiverse of Madness - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
+  },
+  {
+   "title": "Ms. Marvel (miniseries) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ms._Marvel_(miniseries)"
+  },
+  {
+   "title": "Ant-Man and the Wasp: Quantumania - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp:_Quantumania"
+  },
+  {
+   "title": "Loki season 2 - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Loki_season_2"
+  },
+  {
+   "title": "The Marvels - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Marvels"
+  },
+  {
+   "title": "What If...? season 2 - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/What_If..._Strange_Supreme_Intervened%3F"
+  },
+  {
+   "title": "Deadpool & Wolverine - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
+  },
+  {
+   "title": "Agatha All Along - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)"
+  },
+  {
+   "title": "What If...? season 3 - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/What_If..._What_If%3F"
+  },
+  {
+   "title": "Thunderbolts* - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thunderbolts*"
+  },
+  {
+   "title": "The Fantastic Four: First Steps - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps"
+  },
+  {
+   "title": "Spider-Man: Brand New Day - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day"
+  },
+  {
+   "title": "Multiverse (Marvel Cinematic Universe) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Multiverse_(Marvel_Cinematic_Universe)"
+  },
+  {
+   "title": "Deadpool 2 - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Deadpool_2"
+  },
+  {
+   "title": "Logan (film) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Logan_(film)"
+  },
+  {
+   "title": "Defender Strange | Marvel Cinematic Universe Wiki - Fandom",
+   "url": "https://marvelcinematicuniverse.fandom.com/wiki/Defender_Strange"
+  },
+  {
+   "title": "Earth-TRN954",
+   "url": "https://marvel.fandom.com/wiki/Earth-TRN954"
+  },
+  {
+   "title": "Why Isn’t THE MARVELS on the MCU’s AVENGERS: DOOMSDAY Watch List?",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/why-isn-t-marvels-mcu-174555142.html"
+  },
+  {
+   "title": "What Year Does FANTASTIC FOUR: FIRST STEPS Take Place? Director Matt Shakman Talks About MCU Timeline",
+   "url": "https://geektyrant.com/news/what-year-does-fantastic-four-first-steps-take-place-director-matt-shakman-clears-up-the-mcu-timeline-confusion"
+  },
+  {
+   "title": "Marvel Cinematic Universe timeline - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline"
+  },
+  {
+   "title": "The Steve Rogers Timeline, Mapped: Endgame to Doomsday",
+   "url": "https://thesacredtimeline.com/guides/steve-rogers-timeline-map"
+  },
+  {
+   "title": "Utopian Parallel",
+   "url": "https://marvelcinematicuniverse.fandom.com/wiki/Utopian_Parallel"
+  },
+  {
+   "title": "How The New ‘Avengers Endgame: Encore’ Post-Credit Scenes Tease ‘Avengers: Doomsday’",
+   "url": "https://deadline.com/lists/new-scenes-avengers-endgame-encore-post-credit-doomsday/"
+  },
+  {
+   "title": "Spider-Man: Brand New Day extended cut debuts new tie-ins to Avengers: Doomsday and X-Men",
+   "url": "https://ew.com/avengers-doomsday-x-men-post-credits-scenes-spider-man-brand-new-day-extended-cut-12295922"
+  },
+  {
+   "title": "Wolverine | Marvel Cinematic Universe Wiki | Fandommarvelcinematicuniverse.fandom.com › wiki › Wolverine",
+   "url": "https://marvelcinematicuniverse.fandom.com/wiki/Wolverine"
+  },
+  {
+   "title": "Residents",
+   "url": "https://marvel.fandom.com/wiki/Earth-688B"
+  },
+  {
+   "title": "Avengers: Endgame Script Confirms Old Captain America’s Age and the Year He Returned to Peggy",
+   "url": "https://comicbook.com/marvel/news/avengers-endgame-script-confirms-old-captain-america-age-year-steve-rogers-time-travel-returned-peggy-carter/"
+  },
+  {
+   "title": "Ms. Marvel (Kamala Khan) On Screen Powers, Enemies ...",
+   "url": "https://www.marvel.com/characters/ms-marvel-kamala-khan/on-screen"
+  },
+  {
+   "title": "Earth-120703 | Marvel Database - Fandom",
+   "url": "https://marvel.fandom.com/wiki/Earth-120703"
+  },
+  {
+   "title": "The Marvel Multiverse",
+   "url": "https://www.fun.com/blog/p-998-the-marvel-multiverse.aspx"
+  },
+  {
+   "title": "VisionQuest Post-Credits Scene Brings Back Wanda",
+   "url": "https://popculturepit.com/visionquest-finale-post-credits-wanda-returns/"
+  },
+  {
+   "title": "‘Avengers: Endgame Encore’ Post-Credits Scene Gave Every Marvel Universe a Number, and Most of Them Are Doomed",
+   "url": "https://www.comicbasics.com/avengers-endgame-encore-post-credits-scene-gave-every-marvel-universe-a-number-and-most-of-them-are-doomed/"
+  },
+  {
+   "title": "Citadel at the End of Time | Marvel Cinematic Universe Wiki | Fandom",
+   "url": "https://marvelcinematicuniverse.fandom.com/wiki/Citadel_at_the_End_of_Time"
+  },
+  {
+   "title": "'Ant-Man and the Wasp: Quantumania': Easter Eggs, Details You Missed - Business Insider",
+   "url": "https://www.businessinsider.com/ant-man-and-the-wasp-quantumania-details-easter-eggs-missed-2023-2"
+  }
+ ]
+}
