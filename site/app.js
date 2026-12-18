@@ -1,5 +1,6 @@
 import { DATA } from './data.js';
 import { createScene, LINK_COLORS, EVENT_COLORS } from './scene.js';
+import { makeTimeline } from './timeline.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -25,7 +26,7 @@ DATA.titles.forEach(t => (t.leads_to || []).forEach(x => (leadsFrom.get(x) || le
 const inbound = new Map();
 DATA.characters.forEach(c => (c.links || []).forEach(l => (inbound.get(l.to) || inbound.set(l.to, []).get(l.to)).push({ to: c.id, type: l.type, note: l.note, inbound: true })));
 
-const state = { mode: 'loom', shield: false, cur: 'release', relMin: 2000, relMax: 2027, value: 2027, playing: false, history: [], current: null, storyMin: 1940, storyMax: 2027 };
+const state = { mode: 'loom', dview: 'file', shield: false, cur: 'release', relMin: 2000, relMax: 2027, value: 2027, playing: false, history: [], current: null, storyMin: 1940, storyMax: 2027 };
 state.relMin = Math.floor(Math.min(...DATA.titles.map(t => +String(t.release_date || '2008').slice(0, 4))));
 state.value = state.relMax;
 
@@ -69,7 +70,7 @@ function renderTitle(t) {
   ${t.logline ? `<p class="d-lede">${esc(t.logline)}</p>` : ''}
   ${t.summary ? `<p class="d-p">${esc(t.summary)}</p>` : ''}
   <p class="d-p"><b>${t.kind === 'film' ? 'Directed by' : 'Led by'}</b> ${esc(t.director || '—')}${t.budget_usd ? ` · budget ${money(t.budget_usd)}` : ''}</p>
-  <div class="actions"><button class="btn primary sm" data-map="title:${esc(t.id)}">Show on the Loom</button>${isDoom ? '<button class="btn ghost sm" data-go="doomsday">Open Doomsday file</button>' : ''}</div>
+  <div class="actions"><button class="btn primary sm" data-map="title:${esc(t.id)}">Show on the Loom</button>${isDoom ? '<button class="btn ghost sm" data-go="doomsday">Open Doomsday file</button><button class="btn ghost sm" data-dview="timeline">Timeline</button>' : ''}</div>
   ${t.doomsday_relevance != null && !isDoom ? sec('Doomsday homework', `<p class="d-p" style="margin:0">${pips(+t.doomsday_relevance)} &nbsp;${esc(t.doomsday_why || (t.doomsday_relevance >= 2 ? 'Feeds directly into Doomsday.' : 'Background only.'))}</p>`) : ''}
   ${sec('Where it happens', chipList('universe', t.universes || []))}
   ${t.multiverse_role ? sec('Multiverse role', `<p class="d-p" style="margin:0">${esc(t.multiverse_role)}</p>`) : ''}
@@ -174,11 +175,12 @@ $('#detail-back').onclick = () => { const p = state.history.pop(); if (p) open(p
 
 // ---------- global click delegation
 document.addEventListener('click', (e) => {
-  const el = e.target.closest('[data-open],[data-map],[data-trace],[data-web],[data-go],[data-more],[data-unshield]'); if (!el) return;
+  const el = e.target.closest('[data-open],[data-map],[data-trace],[data-web],[data-go],[data-more],[data-dview]'); if (!el) return;
   if (el.dataset.open) { const [k, id] = el.dataset.open.split(':'); if (!$('#search').hidden) closeSearch(); open(k, id); }
   else if (el.dataset.map) { const [k, id] = el.dataset.map.split(':'); go('loom'); if (state.cur === 'release' && state.value < state.relMax) setValue(state.relMax); setTimeout(() => open(k, id), 60); }
   else if (el.dataset.trace) { const id = el.dataset.trace; go('loom'); if (state.value < state.relMax && state.cur === 'release') setValue(state.relMax); setTimeout(() => { scene?.select('character', id); if (window.innerWidth < 900) { detail.hidden = true; toast(`Worldline: ${C.get(id).name}`); } }, 60); }
   else if (el.dataset.web) { const id = el.dataset.web; go('web'); if (state.value < state.relMax) setValue(state.relMax); setTimeout(() => open('character', id), 60); }
+  else if (el.dataset.dview) { state.dview = el.dataset.dview; if (state.mode !== 'doomsday') go('doomsday'); else { if (!detail.hidden) closeDetail(); panel.scrollTop = 0; renderPanel(); } }
   else if (el.dataset.go) go(el.dataset.go);
   else if (el.dataset.more !== undefined) { const span = el.nextElementSibling; el.insertAdjacentHTML('afterend', span.innerHTML); span.remove(); el.remove(); }
   
@@ -188,6 +190,14 @@ function hideHint() { $('#hint').classList.add('off'); }
 
 // ---------- modes
 const panel = $('#panel'), panelIn = $('#panel-in');
+const TL = makeTimeline({ D, C, Uv, esc, chip, uColor, panel, fmtDate });
+function syncHash() { app.dataset.tl = state.mode === 'doomsday' && state.dview === 'timeline' ? 'on' : 'off'; try { history.replaceState(null, '', state.mode === 'doomsday' && state.dview === 'timeline' ? '#timeline' : location.pathname + location.search); } catch (e) { /* sandboxed frames may refuse */ } }
+function renderPanel() {
+  const m = state.mode, tl = m === 'doomsday' && state.dview === 'timeline';
+  panelIn.innerHTML = m === 'films' ? filmsHTML() : m === 'recap' ? recapHTML() : tl ? TL.html() : doomsdayHTML();
+  if (m === 'films') bindFilms(); if (tl) TL.bind(renderPanel);
+  syncHash();
+}
 function go(mode) {
   if (app.classList.contains('intro-on')) { $('#intro').classList.add('gone'); app.classList.remove('intro-on'); }
   if (mode === state.mode) { if (mode === 'loom' || mode === 'web') return; }
@@ -203,9 +213,9 @@ function go(mode) {
     if (!was3d) scene?.resize();
   } else {
     panel.hidden = false; panel.scrollTop = 0; scene?.setPaused(true);
-    panelIn.innerHTML = mode === 'films' ? filmsHTML() : mode === 'recap' ? recapHTML() : doomsdayHTML();
-    if (mode === 'films') bindFilms();
+    renderPanel();
   }
+  syncHash();
 }
 $$('.tabs button').forEach(b => b.onclick = () => go(b.dataset.go));
 $('#brand').onclick = () => { if (state.mode !== 'loom' && state.mode !== 'web') go('loom'); else { closeDetail(); scene?.homeView(); } };
@@ -375,7 +385,8 @@ function doomsdayHTML() {
   const f = D.facts || {}, r = D.reception || {}, b = D.box_office || {}; const S = state.shield; const list = (a) => Array.isArray(a) ? a.join(', ') : (a || '—');
   const cast = DATA.characters.filter(c => inDoom(c) && !hid(c)).sort((a, b) => ({ lead: 0, major: 1, supporting: 2, cameo: 3 }[a.doomsday.screen_time] ?? 2) - ({ lead: 0, major: 1, supporting: 2, cameo: 3 }[b.doomsday.screen_time] ?? 2) || (b.importance || 0) - (a.importance || 0));
   const acts = { 1: 'Act one', 2: 'Act two', 3: 'Act three' }; let lastAct = 0;
-  return `<p class="p-kicker">The Doomsday file${f.mcu_film_number ? ` · MCU film ${f.mcu_film_number}` : ''}</p><h1 class="p-title">${esc(f.title || 'Avengers: Doomsday')}</h1>
+  return `<div class="seg dview" role="group" aria-label="Doomsday view"><button data-dview="file" aria-pressed="true">The file</button><button data-dview="timeline" aria-pressed="false">Timeline</button></div>
+  <p class="p-kicker">The Doomsday file${f.mcu_film_number ? ` · MCU film ${f.mcu_film_number}` : ''}</p><h1 class="p-title">${esc(f.title || 'Avengers: Doomsday')}</h1>
   <p class="p-lede">${esc(D.premise_spoiler_free || '')}</p>
   <div class="bigstats"><div class="stat"><b>${f.runtime_min || '—'}m</b><span>Runtime · ${esc(f.rating || '')}</span></div><div class="stat"><b>${money(f.budget_usd)}</b><span>Reported budget</span></div><div class="stat"><b>${money(b.previews_usd)}</b><span>Preview night</span></div><div class="stat"><b>${money(b.opening_weekend_domestic_usd)}</b><span>Domestic opening${b.opening_weekend_domestic_label ? ' · ' + esc(b.opening_weekend_domestic_label) : ''}</span></div><div class="stat"><b>${money(b.opening_weekend_global_usd)}</b><span>Global opening${b.opening_weekend_global_label ? ' · ' + esc(b.opening_weekend_global_label) : ''}</span></div><div class="stat"><b>${r.rt_critics ?? '—'}%<small> / ${r.rt_audience ?? '—'}%</small></b><span>Critics / audience</span></div></div>
   <div class="cols">
@@ -390,6 +401,7 @@ function doomsdayHTML() {
   <div class="cols">${(D.universes_in_film || []).filter(u => Uv.has(u.id) && u.id !== 'other' && (!S || SAFE_WORLDS.has(u.id))).map(u => `<div class="card" style="--c:${uColor(u.id)}"><h3>${esc(Uv.get(u.id).name)}</h3><p class="note" style="margin:0 0 6px">${esc(u.designation || '')}</p>${S ? `<p>${esc((Uv.get(u.id).description || '').split('. ')[0])}.</p>` : `<p>${esc(u.role || '')}</p><p class="note">${statusPill(u.fate)}</p>`}<div class="chips"><button class="chip more" data-map="universe:${esc(u.id)}">Show on the Loom</button></div></div>`).join('')}</div>
   ${(r.critic_takes || []).length ? `<h2 class="p-h">What critics are saying</h2><div class="takes">${r.critic_takes.map(t => `<a class="take" href="${esc(t.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(t.outlet)}</b>${esc(t.verdict)}</a>`).join('')}</div>` : ''}
   <h2 class="p-h">Full story</h2>
+  <p class="note" style="margin:-6px 0 12px">Prefer a map of it? <button class="chip more" data-dview="timeline" style="margin-left:6px">Open the timeline view</button></p>
   ${S ? locked('The plot, deaths, ending and credits scenes are') : `
     <div class="beats">${(D.plot_beats || []).map(p => { const h = p.act !== lastAct ? `<div class="act">${acts[p.act] || 'Act ' + p.act}</div>` : ''; lastAct = p.act; return `${h}<div class="beat"><p>${esc(p.beat)}</p><div class="chips">${(p.universes || []).map(u => chip('universe', u)).join('')}${(p.characters || []).slice(0, 8).map(c => chip('character', c)).join('')}</div></div>`; }).join('')}</div>
     <h2 class="p-h">The ending</h2><p class="p-lede">${esc(D.ending || '')}</p>
@@ -414,4 +426,5 @@ $('#intro-recap').onclick = () => { closeIntro(); go('recap'); };
 renderLegend(); updateHud();
 if (window.innerWidth <= 900) $('#legend-toggle').setAttribute('aria-expanded', 'true');
 requestAnimationFrame(() => setTimeout(() => $('#boot').classList.add('gone'), 350));
-window.__nexus = { go, open, setValue, state, scene };
+if (location.hash === '#timeline') { state.dview = 'timeline'; go('doomsday'); }
+window.__nexus = { go, open, setValue, state, scene, TL };
